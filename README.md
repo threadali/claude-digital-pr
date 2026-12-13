@@ -1,6 +1,6 @@
-# Press Worthy · Claude Digital PR Skills
+# Press Worthy · Claude Digital PR Skills and Agents
 
-Earn press and links with Claude digital PR skills for story angles, journalist outreach and link earning campaigns.
+Earn press and links with Claude digital PR skills and agents for story angles, journalist outreach and link earning campaigns.
 
 Work in progress. Not ready to install yet.
 
