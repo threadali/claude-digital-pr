@@ -1,0 +1,12 @@
+{
+  "name": "press-worthy-pr",
+  "description": "Earn press and links with Claude digital PR skills for story angles, journalist outreach and link earning campaigns.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/press-worthy-pr-claude-skills",
+  "repository": "https://github.com/threadali/press-worthy-pr-claude-skills",
+  "license": "MIT"
+}
