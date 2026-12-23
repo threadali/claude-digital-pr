@@ -8,6 +8,7 @@ import py_compile
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -192,13 +193,12 @@ def check_copy():
 
 
 def check_scripts():
-    for path in sorted(ROOT.glob("skills/*/scripts/*.py")) + sorted((ROOT / "scripts").glob("*.py")):
-        try:
-            py_compile.compile(str(path), doraise=True, cfile=str(ROOT / "tmp" / "validate.pyc"))
-        except py_compile.PyCompileError as err:
-            fail(f"{rel(path)}: does not compile. {err.msg.strip().splitlines()[-1]}")
-        except OSError:
-            compile(read(path), str(path), "exec")
+    with tempfile.TemporaryDirectory() as scratch:
+        for path in sorted(ROOT.glob("skills/*/scripts/*.py")) + sorted((ROOT / "scripts").glob("*.py")):
+            try:
+                py_compile.compile(str(path), doraise=True, cfile=str(Path(scratch) / "check.pyc"))
+            except py_compile.PyCompileError as err:
+                fail(f"{rel(path)}: does not compile. {err.msg.strip().splitlines()[-1]}")
 
 
 def check_private():
