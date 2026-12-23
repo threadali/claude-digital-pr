@@ -64,7 +64,7 @@ Subject: Adding [your company] to your [partners or stockists] page
 
 Hi [First name],
 
-We have [worked with you, stocked your products, used your service] since [year]. I noticed [your company] is not yet on your [page name] page.
+We have [worked with you, stocked your products, used your service] since [year]. I noticed [your company] is not yet on your [page name] page. Could you add us?
 
 Here is a line you could use: "[One sentence describing your company.]" Our logo is at [address].
 

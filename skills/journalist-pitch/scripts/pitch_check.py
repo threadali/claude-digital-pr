@@ -31,7 +31,9 @@ PAYMENT = ["we can pay", "happy to pay", "will pay", "payment", "for a fee", "co
            "in exchange", "in return for", "free product", "sponsored post", "paid placement"]
 ATTACH = ["attached", "attachment", "see the attached", "i have attached", "i've attached"]
 ASK = ["?", "available for", "available to", "happy to send", "can send", "would you", "let me know",
-       "interested", "exclusive", "embargo", "can share", "glad to share"]
+       "interested", "exclusive", "embargo", "can share", "glad to share", "can talk", "is free"]
+LINK_REQUEST = ["?", "could replace", "replace the dead link", "could you", "would you", "if you are able",
+                "consider", "be a fit", "add the link", "add a link", "update it", "update the link", "add us"]
 
 
 def find(text, phrases):
@@ -139,9 +141,12 @@ def main():
     longest = max((len(words(p)) for p in paras), default=0)
     if longest > 70:
         notes.append(f"One paragraph runs to {longest} words. Break it up.")
-    if a.kind != "request":
+    if a.kind == "pitch":
         (passes if find(raw, ASK) else fixes).append(
             "A clear ask or offer is present." if find(raw, ASK) else "No clear ask. Say what you are offering. An interview, the full data, an exclusive.")
+    elif a.kind == "link":
+        (passes if find(raw, LINK_REQUEST) else fixes).append(
+            "A clear request is present." if find(raw, LINK_REQUEST) else "No clear request. Say the one thing you would like them to do.")
 
     for label, items in (("PASS", passes), ("NOTE", notes), ("FIX ", fixes)):
         for item in items:
