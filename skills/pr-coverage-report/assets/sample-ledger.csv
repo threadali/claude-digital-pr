@@ -1,0 +1,41 @@
+date,outlet,url,tier,type,campaign,tactic,journalist,target_url,link_type,anchor,status,cost,notes
+2026-10-06,Sheffield Post,https://www.sheffieldpost.example/news/kitchen-prices,regional,news story,kitchen costs study,digital PR,Sam Example,https://www.example.com/research/kitchen-costs/,followed,Brightside Kitchens,live,0,Lead story in the homes section
+2026-10-06,Yorkshire Evening Mail,https://www.eveningmail.example/money/refit-costs,regional,news story,kitchen costs study,digital PR,Jo Example,https://www.example.com/research/kitchen-costs/,followed,the study,live,0,
+2026-10-07,Northern Homes Weekly,https://www.northernhomes.example/kitchens-cost-more,regional,news story,kitchen costs study,digital PR,,https://www.example.com/research/kitchen-costs/,nofollow,Brightside Kitchens,live,0,
+2026-10-08,Kitchen Trade Journal,https://www.kitchentrade.example/labour-costs,trade,feature,kitchen costs study,digital PR,Pat Example,https://www.example.com/research/kitchen-costs/,followed,https://www.example.com/research/kitchen-costs/,live,0,Quoted the founder at length
+2026-10-09,The Daily Ledger,https://www.dailyledger.example/money/home-costs,national,mention,kitchen costs study,digital PR,,,none,,live,0,Figure used with the brand named and no link
+2026-10-13,Radio Hallam Extra,https://www.hallamextra.example/listen/homes-hour,regional,broadcast,kitchen costs study,digital PR,,,none,,live,0,Founder interviewed on air
+2026-10-14,Builders Briefing,https://www.buildersbriefing.example/news/fitter-shortage,trade,news story,kitchen costs study,digital PR,,https://www.example.com/research/kitchen-costs/,followed,Brightside Kitchens study,live,0,
+2026-10-21,Home Budget Letter,https://www.homebudget.example/issue-88,independent,newsletter,kitchen costs study,digital PR,,https://www.example.com/research/kitchen-costs/,followed,here,live,0,
+2026-11-03,Property Reporter,https://www.propertyreporter.example/kitchen-mistakes,trade,expert quote,always on,journalist request,Lee Example,https://www.example.com/,followed,Brightside Kitchens,live,0,Answered a request on budgeting mistakes
+2026-11-11,Homes and Money,https://www.homesandmoney.example/ask-the-expert,national,expert quote,always on,journalist request,,,none,,live,0,Quote with name and company only
+2026-11-18,Sheffield Makers Podcast,https://www.sheffieldmakers.example/episodes/42,independent,podcast,always on,podcast,,https://www.example.com/,followed,Brightside Kitchens,live,0,
+2026-11-25,South Yorkshire Chamber,https://www.sychamber.example/members/brightside,regional,listing,always on,partner page,,https://www.example.com/,followed,kitchen fitters sheffield,live,0,Member directory
+2026-12-02,Renovation Deals Blog,https://www.renovationdeals.example/best-kitchen-fitters,independent,list,always on,paid placement,,https://www.example.com/kitchens/,followed,kitchen fitters sheffield,live,250,Paid inclusion on a best of list
+2026-10-06,Leeds Chronicle,,regional,,kitchen costs study,digital PR,Chris Example,,,,declined,0,Not local enough
+2026-10-06,Home Truths Newsletter,,independent,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,National Business Daily,,national,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Trade Fitter Monthly,,trade,,kitchen costs study,digital PR,,,,,replied,0,Asked for the regional table
+2026-10-06,Derbyshire Times Online,,regional,,kitchen costs study,digital PR,,,,,contacted,0,
+2026-10-06,Barnsley Bulletin,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Rotherham Record,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Doncaster Daily,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Chesterfield Courier,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Wakefield Weekly,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Huddersfield Herald,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Peak District Post,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Home Style North,,independent,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,The Renovation Desk,,trade,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Money Matters Daily,,national,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Consumer Watch Weekly,,national,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Interiors Insider,,trade,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Build and Fit News,,trade,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Northern Business Journal,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,The Property Paper,,national,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Household Budget Blog,,independent,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Trades Today,,trade,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Yorkshire Life Online,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Homeowner Monthly,,national,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,The Sunday Dispatch,,national,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,Regional Radio North,,regional,,kitchen costs study,digital PR,,,,,no answer,0,
+2026-10-06,DIY Digest,,independent,,kitchen costs study,digital PR,,,,,no answer,0,
