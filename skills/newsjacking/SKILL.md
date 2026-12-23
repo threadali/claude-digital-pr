@@ -9,7 +9,7 @@ metadata:
 
 When a story breaks, journalists need people who can explain it, and they need them within hours. A useful comment sent early gets quoted. The same comment sent two days later gets nothing. This skill decides fast whether to join a story, writes the comment and gets it to the people still writing.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The story, with a link to a report of it and when it broke.

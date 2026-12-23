@@ -9,7 +9,7 @@ metadata:
 
 An interview is not a conversation. The journalist is gathering quotes for a story with an angle, and anything said can appear in print. A prepared speaker knows the three things they must say, has proof for each and has an honest answer ready for the worst question. This skill builds that preparation into one page.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The outlet, the journalist and the subject of the piece.

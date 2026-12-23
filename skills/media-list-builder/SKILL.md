@@ -9,7 +9,7 @@ metadata:
 
 Most pitches are deleted because they reach the wrong person. A good list is short, and every name on it is there because of something that person published recently. This skill finds the outlets, finds the person inside each one, proves the fit and writes each row so the pitch can be written from it.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The story in one sentence and the proof behind it.

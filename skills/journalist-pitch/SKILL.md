@@ -9,7 +9,7 @@ metadata:
 
 A journalist decides in seconds. The subject line has to sound like a story, the first lines have to carry the finding, and the email has to hold everything needed to start writing. This skill writes that email, checks it with a script and writes the one follow up.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The story in one sentence, with its strongest number.

@@ -9,7 +9,7 @@ metadata:
 
 A journalist does not cover a business. A journalist covers a story their readers want, and the business is the evidence. This skill digs out the raw material, turns it into angles, scores each one honestly and tells you what proof is missing.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The business and what it is known for.

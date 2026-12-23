@@ -9,7 +9,7 @@ metadata:
 
 Most link trouble starts with a tactic nobody checked. Google publishes what it treats as link spam, and almost every tactic sold today can be placed against that text. This skill gives a straight verdict, says how a link must be marked, names the likely consequence and offers a safer way to the same result. The choice stays with the person.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)). Policy wording comes from Google Search Central.
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)). Policy wording comes from Google Search Central.
 
 ## Before you start (restate in four lines)
 1. The tactic or the offer, in the person's own words or the vendor's.

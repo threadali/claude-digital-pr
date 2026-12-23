@@ -9,7 +9,7 @@ metadata:
 
 When a writer has already named the business, the hard part is done. They know it, they found it worth mentioning and their readers may want the source. Asking for a link to that source is the easiest link request there is. This skill finds those mentions, checks each page with a script and writes the request.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The brand name and every way it is written, including product names and the founder's name.

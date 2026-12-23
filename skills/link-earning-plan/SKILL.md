@@ -9,7 +9,7 @@ metadata:
 
 Links from relevant, trusted sites still help a page rank, and mentions on those sites help a brand show up in AI answers. But links fix one problem only, which is a lack of authority. This skill checks that links are the real gap, measures the gap page by page, and builds a plan from the tactics that earn links instead of renting them.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The pages that need to rank and the searches they compete on.

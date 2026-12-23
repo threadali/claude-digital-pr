@@ -9,7 +9,7 @@ metadata:
 
 A podcast gives an expert thirty minutes with listeners who chose the subject. Hosts need good guests every week, so a specific pitch to the right show is welcome. This skill finds shows worth the time, writes the pitch, prepares the guest and makes sure the episode keeps working after it airs.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The guest. Name, role, what they have done and the three subjects they can talk about for half an hour each.

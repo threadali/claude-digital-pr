@@ -9,7 +9,7 @@ metadata:
 
 A journalist on a deadline checks the company's site before replying to a pitch. If the facts, a photo and a contact are there, the piece gets written. If not, the next source gets the call. A press page is built once and makes every later pitch easier to use. This skill writes the page and lists every file the kit needs.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The company. What it does, for whom, where, since when, how big.

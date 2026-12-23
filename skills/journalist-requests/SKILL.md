@@ -9,7 +9,7 @@ metadata:
 
 Every day journalists post requests for sources. A good answer, sent fast by someone who truly knows the subject, becomes a quote in a published piece. This skill sets up the routine, filters the requests worth answering and drafts answers that sound like a person with experience.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The expert. Name, role, what they have done first hand, and their real credentials.

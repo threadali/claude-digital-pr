@@ -9,7 +9,7 @@ metadata:
 
 When something goes wrong in public, the story is already running. The aim is no longer to earn coverage. It is to say true things quickly, to the right people in the right order, and to avoid making it worse. This skill sets the severity, runs the first hour and drafts the statements.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. What happened, as far as is known, and when.

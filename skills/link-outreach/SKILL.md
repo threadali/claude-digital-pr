@@ -9,7 +9,7 @@ metadata:
 
 A link request works when it helps the person who owns the page. They have a dead link, a gap in a list or a reader who needs something you have. This skill finds those pages, checks each one is worth asking, and writes a short email about their page with one ask.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The page you want linked and why a reader would find it useful.

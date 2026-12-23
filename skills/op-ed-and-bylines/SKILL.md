@@ -9,7 +9,7 @@ metadata:
 
 A bylined piece puts an expert's argument in front of an outlet's readers in the expert's own name. Editors take these pieces when the argument is sharp, the writer has standing to make it and the timing is right. This skill tests the argument, pitches the editor first and then writes the piece.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The author. Name, role and why they have standing on this subject.

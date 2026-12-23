@@ -9,7 +9,7 @@ metadata:
 
 Journalists link to the thing that makes their own story believable. That is nearly always a number with a method behind it. This skill tests the idea before any money is spent, builds the study so it survives a journalist's questions, and specifies the page the coverage will link to.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The business and the subject it wants to be known for.

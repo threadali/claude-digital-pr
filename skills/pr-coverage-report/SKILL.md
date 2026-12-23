@@ -9,7 +9,7 @@ metadata:
 
 A PR report should let the reader decide what to do next. That takes a record of every piece of coverage and every link, the outcomes that moved, and an honest line between what the work caused and what merely happened at the same time. This skill sets up the ledger, summarises it with a script and writes the report.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The period and the campaigns or routines it covers.

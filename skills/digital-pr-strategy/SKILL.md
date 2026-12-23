@@ -9,7 +9,7 @@ metadata:
 
 Press coverage does three jobs. It puts the business in front of readers who trust the outlet, it earns links and mentions that search engines and AI assistants count, and it gives sales something to point at. This skill decides whether PR is worth the hours right now, picks the kinds of PR that fit, and lays out the first 90 days.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The business, what it sells and where.

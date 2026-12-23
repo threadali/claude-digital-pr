@@ -9,7 +9,7 @@ metadata:
 
 A press release is the official record of a piece of news. It is what a journalist checks facts against and what stays on the newsroom page for years. It rarely earns coverage by being sent out alone. This skill decides whether a release is worth writing, writes it in the standard shape, checks it with a script and says where it should go.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The news in one sentence. Who did what, when and where.

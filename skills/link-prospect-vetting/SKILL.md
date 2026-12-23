@@ -9,7 +9,7 @@ metadata:
 
 A link is only as good as the site it sits on. A site that sells links to anyone may have every link it gives ignored, whatever its authority score says. This skill checks a site the way a careful buyer would, before any outreach or payment, and returns a verdict you can defend.
 
-**Source.** The Rank Arrow digital PR method by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
+**Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The site or the list of sites to vet.

@@ -30,10 +30,10 @@ In Claude Code run
 
 Then just ask. "Is our funding round newsworthy", "Write a pitch to a reporter about our study" or "A vendor offers ten guest posts for 1,500 dollars, is it safe". Claude picks the right digital PR skill by itself.
 
-Already added the [Rank Arrow marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
+Already added the [360 Marketing marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
 
 ```
-/plugin install press-worthy-pr@rankarrow
+/plugin install press-worthy-pr@360-marketing
 ```
 
 Prefer plain files? Copy the skills and agents into your Claude folder instead. This works in macOS, Linux and Git Bash on Windows.
@@ -252,9 +252,9 @@ The plugin install is for Claude Code. Each skill is a standard `SKILL.md` folde
 
 Yes. The skills are MIT licensed. You only need your own Claude plan.
 
-## More Claude skills from Rank Arrow
+## More Claude skills like these
 
-All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/claude-marketing-skills).
+All sets install the same way and work together. The hub that lists them all is [360 Marketing · Claude Skills](https://github.com/threadali/claude-marketing-skills).
 
 | Skill set | What it helps with |
 |---|---|
@@ -284,6 +284,6 @@ Ideas and fixes are welcome as issues or pull requests. Please follow the [Contr
 
 ## Credits
 
-Made by Ali Sheikh. [Rank Arrow](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
+Made by Ali Sheikh. [Website](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
 
 **License** [MIT](LICENSE)
