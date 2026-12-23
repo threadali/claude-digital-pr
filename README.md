@@ -109,7 +109,7 @@ Six small scripts ship inside the skills. They use the Python standard library o
 | `outbound_scan.py` | `link-prospect-vetting` | Lists who a page links out to and flags signs that the site sells links |
 | `coverage_report.py` | `pr-coverage-report` | Summarises a ledger by tier, link type, target page and link text |
 
-A pitch that should not be sent.
+A pitch that should not be sent. The bad pitch is our own test text and is not in the repo. To try the script yourself, use `skills/journalist-pitch/assets/sample-pitch.txt`, which passes.
 
 ```
 $ python skills/journalist-pitch/scripts/pitch_check.py bad-pitch.txt
