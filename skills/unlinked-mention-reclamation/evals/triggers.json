@@ -1,0 +1,24 @@
+{
+  "skill_name": "unlinked-mention-reclamation",
+  "should_trigger": [
+    "find unlinked mentions of our brand",
+    "this article quotes our stat but doesn't link to us",
+    "check whether our press coverage links back",
+    "link reclamation campaign for our brand",
+    "someone used our chart without credit"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "find broken links on my own site",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "write an email asking to be added to a resource page",
+      "goes_to": "link-outreach"
+    },
+    {
+      "phrase": "track what people say about us on social media",
+      "goes_to": "none"
+    }
+  ]
+}

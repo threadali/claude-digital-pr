@@ -1,0 +1,24 @@
+{
+  "skill_name": "podcast-guesting",
+  "should_trigger": [
+    "get me booked on marketing podcasts",
+    "write a podcast guest pitch",
+    "find podcasts our founder could be a guest on",
+    "i'm on a podcast next week help me prepare",
+    "make a podcast one sheet for me"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "help me launch my own podcast",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "prepare me for a tv interview",
+      "goes_to": "media-interview-prep"
+    },
+    {
+      "phrase": "write show notes for my episode",
+      "goes_to": "none"
+    }
+  ]
+}

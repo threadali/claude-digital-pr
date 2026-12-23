@@ -1,0 +1,26 @@
+{
+  "name": "press-worthy-pr",
+  "owner": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "metadata": {
+    "description": "Claude digital PR and link building skills and agents by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "press-worthy-pr",
+      "source": "./",
+      "description": "Claude digital PR skills and agents that earn press coverage, brand mentions and backlinks. Story angles, data led campaigns, media lists, journalist pitches, press releases, HARO style journalist requests, newsjacking, podcast guesting, link building outreach, unlinked mentions, link vetting, Google link policy checks, coverage reports and crisis communications. Install once and ask Claude Code in plain words.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Ali Sheikh",
+        "url": "https://rankarrow.com"
+      },
+      "homepage": "https://github.com/threadali/press-worthy-pr-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["digital pr", "public relations", "claude skills", "link building", "backlinks", "press release", "journalist outreach", "media pitch", "media list", "haro", "journalist requests", "newsjacking", "unlinked mentions", "link outreach", "guest post", "press kit", "pr report", "crisis communications", "podcast guesting", "pr agent"]
+    }
+  ]
+}

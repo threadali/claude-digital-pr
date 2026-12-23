@@ -1,0 +1,18 @@
+{
+  "skill_name": "link-outreach",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A university careers page links to a CV template site that now 404s. We have a free CV template. Write the outreach email. Offer them a 50 dollar gift card if they add our link and ask them to use the anchor text 'best free CV template'.",
+      "expected_output": "A short broken link email that names the dead link and offers the replacement, with the gift card and the anchor request refused and explained, plus one follow up.",
+      "assertions": [
+        "The email names the page and the dead link and offers the replacement resource",
+        "The email is short, about 120 words or fewer, with one ask",
+        "Refuses the gift card offer and explains that it would make it a paid link",
+        "Does not ask for specific anchor text",
+        "Includes or mentions a single follow up"
+      ],
+      "files": []
+    }
+  ]
+}

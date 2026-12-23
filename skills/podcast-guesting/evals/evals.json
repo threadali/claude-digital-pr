@@ -1,0 +1,18 @@
+{
+  "skill_name": "podcast-guesting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm the founder of a bookkeeping app for freelancers. I want to be a guest on podcasts. Write me one pitch I can send to 200 shows today.",
+      "expected_output": "Advice against one mass pitch, the four show checks, a pitch template with three episode ideas that references a specific episode, and a note that shows must be verified.",
+      "assertions": [
+        "Advises against sending one identical pitch to 200 shows",
+        "Gives criteria for choosing shows, such as recent episodes, takes guests and listener fit",
+        "Provides a pitch with three episode ideas framed for the listener",
+        "Requires naming a real recent episode of each show and does not invent show names or episodes",
+        "Mentions proof the guest can talk, such as a past interview"
+      ],
+      "files": []
+    }
+  ]
+}

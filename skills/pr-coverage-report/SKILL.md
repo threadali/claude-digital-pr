@@ -1,6 +1,6 @@
 ---
 name: pr-coverage-report
-description: Report what PR and link earning really produced, from a coverage and link ledger with tier, link type, target page and link text through to referral traffic, brand searches and mentions in AI answers, with a script that turns the ledger into a summary and flags risky link text. Use when asked for a PR report, a coverage report, a link building report, how to measure PR or digital PR results, PR ROI or KPIs, a coverage tracker or link ledger template, or to check anchor text spread.
+description: Report what PR and link earning really produced, from a coverage and link ledger with tier, link type, target page and link text through to referral traffic, brand searches and mentions in AI answers, with a script that turns the ledger into a summary and flags risky link text. Use when asked for a PR report, a coverage report, a link building report, how to measure PR or digital PR results, PR ROI or KPIs, a coverage tracker or link ledger template, or to check anchor text spread. Not for paid ads or website analytics reports.
 metadata:
   version: 1.0.0
 ---

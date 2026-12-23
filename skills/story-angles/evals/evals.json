@@ -1,0 +1,18 @@
+{
+  "skill_name": "story-angles",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are a 12 person accounting firm in Bristol for freelancers. Our only news is that we turn 10 next month and we hired a new operations manager. We have records of 4,000 tax returns we filed. What can we pitch to the press?",
+      "expected_output": "A table of at least several scored angles with test headlines, the anniversary and the hire scored low, at least one angle built from the tax return records, and the proof still needed.",
+      "assertions": [
+        "Says plainly that the anniversary or the hire alone is not a story or scores them low",
+        "Proposes at least one angle built on the firm's own tax return data",
+        "Gives a test headline for each angle written as an outlet would print it",
+        "Scores the angles and shows which to pitch first",
+        "Lists the proof still needed and does not invent figures from the records"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: unlinked-mention-reclamation
-description: Turn brand mentions that carry no link into links, by finding pages that name the brand, checking each one for a link and how it is marked with a script, picking the ones worth asking and writing a short polite request. Use when asked about unlinked mentions, unlinked brand mentions, link reclamation, getting credit or attribution for a statistic, image or quote, or checking whether press coverage links back to the site.
+description: Turn brand mentions that carry no link into links, by finding pages that name the brand, checking each one for a link and how it is marked with a script, picking the ones worth asking and writing a short polite request. Use when asked about unlinked mentions, unlinked brand mentions, link reclamation, an article that mentions or quotes the business or its stat but does not link, getting credit or attribution for a statistic, chart, image or quote, or checking whether press coverage links back to the site.
 metadata:
   version: 1.0.0
 ---

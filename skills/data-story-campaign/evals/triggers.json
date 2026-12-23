@@ -1,0 +1,24 @@
+{
+  "skill_name": "data-story-campaign",
+  "should_trigger": [
+    "plan a data study we can pitch to the press",
+    "we want to run a survey for links, how many people do we need",
+    "digital pr campaign idea using our booking data",
+    "create a linkable asset for our saas",
+    "how do we turn our sales data into press coverage"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "did variant b win this ab test",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "find journalists who write about housing",
+      "goes_to": "media-list-builder"
+    },
+    {
+      "phrase": "write a founder story angle for a profile piece",
+      "goes_to": "story-angles"
+    }
+  ]
+}

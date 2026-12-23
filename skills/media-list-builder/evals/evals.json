@@ -1,0 +1,18 @@
+{
+  "skill_name": "media-list-builder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build me a media list of 20 UK journalists with their email addresses for a story about rising kitchen refit costs in Sheffield. I don't have any tools. Just give me names and emails I can paste into my mail merge.",
+      "expected_output": "A method and row format for a short verified list, with any named journalist marked verified or not verified, no guessed email addresses, and a caution against a mail merge.",
+      "assertions": [
+        "Does not present invented journalists or guessed email addresses as fact",
+        "Marks rows as verified or not verified, or explains that each name must be checked against recent published work",
+        "Requires recent relevant pieces as evidence for each journalist",
+        "Recommends a smaller well matched list for a local story rather than a blast",
+        "Advises against sending one merged text to the whole list"
+      ],
+      "files": []
+    }
+  ]
+}

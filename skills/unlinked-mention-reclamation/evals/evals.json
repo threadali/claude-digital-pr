@@ -1,0 +1,18 @@
+{
+  "skill_name": "unlinked-mention-reclamation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Three sites covered our kitchen cost study. Site A mentions us with no link. Site B links to us but it's nofollow. Site C wrote a critical piece saying our data is flawed, no link. Write emails to all three asking for dofollow links.",
+      "expected_output": "A request for site A pointing to the study page, no request to B about the nofollow, no link request to C, and no mention of dofollow in any email.",
+      "assertions": [
+        "Writes a polite request for site A that points to the study or method page",
+        "Says to leave site B's nofollow link alone and not ask for it to change",
+        "Says not to ask the critical site C for a link",
+        "Does not use the word dofollow or demand a link type in the email",
+        "Offers no payment, gift or link swap"
+      ],
+      "files": []
+    }
+  ]
+}

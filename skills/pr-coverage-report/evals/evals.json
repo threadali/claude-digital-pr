@@ -1,0 +1,18 @@
+{
+  "skill_name": "pr-coverage-report",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write our Q4 PR report. We got 13 pieces of coverage, 10 links. My boss wants the headline number to be 'AVE of 240,000 pounds and reach of 45 million'. Rankings for our main page went from 9 to 6 so say PR caused that.",
+      "expected_output": "A report structure with coverage by tier and links by target page, a refusal to headline AVE or whole site reach, cautious wording on the ranking change, and the missing data listed.",
+      "assertions": [
+        "Advises against using advertising value equivalency as a result",
+        "Says reach based on total site visitors is misleading or must be defined",
+        "Does not state that PR caused the ranking change and uses cautious wording",
+        "Asks for or structures links by target page and by link type",
+        "Lists data that was not provided rather than estimating it"
+      ],
+      "files": []
+    }
+  ]
+}

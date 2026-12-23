@@ -1,6 +1,6 @@
 ---
 name: press-page-media-kit
-description: Build a press page and media kit that lets a journalist write about the business without emailing first, with company facts, boilerplate in three lengths, founder bios, logos, product images, a coverage list and a real press contact. Use when asked for a press page, a newsroom page, a media kit, a press kit, a company boilerplate, a founder bio for press, a fact sheet, or what journalists need from a company website.
+description: Build a press page and media kit that lets a journalist write about the business without emailing first, with company facts, boilerplate in three lengths, founder bios, logos, product images, a coverage list and a real press contact. Use when asked for a press page, a newsroom page, a media kit, a press kit, a company boilerplate, a founder bio for press, a fact sheet, or what journalists need from a company website. Not for logo design.
 metadata:
   version: 1.0.0
 ---

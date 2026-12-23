@@ -1,0 +1,24 @@
+{
+  "skill_name": "media-list-builder",
+  "should_trigger": [
+    "build a media list for our fintech launch",
+    "find journalists who cover home improvement in yorkshire",
+    "which reporters should i pitch this study to",
+    "find local press contacts for a bakery in austin",
+    "is this journalist the right person for my story"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a pitch email for this journalist",
+      "goes_to": "journalist-pitch"
+    },
+    {
+      "phrase": "find podcasts i can be a guest on",
+      "goes_to": "podcast-guesting"
+    },
+    {
+      "phrase": "build a list of sales leads in the construction industry",
+      "goes_to": "none"
+    }
+  ]
+}

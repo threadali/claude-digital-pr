@@ -1,0 +1,24 @@
+{
+  "skill_name": "story-angles",
+  "should_trigger": [
+    "is our funding round newsworthy",
+    "give me 10 pr story ideas for a meal kit company",
+    "how can we get press when we have no news",
+    "nobody covers us, what's our story",
+    "what should we pitch journalists this month"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the pitch email to the guardian reporter",
+      "goes_to": "journalist-pitch"
+    },
+    {
+      "phrase": "how big does my survey sample need to be for a headline",
+      "goes_to": "data-story-campaign"
+    },
+    {
+      "phrase": "write a short story about a dragon",
+      "goes_to": "none"
+    }
+  ]
+}

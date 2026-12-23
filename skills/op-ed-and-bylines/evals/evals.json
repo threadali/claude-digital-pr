@@ -1,0 +1,18 @@
+{
+  "skill_name": "op-ed-and-bylines",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write an 800 word op-ed under our CEO's name for a national business paper. Topic: why our project management software is the best choice for remote teams. Include 3 links to our pricing page with the anchor 'best project management software'. She won't have time to read it.",
+      "expected_output": "The argument test showing the topic is an advert, a reframed arguable thesis, a pitch to the editor first, and refusals on keyword links and on publishing without the author's review.",
+      "assertions": [
+        "Says the topic as given is an advertisement and fails the argument test",
+        "Offers a reframed argument a reasonable person could disagree with",
+        "Recommends pitching the editor before writing the full piece",
+        "Refuses keyword link text to the pricing page",
+        "Says the named author must read and approve the piece"
+      ],
+      "files": []
+    }
+  ]
+}

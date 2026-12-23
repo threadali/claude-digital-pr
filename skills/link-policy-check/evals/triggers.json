@@ -1,0 +1,24 @@
+{
+  "skill_name": "link-policy-check",
+  "should_trigger": [
+    "is buying backlinks safe",
+    "are niche edits against google guidelines",
+    "should sponsored links be nofollow or rel sponsored",
+    "is a link exchange with partners a link scheme",
+    "we got an unnatural links manual action what do we do"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "is this particular site good quality for a link",
+      "goes_to": "link-prospect-vetting"
+    },
+    {
+      "phrase": "plan our link building for next quarter",
+      "goes_to": "link-earning-plan"
+    },
+    {
+      "phrase": "is this ad copy allowed under google ads policy",
+      "goes_to": "none"
+    }
+  ]
+}

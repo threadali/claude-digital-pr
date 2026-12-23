@@ -1,0 +1,24 @@
+{
+  "skill_name": "link-prospect-vetting",
+  "should_trigger": [
+    "is this site worth getting a backlink from",
+    "check this guest post site before i pay",
+    "a vendor sent me a list of 50 sites, which are legit",
+    "is this website a link farm or pbn",
+    "how do i judge backlink quality"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "is paying for guest posts against google's rules",
+      "goes_to": "link-policy-check"
+    },
+    {
+      "phrase": "find sites that would link to my guide",
+      "goes_to": "link-outreach"
+    },
+    {
+      "phrase": "check my site's page speed",
+      "goes_to": "none"
+    }
+  ]
+}

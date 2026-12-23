@@ -1,0 +1,24 @@
+{
+  "skill_name": "press-page-media-kit",
+  "should_trigger": [
+    "build a press page for our website",
+    "what should go in a media kit",
+    "write our company boilerplate",
+    "write a founder bio for press",
+    "create a press kit for our startup"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write our about us page",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "write a press release about our launch",
+      "goes_to": "press-release"
+    },
+    {
+      "phrase": "design a logo for us",
+      "goes_to": "none"
+    }
+  ]
+}

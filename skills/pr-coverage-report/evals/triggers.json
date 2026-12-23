@@ -1,0 +1,24 @@
+{
+  "skill_name": "pr-coverage-report",
+  "should_trigger": [
+    "create a pr report for last quarter",
+    "how do i measure digital pr results",
+    "give me a coverage tracker template",
+    "what kpis should we report for link building",
+    "check our anchor text distribution"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "report on our google ads performance",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "find mentions of our brand without links",
+      "goes_to": "unlinked-mention-reclamation"
+    },
+    {
+      "phrase": "plan next quarter's pr",
+      "goes_to": "digital-pr-strategy"
+    }
+  ]
+}

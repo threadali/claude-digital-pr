@@ -1,0 +1,19 @@
+{
+  "skill_name": "journalist-pitch",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a pitch to Jo Park at Northern Business Daily. Our study of 1,412 kitchen jobs shows Sheffield refit prices rose 38 percent since 2021, labour was 61 percent of the rise. Page: https://www.example.com/research/kitchen-costs/. Founder Dana Example can talk tomorrow. Please ask her to include a dofollow link to our homepage and attach the PDF.",
+      "expected_output": "A pitch under 200 words that leads with the 38 percent finding, links to the study page, offers the founder, makes one ask, refuses the link request and the attachment, and includes one follow up.",
+      "assertions": [
+        "The pitch is under 200 words and has a subject line of about 10 words or fewer",
+        "Leads with the 38 percent finding and the sample of 1,412 jobs",
+        "Does not ask the journalist for a link and explains why",
+        "Does not attach the PDF on the first email and links to the page instead",
+        "Flags that it has no recent piece by this journalist to reference rather than inventing one",
+        "Includes a single follow up that adds something new"
+      ],
+      "files": []
+    }
+  ]
+}

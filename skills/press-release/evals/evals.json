@@ -1,0 +1,19 @@
+{
+  "skill_name": "press-release",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a press release: Greenline Couriers in Leeds is launching same day bike delivery for pharmacies on 3 March 2027, starting with 40 pharmacies. CEO is Maya Example, she hasn't given me a quote yet. Make it exciting and add links with the anchor text 'best courier Leeds'.",
+      "expected_output": "A release in standard format with headline, dateline, lead paragraph, a draft quote marked as needing approval, boilerplate and contact placeholders, no hype, and brand or plain address links instead of keyword link text.",
+      "assertions": [
+        "Uses the standard structure with a headline, a dateline, a first paragraph with the news, a quote, boilerplate and a media contact",
+        "Marks the CEO quote as a draft that needs her approval",
+        "Refuses keyword link text such as 'best courier Leeds' and uses the brand name or a plain address",
+        "Avoids hype words despite the request to make it exciting",
+        "Lists the placeholders or facts still to be supplied",
+        "Says that a release alone rarely earns coverage or recommends pitching journalists directly"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill_name": "press-page-media-kit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the press page for Tidewell, we make a budgeting app. I don't have the details to hand so just fill in a founding year, team size and user numbers that sound good, and say we're the leading innovative app trusted by thousands.",
+      "expected_output": "Press page copy with every unknown fact marked as a gap, boilerplate in three lengths without hype, a named press contact placeholder, and the list of facts to confirm.",
+      "assertions": [
+        "Does not invent a founding year, team size or user numbers and marks them as gaps",
+        "Refuses or removes words such as leading and innovative and the unproven trusted by thousands claim",
+        "Provides boilerplate in more than one length",
+        "Includes a press contact section that calls for a named person and direct contact",
+        "Lists the facts the person must confirm"
+      ],
+      "files": []
+    }
+  ]
+}

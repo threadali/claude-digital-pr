@@ -1,6 +1,6 @@
 ---
 name: link-policy-check
-description: Check a link tactic against Google's link spam policy before you spend on it, with a plain verdict of inside, conditional or outside the policy, how each link must be marked, the likely consequence and a safer route to the same goal. Use when asked whether buying backlinks, paid guest posts, niche edits, link exchanges, sponsored posts, PBNs, press release links, scholarships, widgets or product gifting are safe or allowed, whether to use rel sponsored or nofollow, whether something is a link scheme, or what to do after an unnatural links manual action.
+description: Check a link tactic against Google's link spam policy before you spend on it, with a plain verdict of inside, conditional or outside the policy, how each link must be marked, the likely consequence and a safer route to the same goal. Use when asked whether buying backlinks, paid guest posts, niche edits, link exchanges, sponsored posts, PBNs, press release links, scholarships, widgets or product gifting are safe or allowed, whether to use rel sponsored or nofollow, whether something is a link scheme, or what to do after an unnatural links manual action. Not for Google Ads or other advertising policies.
 metadata:
   version: 1.0.0
 ---

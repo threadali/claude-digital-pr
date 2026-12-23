@@ -1,6 +1,6 @@
 ---
 name: press-release
-description: Write a press release in the format journalists expect, with a factual headline, a dateline, the news in the first paragraph, a real approved quote, boilerplate and a media contact, plus a plain answer on whether a release is worth it and where to send it. Use when asked to write, edit or check a press release, news release or media release, for a press release template or format, for a launch, funding, new hire, partnership or event announcement, or whether to pay for a press release distribution service or newswire.
+description: Write a press release in the format journalists expect, with a factual headline, a dateline, the news in the first paragraph, a real approved quote, boilerplate and a media contact, plus a plain answer on whether a release is worth it and where to send it. Use when asked to write, edit or check a press release, news release or media release, for a press release template or format, to announce a product launch, funding, a new CEO or senior hire, a partnership or an event to the media, or whether to pay for a press release distribution service or newswire.
 metadata:
   version: 1.0.0
 ---
@@ -53,7 +53,7 @@ The release itself runs to 300 to 500 words, in the third person, in the past or
 - Cut any quote that only says the speaker is excited, thrilled, delighted or proud.
 
 ## Step 4. Keep the links honest
-One to three links, each shown as the brand name or the plain address. Google lists links with optimised anchor text in press releases distributed on other sites as link spam, and wire services mark their links so they pass no ranking credit anyway. A release is for the news. Links come from the coverage a good story earns.
+One to three links, each shown as the brand name or the plain address. Google lists links with optimised anchor text in press releases distributed on other sites as link spam, and most wire services mark their links so they pass no ranking credit anyway. A release is for the news. Links come from the coverage a good story earns.
 
 ## Step 5. Check it
 ```

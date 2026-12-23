@@ -1,6 +1,6 @@
 ---
 name: crisis-communications
-description: Respond to bad press, an outage, a data incident, a viral complaint or an executive mistake with a severity level, a first hour checklist, a holding statement, the order in which people are told and an honest apology when one is owed. Use when asked for crisis communications, a holding statement, a public apology, how to respond to a negative article, a bad review going viral or a social media backlash, what to tell customers after a breach or an outage, or whether to comment at all.
+description: Respond to bad press, an outage, a data incident, a viral complaint or an executive mistake with a severity level, a first hour checklist, a holding statement, the order in which people are told and an honest apology when one is owed. Use when asked for crisis communications, a holding statement, a public apology, how to respond to a negative article, a bad review going viral, what to say when a complaint or an outage is trending on Twitter or other social media, what to tell customers after a breach or an outage, or whether to comment at all.
 metadata:
   version: 1.0.0
 ---

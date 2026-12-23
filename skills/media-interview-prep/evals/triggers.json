@@ -1,0 +1,24 @@
+{
+  "skill_name": "media-interview-prep",
+  "should_trigger": [
+    "a reporter from the times wants to interview me tomorrow",
+    "media training for our ceo",
+    "write key messages and talking points for a press interview",
+    "how do i answer a hard question from a journalist",
+    "what does off the record mean, can i trust it"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "prepare me for a job interview",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "prep me for a podcast appearance next week",
+      "goes_to": "podcast-guesting"
+    },
+    {
+      "phrase": "write a pitch to get an interview",
+      "goes_to": "journalist-pitch"
+    }
+  ]
+}

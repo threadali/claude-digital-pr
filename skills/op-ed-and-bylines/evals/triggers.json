@@ -1,0 +1,24 @@
+{
+  "skill_name": "op-ed-and-bylines",
+  "should_trigger": [
+    "write an op-ed for our founder about remote work",
+    "pitch a bylined article to a trade magazine",
+    "how do i get a guest column in a newspaper",
+    "turn our ceo's view into a thought leadership piece for forbes",
+    "write an opinion piece about the new housing rules"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a blog post for our own site about remote work",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "write a press release about our remote work policy",
+      "goes_to": "press-release"
+    },
+    {
+      "phrase": "ask a resource page to link to our guide",
+      "goes_to": "link-outreach"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "digital-pr-strategy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We run a 3 location physiotherapy clinic in Manchester. We have never done PR. The founder can give 2 hours a week and will be quoted. We have 6 years of appointment data and no press page. Budget is small. Give us a PR plan.",
+      "expected_output": "A go or wait verdict, a mix of two or three PR modes that fit a local clinic, regional and trade outlets first, a 90 day calendar starting with foundation work, and baseline numbers to record.",
+      "assertions": [
+        "Restates the brief and says which defaults were assumed",
+        "Gives a go or wait verdict that mentions the missing press page as foundation work to do first",
+        "Recommends starting with regional or local and trade press rather than national outlets",
+        "Lays out a 90 day calendar or timeline with the foundation work in the first weeks",
+        "Lists baseline numbers to record and does not use advertising value equivalency as a measure",
+        "Does not promise coverage, links or rankings"
+      ],
+      "files": []
+    }
+  ]
+}

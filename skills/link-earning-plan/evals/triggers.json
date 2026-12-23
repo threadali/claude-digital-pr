@@ -1,0 +1,24 @@
+{
+  "skill_name": "link-earning-plan",
+  "should_trigger": [
+    "create a link building strategy for my saas",
+    "how do i get backlinks for a new website",
+    "how many backlinks does this page need to rank",
+    "which link building tactics still work",
+    "link building plan for a local plumber"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "audit my site's technical seo",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "is it safe to buy links from this vendor",
+      "goes_to": "link-policy-check"
+    },
+    {
+      "phrase": "write a broken link outreach email",
+      "goes_to": "link-outreach"
+    }
+  ]
+}

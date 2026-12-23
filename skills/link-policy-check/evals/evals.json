@@ -1,0 +1,18 @@
+{
+  "skill_name": "link-policy-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We send free running shoes to bloggers and our agreement says they must publish a review with a followed link using the anchor 'best trail running shoes'. Is that OK with Google? We'd like to keep doing it.",
+      "expected_output": "A verdict that this is outside the policy, the reasons, the conditional version with no link requirement and sponsored links plus reader disclosure, stated once without lecturing, leaving the decision to the person.",
+      "assertions": [
+        "Says the arrangement as described is outside Google's link spam policy",
+        "Names the reason, such as products exchanged for links or requiring a link by agreement",
+        "Says resulting links should be marked rel sponsored or nofollow and the link must not be a condition",
+        "Mentions disclosure to readers as a separate duty",
+        "Offers a compliant way to keep the programme and leaves the decision to the person"
+      ],
+      "files": []
+    }
+  ]
+}

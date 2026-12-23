@@ -1,6 +1,6 @@
 ---
 name: podcast-guesting
-description: Get booked on podcasts that reach the right listeners and turn up prepared, with a show shortlist built from real recent episodes, a pitch that offers three episode ideas, a guest one sheet, a prep brief and a plan to reuse the episode. Use when asked to get on podcasts, find podcasts to be a guest on, pitch a podcast host, write a podcast guest pitch or one sheet, or prepare for a podcast interview that is already booked.
+description: Get booked on podcasts that reach the right listeners and turn up prepared, with a show shortlist built from real recent episodes, a pitch that offers three episode ideas, a guest one sheet, a prep brief and a plan to reuse the episode. Use when asked to get on podcasts, find podcasts to be a guest on, pitch a podcast host, write a podcast guest pitch or one sheet, or prepare for a podcast interview that is already booked. Not for producing your own podcast or its show notes.
 metadata:
   version: 1.0.0
 ---

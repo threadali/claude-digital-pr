@@ -1,0 +1,24 @@
+{
+  "skill_name": "link-outreach",
+  "should_trigger": [
+    "write a link building outreach email",
+    "broken link building email template",
+    "how do i ask a site to add us to their resource page",
+    "get us listed on best crm software articles",
+    "write a guest post pitch to this blog"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a cold sales email to a prospect",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "they mentioned us but didn't link, ask them for a link",
+      "goes_to": "unlinked-mention-reclamation"
+    },
+    {
+      "phrase": "pitch our study to a journalist",
+      "goes_to": "journalist-pitch"
+    }
+  ]
+}

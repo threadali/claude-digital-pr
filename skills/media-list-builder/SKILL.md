@@ -1,6 +1,6 @@
 ---
 name: media-list-builder
-description: Build a media list of journalists, editors, newsletter writers and podcast hosts who really cover the topic, with proof of fit from their recent work, tiers, a contact route and a row format ready for outreach. Use when asked to build a media list or press list, find journalists who cover a beat, find reporters, editors or outlets to pitch, find local press contacts, or check whether a journalist is the right person for a story.
+description: Build a media list of journalists, editors, newsletter writers and podcast hosts who really cover the topic, with proof of fit from their recent work, tiers, a contact route and a row format ready for outreach. Use when asked to build a media list or press list, find journalists who cover a beat, find reporters, editors or outlets to pitch, decide which reporters to pitch a story or a study to, find local press contacts, or check whether a journalist is the right person for a story.
 metadata:
   version: 1.0.0
 ---

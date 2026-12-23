@@ -1,0 +1,24 @@
+{
+  "skill_name": "crisis-communications",
+  "should_trigger": [
+    "write a holding statement about our data breach",
+    "a negative article about us was just published, how do we respond",
+    "our outage is trending on twitter what do we say",
+    "write a public apology",
+    "a bad review is going viral should we comment"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "reply to a positive review",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "prepare our ceo for a friendly press interview",
+      "goes_to": "media-interview-prep"
+    },
+    {
+      "phrase": "write a press release about our new security feature",
+      "goes_to": "press-release"
+    }
+  ]
+}

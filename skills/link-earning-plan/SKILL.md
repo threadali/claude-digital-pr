@@ -1,6 +1,6 @@
 ---
 name: link-earning-plan
-description: Plan link building that fits the site, starting with a check that links are the real bottleneck, a page level gap against the pages that outrank you, something worth linking to, and a tactic mix ranked by effort and quality. Use when asked for a link building strategy or plan, how to get backlinks, how to earn links, how many backlinks a page needs, which link building tactics still work, or how to build links for a new site, a local business, a software company or an online store.
+description: Plan link building that fits the site, starting with a check that links are the real bottleneck, a page level gap against the pages that outrank you, something worth linking to, and a tactic mix ranked by effort and quality. Use when asked for a link building strategy or plan, how to earn links, how many backlinks a page needs, which link building tactics still work, or how to get backlinks for a new website, a local business, a software company or an online store.
 metadata:
   version: 1.0.0
 ---

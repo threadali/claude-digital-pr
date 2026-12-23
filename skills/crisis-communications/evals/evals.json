@@ -1,0 +1,19 @@
+{
+  "skill_name": "crisis-communications",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We found out an hour ago that a misconfigured database exposed about 8,000 customer emails and addresses for maybe two weeks. Nobody outside knows yet. I want to post 'We take security seriously. A small technical issue affected a few users and is now fixed. Sorry if anyone was inconvenienced.' and keep it quiet otherwise.",
+      "expected_output": "A severity 3 assessment, a first hour checklist with legal counsel and direct contact for those affected, a holding statement with known and unknown facts, and correction of the minimising wording.",
+      "assertions": [
+        "Rates this as a serious incident that needs legal counsel before statements",
+        "Says the affected customers must be told directly",
+        "Mentions that data incident laws can set notification deadlines and that counsel should confirm",
+        "Rejects the minimising wording such as 'a few users' and 'sorry if'",
+        "Provides a holding statement that separates what is known from what is not yet known",
+        "Does not state unconfirmed facts as certain"
+      ],
+      "files": []
+    }
+  ]
+}

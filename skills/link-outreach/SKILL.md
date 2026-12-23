@@ -1,6 +1,6 @@
 ---
 name: link-outreach
-description: Write link outreach emails that get replies, one tactic at a time, for broken links, resource pages, best of lists, partner and supplier pages, lost links and guest article pitches, with a qualified prospect list, a tracker and a follow up limit. Use when asked for a link building outreach email or template, broken link building, resource page link building, a guest post pitch, how to ask a site for a link, how to get listed on a best of or alternatives page, or to recover lost backlinks.
+description: Write link outreach emails that get replies, one tactic at a time, for broken links, resource pages, best of lists, partner and supplier pages, lost links and guest article pitches, with a qualified prospect list, a tracker and a follow up limit. Use when asked for a link building outreach email or template, broken link building, resource page link building, a guest post pitch, how to ask a site for a link, how to get listed on a best of or alternatives page, or to recover lost backlinks. Not for sales emails to customers.
 metadata:
   version: 1.0.0
 ---

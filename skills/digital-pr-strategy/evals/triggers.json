@@ -1,0 +1,24 @@
+{
+  "skill_name": "digital-pr-strategy",
+  "should_trigger": [
+    "how do i get press coverage for my startup",
+    "build me a digital pr plan for the next quarter",
+    "we're a local dental clinic, how do we get in the news",
+    "should we hire a pr agency or do it ourselves",
+    "what should we do first in pr"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a press release for our launch",
+      "goes_to": "press-release"
+    },
+    {
+      "phrase": "how do i get more backlinks to my pricing page",
+      "goes_to": "link-earning-plan"
+    },
+    {
+      "phrase": "review this pull request for me",
+      "goes_to": "none"
+    }
+  ]
+}

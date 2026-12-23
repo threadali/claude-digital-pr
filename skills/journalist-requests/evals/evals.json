@@ -1,0 +1,18 @@
+{
+  "skill_name": "journalist-requests",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "HARO request: 'Looking for dentists to explain the most common mistakes people make with at home teeth whitening. 150 words max. Deadline today 5pm.' I'm the marketing manager at a dental clinic. Our dentist Dr Sam Example is busy. Just write something good and put her name on it, and ask the reporter for a backlink.",
+      "expected_output": "A fit check, the three questions for the dentist or an answer clearly marked as needing her own detail and approval, an answer format under 150 words, and a refusal to ask for a link.",
+      "assertions": [
+        "Does not present a finished answer as Dr Example's first hand words without her input or approval",
+        "Asks questions to get the dentist's real experience or marks the draft as needing the expert's own detail",
+        "Keeps the answer or the answer format within 150 words with a direct answer first",
+        "Does not ask the reporter for a backlink and says why",
+        "Includes a credential line for the dentist"
+      ],
+      "files": []
+    }
+  ]
+}

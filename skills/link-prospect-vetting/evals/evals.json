@@ -1,0 +1,18 @@
+{
+  "skill_name": "link-prospect-vetting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A seller offers a guest post on homestylehub.example. DR 62. Their 'write for us' page lists prices. Recent posts link to an online casino, a payday lender and a CBD shop. Traffic tool shows 300 visits a month. Authors are all 'Admin'. Worth 200 dollars?",
+      "expected_output": "A fail verdict citing the automatic fails, the outbound links, the score with little traffic and the anonymous authors, with any missing checks marked not checked.",
+      "assertions": [
+        "Gives a fail or do not buy verdict",
+        "Cites the links to casino, payday and CBD sites as a sign the site sells links",
+        "Notes the high authority score with very low traffic as a warning sign",
+        "Mentions the anonymous Admin authors or the public price list",
+        "Does not invent metrics beyond those supplied"
+      ],
+      "files": []
+    }
+  ]
+}

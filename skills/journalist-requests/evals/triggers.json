@@ -1,0 +1,24 @@
+{
+  "skill_name": "journalist-requests",
+  "should_trigger": [
+    "help me answer this haro query",
+    "respond to this qwoted request as our cto",
+    "what are the best haro alternatives",
+    "write an expert quote for a journalist asking about mortgage rates",
+    "set up reactive pr so we get quoted as a source"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "comment on today's interest rate decision before reporters ask",
+      "goes_to": "newsjacking"
+    },
+    {
+      "phrase": "prepare me for an interview with the bbc",
+      "goes_to": "media-interview-prep"
+    },
+    {
+      "phrase": "answer this customer support ticket",
+      "goes_to": "none"
+    }
+  ]
+}

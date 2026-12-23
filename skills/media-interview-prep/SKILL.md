@@ -1,6 +1,6 @@
 ---
 name: media-interview-prep
-description: Prepare a founder or spokesperson for a press interview, with three key messages and their proof, the hard questions with honest answers, bridging lines, ground rules such as on the record and off the record, and a one page brief. Use when a journalist wants an interview, when asked for media training, interview prep, talking points or key messages, what to say to a reporter, how to answer a hard question from the press, or how to prepare for a TV, radio or print interview.
+description: Prepare a founder or spokesperson for a press interview, with three key messages and their proof, the hard questions with honest answers, bridging lines, ground rules such as on the record and off the record, and a one page brief. Use when a journalist wants an interview, when asked for media training, interview prep, talking points or key messages, what to say to a reporter, how to answer a hard question from the press, or how to prepare for a TV, radio or print interview. Not for job interviews.
 metadata:
   version: 1.0.0
 ---

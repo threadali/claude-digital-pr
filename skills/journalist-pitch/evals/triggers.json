@@ -1,0 +1,24 @@
+{
+  "skill_name": "journalist-pitch",
+  "should_trigger": [
+    "write a media pitch for our new report",
+    "draft an email to a techcrunch reporter about our launch",
+    "my pitch got no reply, write a follow up",
+    "give me subject lines for a pr pitch",
+    "how do i offer a journalist an exclusive"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a cold email to sell our software to cfos",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "write a press release about our new hire",
+      "goes_to": "press-release"
+    },
+    {
+      "phrase": "ask this blog to fix a broken link to us",
+      "goes_to": "link-outreach"
+    }
+  ]
+}

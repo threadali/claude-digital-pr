@@ -1,6 +1,6 @@
 ---
 name: data-story-campaign
-description: Plan and build a data led digital PR campaign that journalists cite and link to, from the headline first test through data sourcing, analysis, a sample size check, a methodology note, the landing page and the press pack. Use when asked for a digital PR campaign idea, a linkable asset, a survey or data study for links, original research for PR, an index or ranking campaign, how big a survey sample must be, or how to turn company data into press coverage.
+description: Plan and build a data led digital PR campaign that journalists cite and link to, from the headline first test through data sourcing, analysis, a sample size check, a methodology note, the landing page and the press pack. Use when asked for a digital PR campaign idea, a linkable asset, a survey or data study for links, original research for PR, an index or ranking campaign, how many people to survey or how big a survey sample must be, or how to turn company data into press coverage.
 metadata:
   version: 1.0.0
 ---

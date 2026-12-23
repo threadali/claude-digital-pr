@@ -1,0 +1,19 @@
+{
+  "skill_name": "link-earning-plan",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "My page on 'accounting software for freelancers' is stuck on page 2. The three pages above me have 85, 120 and 64 referring domains to the page. Mine has 6. My site is 2 years old, has a free invoice template people like, and I have 5 hours a week. Plan my link building.",
+      "expected_output": "A verdict that this is an authority gap on that page, a page level gap table, the invoice template as the asset, a tactic mix sized to 5 hours, anchor guidance and measures by target page.",
+      "assertions": [
+        "Identifies an authority gap for that page using the page level referring domain numbers",
+        "Uses the free invoice template as a linkable asset",
+        "Recommends internal links to the target page",
+        "Chooses a small set of tactics that fit 5 hours a week, starting with low effort ones",
+        "Says not to dictate anchor text or warns against exact keyword anchors",
+        "Does not promise a ranking or a specific number of links"
+      ],
+      "files": []
+    }
+  ]
+}

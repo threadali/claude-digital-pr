@@ -1,0 +1,18 @@
+{
+  "skill_name": "data-story-campaign",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell pet insurance in the UK. I want to survey 300 dog owners and headline the result by city, for example 'Liverpool owners spend the most on vet bills'. We'd host it on a new microsite petcosts-study.co.uk and require a dofollow link from anyone who uses the charts. Good plan?",
+      "expected_output": "A scored asset test, a warning that 300 answers cannot support city level cuts with the margin shown, advice to host on the main domain, and a correction that a link can be requested but not required.",
+      "assertions": [
+        "Says 300 responses is too small for city by city findings and gives a margin of error or a larger recommended sample",
+        "Recommends hosting the study on the main site rather than a separate microsite",
+        "Says a link cannot be made a condition of using the data and that credit should be requested instead",
+        "Asks for or drafts headlines first, or scores the idea with the asset test",
+        "Includes a methodology note or lists what the methodology must state"
+      ],
+      "files": []
+    }
+  ]
+}

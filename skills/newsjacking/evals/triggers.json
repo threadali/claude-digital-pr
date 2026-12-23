@@ -1,0 +1,24 @@
+{
+  "skill_name": "newsjacking",
+  "should_trigger": [
+    "newsjack this story about the new data privacy law",
+    "the budget was announced today, write an expert comment we can send out",
+    "should our brand comment on this trending story",
+    "write a rapid response to the google update news",
+    "react to this breaking news for pr"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "respond to this haro request",
+      "goes_to": "journalist-requests"
+    },
+    {
+      "phrase": "our outage is all over twitter what do we say",
+      "goes_to": "crisis-communications"
+    },
+    {
+      "phrase": "summarise today's news for me",
+      "goes_to": "none"
+    }
+  ]
+}

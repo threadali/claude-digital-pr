@@ -1,0 +1,18 @@
+{
+  "skill_name": "media-interview-prep",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A business reporter is interviewing me by phone tomorrow about our price increase of 18 percent. I'm the CEO of a meal kit company. I plan to say 'no comment' if she asks about the customers who cancelled, and tell her some things off the record afterwards.",
+      "expected_output": "A one page brief with three messages and proof, hard questions including cancellations with honest answers, advice against no comment, and the rule that off the record is agreed before speaking.",
+      "assertions": [
+        "Advises against saying no comment and gives an honest way to answer the cancellations question",
+        "Says off the record terms must be agreed before speaking, not after, or to assume everything is on the record",
+        "Provides three key messages each with proof or asks for the proof",
+        "Lists hard questions the reporter is likely to ask",
+        "Does not invent figures such as the number of cancellations"
+      ],
+      "files": []
+    }
+  ]
+}

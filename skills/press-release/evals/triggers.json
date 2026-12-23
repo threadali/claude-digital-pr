@@ -1,0 +1,24 @@
+{
+  "skill_name": "press-release",
+  "should_trigger": [
+    "write a press release for our product launch",
+    "press release template for a funding announcement",
+    "check my news release before i send it",
+    "should i pay for pr newswire distribution",
+    "announce our new ceo to the media"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a blog post announcing our new feature",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "write a pitch email to a journalist",
+      "goes_to": "journalist-pitch"
+    },
+    {
+      "phrase": "write a holding statement about our outage",
+      "goes_to": "crisis-communications"
+    }
+  ]
+}

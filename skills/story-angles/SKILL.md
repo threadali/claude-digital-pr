@@ -1,6 +1,6 @@
 ---
 name: story-angles
-description: Find the story a journalist would run, with a six point newsworthiness score for each idea, angle types that work without big news, test headlines written the way the outlet would print them and the proof each angle still needs. Use when asked whether something is newsworthy, for story angles, PR ideas or press hooks, how to get press with no news, what to pitch this month, how to make a launch, milestone or funding round interesting, or why nobody covers the company.
+description: Find the story a journalist would run, with a six point newsworthiness score for each idea, angle types that work without big news, test headlines written the way the outlet would print them and the proof each angle still needs. Use when asked whether something is newsworthy, for story angles, PR story ideas or press hooks, how to get press with no news, what to pitch this month, how to make a launch, milestone or funding round interesting, or why nobody covers the company.
 metadata:
   version: 1.0.0
 ---
