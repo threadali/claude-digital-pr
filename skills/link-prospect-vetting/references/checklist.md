@@ -6,7 +6,7 @@ Work down the list. Stop at the first line marked **automatic fail**. Write "not
 - [ ] **A1. It is in the search index.** Search `site:thesite.com`. Automatic fail when a site that claims thousands of pages shows few or none. The count shown is rough, so open several results and do not quote it as a page total.
 - [ ] **A2. It is first for its own name.** Search the brand name. Automatic fail when it does not appear at the top and the name is not a common word. For a common word, add the subject or the town.
 - [ ] **A3. No sold or injected pages.** Search `site:thesite.com casino OR betting OR loans OR cbd OR pills`. Automatic fail when unrelated pages come up. A news site reporting on gambling law is not a fault, so open the page.
-- [ ] **A4. No strange language sections.** Search the site for words in a language it does not publish in. Automatic fail for whole sections of it. This often means the site was hacked and the owner may not know.
+- [ ] **A4. No strange language sections.** Search the site for words in a language it does not publish in. Automatic fail for whole sections of it. This can mean the site was hacked and the owner may not know.
 - [ ] **A5. A visitor and a search engine see the same page.** Compare the search result's title and text with the page itself. Automatic fail when they are about different subjects.
 - [ ] **A6. The home page says what the site is for.** Fault when the subject cannot be told in ten seconds. Mark topic weak.
 - [ ] **A7. The newest articles are recent, and dates make sense.** Fault when the last piece is a year old or every article carries the same date. Ask whether anyone still edits it.
@@ -79,7 +79,7 @@ One sign is a coincidence. Three or more together deserve a conditional or a fai
 
 ## Places a careless check misses
 - [ ] **J1. Sections that are not in the menu.** Look at the sitemap and at search results sorted by date. Paid posts are often kept away from the home page.
-- [ ] **J2. Subdomains and rented folders.** A respected name may host a coupon or review section run by someone else. Vet the section and see `link-policy-check` for site reputation abuse.
+- [ ] **J2. Subdomains and rented folders.** A respected name may host a coupon or review section run by someone else. Vet the section and see `link-policy-check` for Google's site reputation policy.
 - [ ] **J3. The footer and sidebar.** Links there appear on every page and rarely on the pages you were shown.
 - [ ] **J4. Guest author biographies.** Commercial links are often in the biography and not in the article.
 - [ ] **J5. Tag and category pages.** They list what the site really publishes, including what the home page leaves out.

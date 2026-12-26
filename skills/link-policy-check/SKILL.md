@@ -24,6 +24,8 @@ Most link trouble starts with a tactic nobody checked. Google publishes what it 
 4. The page that carries the link, opened today, including its code.
 5. The manual actions report in the person's own Search Console.
 
+This skill was last compared with both Google pages, and with the Search Console help pages on manual actions and disavowing, on 26 December 2026.
+
 For another search engine, find its own webmaster guidelines and say which one you read. A blog post about the policy, a vendor's summary and this skill all rank below the page itself. When they differ, the page wins. When the page and the person's contract pull in different directions, show both lines and ask.
 
 ## Pick the case
@@ -64,7 +66,7 @@ For another search engine, find its own webmaster guidelines and say which one y
 |---|---|
 | `rel="sponsored"` | Anything paid, gifted, bartered or affiliate. Adverts, sponsored posts, paid placements |
 | `rel="ugc"` | Links in comments, forum posts and other content written by users |
-| `rel="nofollow"` | Any link you do not want to vouch for. Also accepted in place of sponsored |
+| `rel="nofollow"` | Any link you do not want to vouch for. Google still accepts it on paid links and prefers sponsored |
 | No mark | A link given freely by an editor who chose to give it |
 
 Marks can be combined, as in `rel="sponsored nofollow"`. There is no mark that means followed. A seller who says dofollow means a link with no mark at all.
@@ -91,7 +93,7 @@ Write one line for each, with the exact words from the offer or the page. An emp
 
 Work down this list and stop at the first line that fits.
 
-1. The link is placed without the site owner's permission. Outside, and unlawful in many places. Stop.
+1. The link is placed without the site owner's permission. Outside, and it may be against the law as well. Stop.
 2. Something is given for the link and the link is followed. Outside, whatever it is called.
 3. A contract, licence or set of terms makes a followed link compulsory. Outside.
 4. The page, site or network exists mainly to hold links. Outside, even when no money moved.
@@ -116,16 +118,16 @@ A tactic with two parts gets two verdicts. A sponsored event is fine and its key
 | Press release or widget with keyword link text | Outside | Brand or plain address text |
 | Scholarship or award run only for links | Outside | Run it for students, or do not run it |
 | Required link in a contract or licence | Outside | Ask for credit by name and make the link optional |
-| Paying a strong site to host your page so it ranks | Outside | Advertise there for its readers and keep the page out of search |
+| Paying a strong site to host your page so it ranks | Outside | Advertise there for its readers, with a label and marked links. Google calls this its site reputation policy, and what follows differs inside and outside the European Economic Area |
 
 Every tactic, with the policy topic to find, is in `references/tactic-table.md`.
 
 ## What usually happens when the line is crossed
-Give these as likelihoods, not promises.
-- Most often nothing visible. Links judged manipulative are ignored, so the money buys no benefit and nobody is told.
-- For a large or obvious pattern, a manual action for unnatural links, shown in Search Console.
-- A site that sells followed links can lose the ability to pass any value at all.
-- Value lost when bad links are discounted does not come back after a clean up. Prevention is the only real strategy.
+Give these as possibilities, not promises. Google does not publish how often each one happens.
+- Nothing visible. Google says its systems can remove the effect of spammy links, so the money may buy no benefit and nobody is told.
+- A manual action for unnatural links to the site, shown in Search Console. It can cover part of the site or all of it.
+- For a site that sells followed links, a manual action of its own, for unnatural links from the site.
+- Value lost when a link spam update discounts links does not come back after a clean up. Google says so on its page about spam updates.
 - Rented links end when the payment ends.
 
 A lift in rankings soon after buying links proves little. Ask what else changed in the same weeks before crediting them.
@@ -151,7 +153,7 @@ Many businesses buy placements. Whether to is their decision. The job is to make
 | A manual action in Search Console | Work through the clean up below |
 | No manual action, a history of bought links | Stop buying. Ask for removal or a sponsored mark where you have a contact. Put the effort into earned links |
 | Random spammy links you did not create | Usually ignored. Watch for a manual action and do nothing else |
-| Thinking about a disavow file | Read Google's own disavow help page first. The working rule here is to use it only with a manual action, or with a large number of paid or spammy links you created that are likely to bring one. Never disavow because a tool scores links as toxic. Disavowing good links can hurt |
+| Thinking about a disavow file | Read Google's own disavow help page first. It says most sites do not need the tool. It is meant for a considerable number of spammy or artificial links that have caused a manual action or are likely to. Never disavow because a tool scores links as toxic. Used wrongly it can harm the site |
 
 ### Clean up after a manual action
 1. **Read the notice in full.** Note whether it covers the whole site or part of it, and any example addresses given. Save a copy with the date.
@@ -160,7 +162,7 @@ Many businesses buy placements. Whether to is their decision. The job is to make
 4. **Open every row you mean to act on.** Do not sort by a toxicity score.
 5. **Act in this order.** Links on your own properties first, then those where you have a contact, then the rest. Ask for a mark or removal. One request and one reminder.
 6. **Keep the log.** Address, date asked, answer, state today. This is the evidence.
-7. **Disavow only the bought or made links that could not be changed.** Use the domain form for a site that exists to sell links and a single address for a decent site with one bad page. Keep the file.
+7. **Disavow only the bought or made links that could not be changed.** Use the domain form for a site that exists to sell links and a single address for a decent site with one bad page. Do not list every link you have. Google does not count that as an honest effort and may refuse the request. The tool does not work on a Domain property in Search Console, so use a property for the full address. Keep the file.
 8. **Write the request.** What happened, what was done with counts, what will stop it happening again. No blame, no excuses, no claims that cannot be shown.
 9. **Wait for the answer before filing again.** If it is refused, look at the examples in the reply and widen the work.
 
@@ -169,7 +171,7 @@ The layout for the log and the request is in `references/wording.md`.
 ## Disclosure to readers is a separate duty
 Marking a link for search engines does not tell a human reader anything. Advertising rules in many countries require paid or gifted content to be labelled in words the reader can see. In the United States start with the Federal Trade Commission's endorsement guidance, and in the United Kingdom with the Advertising Standards Authority. This is not legal advice. Confirm what applies in each market.
 
-A label works when it is at the top, in the reader's language, in words such as Advertisement, Paid for by or We were given this product. It fails when it says partner, thanks to or a hashtag at the end, or sits only on the policy page.
+A label works when it is at the top, in the reader's language, in plain words such as Advertisement or We were given this product free by the brand. It fails when it is vague, sits among hashtags at the end or appears only on the policy page. Regulators differ on words. On 26 December 2026 the United Kingdom page on [recognising ads](https://www.asa.org.uk/advice-online/recognising-ads-social-media.html) preferred Ad or Advert and advised against Sponsored and Gifted, while the United States page of [questions about endorsements](https://consumer.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking) accepted Gifted by with the brand's name when the product was all that was given. Open the page for the reader's country before you choose.
 
 ## Done when
 - The policy page was opened and the matching line is quoted with its date, or the answer opens by saying it was not.

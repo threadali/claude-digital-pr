@@ -157,7 +157,7 @@ Questions for a seller, how to read the answers and two short messages are in `r
 3. The link text is the brand or plain words.
 4. A paid piece is labelled where a reader sees it.
 5. The page can be found from the site's own navigation, and it is not blocked from search.
-6. Look again after about a month. Some links are changed or removed once the invoice is paid.
+6. Look again after about a month, in case the link was changed or removed once the invoice was paid.
 
 ## Done when
 - Every site has a verdict, a reason in one line and the date.
@@ -211,3 +211,5 @@ Action. Pitch the first, write to the second with a talk for its members, drop t
 
 ## Limits
 Say which checks used real data and which were not checked, that traffic and authority figures are third party estimates, and that a verdict is a judgement about risk, not a prediction of what a search engine will do.
+
+The working numbers, the ranking points and the one month recheck are starting values. Change them to fit your own results, and say so when you do.

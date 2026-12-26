@@ -1,27 +1,27 @@
 # Every common link tactic against Google's policy
 
-The verdicts are this skill's reading. The words are Google's and live on its own page, in the link spam section of the [spam policies](https://developers.google.com/search/docs/essentials/spam-policies). Open it, find the topic below, and copy the current line into your answer with the date. Google edits the page, so a topic may have moved, changed or gone. If you cannot find it, say so.
+The verdicts are this skill's reading. The words are Google's and live on its own page, in the link spam section of the [spam policies](https://developers.google.com/search/docs/essentials/spam-policies). Open it, find the topic below, and copy the current line into your answer with the date. Google edits the page, so a topic may have moved, changed or gone. If you cannot find it, say so. The topics below were all on the page on 26 December 2026.
 
 ## Topics to find on the page
 | Ref | Look for the part about |
 |---|---|
-| A | Buying or selling links |
+| A | Buying or selling links for ranking purposes |
 | B | Money for posts that contain links |
 | C | Goods or services given for links |
 | D | Products sent to someone who then writes and links |
 | E | Swapped links and partner pages made for swapping |
 | F | Programs or services that create links automatically |
-| G | Links required by terms, a contract or a similar arrangement |
+| G | Links required by terms, a contract or a similar arrangement, where the other side is not free to qualify the link |
 | H | Text adverts whose links are not qualified |
 | I | Advertorials and native advertising with links that pass credit |
 | J | Optimised link text in articles, guest posts or releases placed on other sites |
 | K | Weak directories and bookmark sites |
-| L | Links built into widgets that spread across sites |
+| L | Links with keywords, hidden links or weak links built into widgets that spread across sites |
 | M | Links spread through footers and templates |
 | N | Forum comments and signatures with optimised links |
 | O | Low value content made mainly to influence links and rankings |
 
-Outside the link spam section, look for site reputation abuse, which is about pages by third parties placed on a strong site to borrow its standing, and for hacked content.
+Outside the link spam section, look for the site reputation policy, which is about pages by third parties placed on a strong site mainly to borrow its ranking signals, and for hacked content. Many people still call the first one site reputation abuse. Honest advertorials made for the publication's own readers, and press release services, are listed there as fine. The page also describes different consequences inside and outside the European Economic Area, so read the part for the reader's country.
 
 ## The tactics
 | Tactic | Verdict | Condition or mark | Topic to find |
@@ -48,15 +48,15 @@ Outside the link spam section, look for site reputation abuse, which is about pa
 | Paid guest post with a followed link | Outside | Money for a link that passes credit | A, B |
 | Niche edit or paid link insertion, followed | Outside | The same | A, B |
 | Rented links, paid monthly | Outside | The same, and the link ends with the payment | A, B |
-| Sitewide or footer link package | Outside | The easiest paid pattern to detect | A, M |
+| Sitewide or footer link package | Outside | Paid, and repeated through a template | A, M |
 | Link exchange at scale, including three way swaps | Outside | A programme of swaps | E |
 | Private blog network or a ring of owned sites | Outside | Content made to pass links | O |
 | Requiring a followed link in a data licence or partner contract | Outside | Ask for credit. Do not require it | G |
 | Widget or badge with keyword link text | Outside | Use brand link text and it becomes conditional | L |
 | Keyword link text in distributed press releases | Outside | Use brand or plain address | J |
 | Automated link building, comment spam and forum signature links | Outside | Made at scale with no editor involved | F, N |
-| Paying a strong site to host your page so that it ranks | Outside | Site reputation abuse | Site reputation abuse policy |
-| Links placed through hacked sites or without the owner's permission | Outside and unlawful | Not explained as a how to. Not carried out | Hacked content policy |
+| Paying a strong site to host your page so that it ranks | Outside | Third party content published there mainly for its ranking signals | Site reputation policy |
+| Links placed through hacked sites or without the owner's permission | Outside, and it may be against the law | Not explained as a how to. Not carried out | Hacked content policy |
 
 ## Reading a verdict
 | Verdict | What it means for a plan |
