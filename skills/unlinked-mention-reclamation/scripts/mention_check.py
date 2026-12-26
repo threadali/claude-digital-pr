@@ -89,7 +89,7 @@ def check(source, brands, domain, timeout):
         return row
     text = re.sub(r"[ \t\r\f\v]+", " ", "".join(page.text))
     for brand in brands:
-        for m in re.finditer(r"(?<!\w)" + re.escape(brand) + r"(?!\w)", text, re.I):
+        for m in re.finditer(r"(?<!\w)" + r"\s+".join(map(re.escape, brand.split())) + r"(?!\w)", text, re.I):
             row["mentions"] += 1
             if not row["context"]:
                 start = max(text.rfind("\n", 0, m.start()), text.rfind(". ", 0, m.start())) + 1
