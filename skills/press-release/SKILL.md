@@ -113,7 +113,7 @@ Write the parts in the order that exposes weak news early, not the order they ar
 Offer the repaired words to the speaker as a draft. They choose the final wording, and the approval is kept in writing.
 
 ## Step 4. Keep the links honest
-One to three links, each shown as the brand name or the plain address. Google lists links with optimised anchor text in press releases distributed on other sites as link spam, and most wire services mark their links so they pass no ranking credit anyway. A release is for the news. Links come from the coverage a good story earns.
+One to three links, each shown as the brand name or the plain address. Keep search phrases out of the link text, because that is the pattern search engines warn about. Read the wire service's own terms, or ask it in writing, to learn how it marks links. Plan on no ranking value either way. A release is for the news. Links come from the coverage a good story earns.
 
 ## Step 5. Check it
 ```
