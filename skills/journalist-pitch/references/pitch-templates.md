@@ -101,6 +101,27 @@ The local table is here: [address]
 [Phone]
 ```
 
+## Broadcast offer
+```
+Subject: [Town or subject]: [the finding], guest available [day]
+
+Hi [First name],
+
+[The finding in one sentence with the figure.]
+
+[Guest name], [role], can explain [the one thing listeners will want to know] in plain words. They are in [town] and free [two times], in person, by phone or by video.
+
+For pictures, you could film [the place or process], and [who gives permission] has agreed.
+
+Would this suit [programme or slot]?
+
+[Name]
+[Role, company]
+[Phone]
+```
+
+Name a filming place only when permission is real. Give a phone number that will be answered during the programme's working hours.
+
 ## The follow up
 ```
 Subject: Re: [the original subject]

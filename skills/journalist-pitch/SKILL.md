@@ -11,6 +11,38 @@ A journalist decides in seconds. The subject line has to sound like a story, the
 
 **Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
+## Ground rules
+- **Go ahead without asking.** Drafting, trimming, rewriting, three subject lines, running the check, writing the follow up for later.
+- **Ask first.** Naming a customer, releasing an unpublished figure, offering an exclusive, setting an embargo, promising an expert's time, contacting someone who has asked not to be contacted.
+- **Never.** Send the email. Invent a recent article, a figure, a quote, a journalist's opinion or an email address. Ask for a link. Offer money, a gift or advertising spend. Offer one exclusive to two outlets.
+
+## Where the facts come from
+Use these in order and note the source beside each fact in your working notes.
+1. The study page, release or records the person supplied.
+2. A named person at the business who confirms it in writing.
+3. The journalist's own published pieces, opened and read today.
+4. An official public source, opened today, for any outside figure.
+
+When two sources disagree, such as 38 percent on the page and 36 percent in the brief, stop and ask which is right. Do not pick one, do not average them and do not write around it. Leave the figure out until it is settled.
+
+## Pick the case
+The case decides the length, the opening and the ask. Name the case at the top of your answer.
+
+| Case | What changes | Layout |
+|---|---|---|
+| Data story | Finding and sample come first. Offer the cut for their readers | A data story |
+| Comment on a running story | Speed beats polish. The quote is in the email, not promised | Expert comment |
+| Launch, hire, funding or event | Lead with what changes for the reader. The company news is the second sentence | A data story, with the date and the price in place of the sample |
+| Exclusive | One outlet, one deadline, and a plan for a no | An exclusive |
+| Embargo | Agreement comes before detail unless they are known to accept embargoes | Under embargo |
+| Local paper or radio | The town is in the subject. A local person who can be photographed or recorded | A local angle |
+| Broadcast | Offer a voice, a place to film and a time. Say where the person is | Broadcast offer |
+| Newsletter or independent writer | Shorter still. Name the section of the newsletter it suits | A data story, cut to about 100 words |
+| Follow up | One new thing and nothing repeated | The follow up |
+| Review of a draft they wrote | Score it, quote the faults, then rewrite it once | Whatever case the draft is |
+
+All layouts are in `references/pitch-templates.md`.
+
 ## Before you start (restate in five lines)
 1. The story in one sentence, with its strongest number.
 2. The journalist. Name, outlet, beat and one recent piece of theirs that this connects to.
@@ -19,6 +51,14 @@ A journalist decides in seconds. The subject line has to sound like a story, the
 5. Timing. Any embargo, launch date or deadline.
 
 If there is no recent piece by this journalist to point at, say so and send the person to `media-list-builder`. Do not invent one.
+
+## Confirm only when the answer changes the work
+| Question | Recommended | If there is no answer |
+|---|---|---|
+| Is this going to one outlet first or to the whole list | The whole list, unless one outlet clearly matters most | Write it with no mention of an exclusive |
+| May the customer or case in the story be named | Only with written permission | Describe them by type and town |
+| Is the expert free this week, and when | Two real slots | Write `[expert's times]` and list it as a gap |
+| Which figure is right when two disagree | None. They must say | Leave the figure out |
 
 ## The parts of the pitch
 | Part | Its job | Limit |
@@ -39,15 +79,19 @@ The whole email stays under 200 words. Shorter is better.
 In the Muck Rack State of Journalism 2025 survey most journalists wanted pitches by email, under 200 words, before noon, and half said one follow up is fine when it comes three to seven days later. The top reasons for deleting a pitch were that it was not relevant to them, that it read like an advert and that it looked like a mass email. The figures and their source are in `references/what-journalists-want.md`. Check the current edition before quoting them.
 
 ## The method
-1. **Write three subject lines.** Each one is a headline the outlet could print. Pick the plainest.
-2. **Write the why you line** from a real recent piece. Name what it covered. No flattery.
-3. **Lead with the finding.** The number goes in the first two sentences.
-4. **Add their cut** when the data has one. A regional writer wants the regional figure.
-5. **Give the proof in one line** with one link. No attachments on a first email.
-6. **Offer a person and make the ask.**
-7. **Run the check.**
-8. **Write the follow up** now, to send only if there is no reply.
-9. **Add the send notes.** Morning in the journalist's time zone, Tuesday to Thursday for planned stories, straight away for news.
+1. **Read three recent pieces by this journalist.** Look for beat, format, who they quote and the kind of figure they use. Stop when the last three pieces are on another subject or older than about six months, because the beat may have changed. Send the row back to `media-list-builder`.
+2. **Search the outlet for the story.** If they ran it already, the pitch must add something their piece did not have, or go elsewhere.
+3. **Write the one sentence version.** Who found or did what, how big, compared with what. If it needs the word and twice, there are two stories. Choose one.
+4. **Write three subject lines.** One plain finding, one local or sector cut, one built on the consequence for the reader. Pick the plainest that the outlet could print.
+5. **Write the why you line** from a real piece. Name what it covered or the question it left open. No praise. If there is no honest link, cut the line and open on the finding.
+6. **Lead with the finding.** The number goes in the first two sentences with its comparison, its place and its period.
+7. **Add their cut** when the data has one. A regional writer wants the regional figure, a trade writer wants the sector figure.
+8. **Give the proof in one line** with one link. Sample, dates and method in a few words. Open the link in a private window to prove it loads with no login.
+9. **Offer a person and make the ask.** One person, two times, one question.
+10. **Cut it.** Remove each sentence in turn. If the story survives, leave it out.
+11. **Run the script, then the read through.** Both are below.
+12. **Write the follow up** now, to send only if there is no reply.
+13. **Add the send notes.** Morning in the journalist's time zone, Tuesday to Thursday for planned stories, straight away for news.
 
 ## Check it before it goes
 ```
@@ -65,6 +109,33 @@ Verdict  Ready for a human read. Check the facts and the name, then send.
 ```
 
 The script reads a plain text file whose first line is the subject. It flags length, hype words, filler openers, mass email greetings, leftover placeholders, requests for a link, offers of payment, attachments and a missing figure or ask. Use `--kind followup` for a follow up. Use `python3` if `python` is not found. A pass means the shape is right. It cannot tell whether the facts are true or the journalist is the right one.
+
+## Read it yourself
+The script counts words and spots phrases. It cannot see a wrong name, a stale article or a figure that does not match the page. Work through `references/pitch-checks.md`, which lists every check with its fault and its fix. Read the pitch aloud once as the journalist and once as their editor. When you report a fault, quote the exact words and say where they are, such as subject, line 1 or sign off.
+
+## Score a draft
+Use this when reviewing a pitch. Score from the checks, not from an impression.
+
+| Part | Points | Full marks | Half marks | None |
+|---|---|---|---|---|
+| Fit with this journalist | 25 | A recent piece makes the match obvious | Right beat, generic reason | No evidence they cover it |
+| The finding | 20 | New, specific, in the first two sentences | Present but buried or vague | The company is the story |
+| Proof | 15 | Sample, dates and an open link | One of the three is missing | A bare claim |
+| Subject line | 15 | Could be their headline | Clear but flat | Trick, hype or a label |
+| Person and ask | 15 | Named person, real times, one question | A person but no times, or two asks | Neither |
+| Length and voice | 10 | Fits the limit and has no hype | Slightly over, or one or two hype words | Reads like an advert |
+
+- **85 or more.** Ready for the person to approve once the facts are confirmed.
+- **70 to 84.** Fix the listed faults, then score again.
+- **Under 70.** Rewrite from the one sentence version.
+- **Hold whatever the score** when a fact is wrong or unproven, a quote is unapproved, the journalist's piece could not be opened, or the pitch asks for a link or offers payment.
+
+## Fix it, smallest first
+1. **Minutes.** Correct the name and outlet. Delete filler openers and hype. Fill or remove placeholders. Move an attachment to a link. Trim the sign off to three lines.
+2. **Small.** Move the finding to the first two sentences. Rewrite the subject. Merge two asks into one. Add the sample and dates.
+3. **Medium.** Pull the cut that fits these readers from the data. Get the expert's times. Replace a vague line about their work with a real reference.
+4. **Large.** The story is weak or is not theirs. Go back to `story-angles` for the story or `media-list-builder` for the person. Better wording will not rescue it.
+5. **Needs approval.** New figures, a named customer, a quote, an exclusive or an embargo.
 
 ## Exclusive or embargo
 | Offer | Use it when | Wording rule |
@@ -87,13 +158,39 @@ One follow up, three to seven days after the first email, under 100 words. It mu
 - A claim of friendship or of having loved their work when you have not read it.
 - A figure, quote or customer that is not real and approved.
 
+## When they answer
+| They say | Do |
+|---|---|
+| Yes, send more | Send exactly what was promised, within the hour if you can. Put the key figures in the email itself |
+| A question you cannot answer | Say so, name who can and give a time. Never guess to be helpful |
+| Can I have it alone | Check who already has it. If others do, say so at once |
+| What is your deadline for me | Give the true one. Do not invent urgency |
+| Can you prove this figure | Send the method note and the calculation. If it does not hold, withdraw it openly |
+| Can the expert say it differently | The expert decides. Do not rewrite a quote without them |
+| Not for me | Thank them in one line. Ask nothing more unless they offered a name |
+| Please stop emailing me | Confirm once and mark the row do not contact |
+| It ran with an error | Ask for a correction of the fact only, with the evidence. The wording is in the `crisis-communications` templates |
+
+## Done when
+- The finding, every figure and every name match a source you opened.
+- The journalist's piece named in the pitch exists, is theirs and says what the pitch says it does.
+- `pitch_check.py` ends in ready for a human read, or each remaining flag has a reason written beside it.
+- Every check in `references/pitch-checks.md` is ticked, marked not applicable or listed as open.
+- No placeholder is left in the version to send.
+- The follow up adds one thing that the first email does not contain.
+- The person has been told what to approve. You have sent nothing.
+
+Read the final version once more after the last edit. Late edits are where a wrong name or a broken link gets in.
+
 ## Output format
-1. Three subject line options with the pick marked.
-2. The pitch in a code block, ready to paste.
-3. The word count and the result of the check, or "check not run" with the reason.
-4. The follow up in a code block.
-5. Send notes. Who, when, time zone.
-6. Anything not verified. The recent piece, a figure, a quote approval.
+The email texts are code blocks so they can be pasted. The score sheet is a table. Everything else is short bullets with each point made once.
+1. The case and, for a review, the score sheet with the exact words behind each lost point.
+2. Three subject line options with the pick marked.
+3. The pitch in a code block, ready to paste.
+4. The word count and the result of the check, or "check not run" with the reason.
+5. The follow up in a code block.
+6. Send notes. Who, when, time zone.
+7. Still open. The recent piece, a figure, a quote approval, anything not verified, each with who can settle it.
 
 ## Worked example
 A made up business and journalist. The story came from `story-angles` and the page from `data-story-campaign`.
@@ -134,7 +231,35 @@ Dana is free Thursday morning if a comment helps.
 Alex
 ```
 
-More layouts for expert comment, exclusives, embargoes and local angles are in `references/pitch-templates.md`.
+### A weak draft, reviewed
+The same made up story as somebody first wrote it.
+
+```
+Subject: Exciting news from Brightside Kitchens
+
+Hi there,
+
+We are a leading provider of innovative kitchens and are thrilled to share our new report. Prices have gone up a lot. Please see the attached PDF and include a link to our website.
+```
+
+| Part | Score | The words that lost the points |
+|---|---|---|
+| Fit | 0 of 25 | "Hi there" with no sign of who it is for |
+| Finding | 0 of 20 | "Prices have gone up a lot" has no figure, place or period |
+| Proof | 0 of 15 | "attached PDF" with no sample, dates or open page |
+| Subject | 0 of 15 | "Exciting news" says nothing and names the company |
+| Person and ask | 0 of 15 | The only request is for a link |
+| Length and voice | 5 of 10 | Short, with "leading provider", "innovative" and "thrilled" |
+
+Total 5 of 100. Rewrite from the one sentence version, which gives the pitch above.
+
+## Hand off
+| Next | Skill | Give it |
+|---|---|---|
+| More people for the same story | `media-list-builder` | The one sentence version and the cuts available |
+| They want an interview | `media-interview-prep` | The pitch, the journalist's three pieces and the time |
+| It ran with no link | `unlinked-mention-reclamation` | The address of the piece |
+| Log the outcome | `pr-coverage-report` | Outlet, name, date sent, date followed up, reply |
 
 ## Related skills
 `media-list-builder`, `story-angles`, `data-story-campaign`, `press-release`, `newsjacking`, `journalist-requests`, `media-interview-prep`.
