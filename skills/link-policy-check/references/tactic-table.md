@@ -1,30 +1,30 @@
 # Every common link tactic against Google's policy
 
-The policy lines are from the link spam section of [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies). Lines in quotation marks are Google's wording. The rest are summaries. Open the page and read the current text before relying on any line, because Google edits it.
+The verdicts are this skill's reading. The words are Google's and live on its own page, in the link spam section of the [spam policies](https://developers.google.com/search/docs/essentials/spam-policies). Open it, find the topic below, and copy the current line into your answer with the date. Google edits the page, so a topic may have moved, changed or gone. If you cannot find it, say so.
 
-## What Google names as link spam
-| Ref | Policy line |
+## Topics to find on the page
+| Ref | Look for the part about |
 |---|---|
-| A | "Buying or selling links for ranking purposes" |
-| B | "Exchanging money for links, or posts that contain links" |
-| C | "Exchanging goods or services for links" |
-| D | "Sending someone a product in exchange for them writing about it and including a link" |
-| E | "Excessive link exchanges" and "partner pages exclusively for the sake of cross-linking" |
-| F | "Using automated programs or services to create links to your site" |
-| G | Requiring a link as part of a terms of service, a contract or a similar arrangement |
-| H | "Text advertisements or text links that don't block ranking credit" |
-| I | Advertorials or native advertising where payment is received for articles with links that pass ranking credit |
-| J | Links with optimised anchor text in articles, guest posts or press releases distributed on other sites |
-| K | "Low-quality directory or bookmark site links" |
-| L | "Keyword-rich, hidden, or low-quality links embedded in widgets that are distributed across various sites" |
-| M | "Widely distributed links in the footers or templates of various sites" |
-| N | Forum comments with optimised links in the post or signature |
-| O | "Creating low-value content primarily for the purposes of manipulating linking and ranking signals" |
+| A | Buying or selling links |
+| B | Money for posts that contain links |
+| C | Goods or services given for links |
+| D | Products sent to someone who then writes and links |
+| E | Swapped links and partner pages made for swapping |
+| F | Programs or services that create links automatically |
+| G | Links required by terms, a contract or a similar arrangement |
+| H | Text adverts whose links are not qualified |
+| I | Advertorials and native advertising with links that pass credit |
+| J | Optimised link text in articles, guest posts or releases placed on other sites |
+| K | Weak directories and bookmark sites |
+| L | Links built into widgets that spread across sites |
+| M | Links spread through footers and templates |
+| N | Forum comments and signatures with optimised links |
+| O | Low value content made mainly to influence links and rankings |
 
-Separate from link spam, the site reputation abuse policy covers third party pages published on a strong site mainly to borrow that site's ranking signals.
+Outside the link spam section, look for site reputation abuse, which is about pages by third parties placed on a strong site to borrow its standing, and for hacked content.
 
 ## The tactics
-| Tactic | Verdict | Condition or mark | Policy line |
+| Tactic | Verdict | Condition or mark | Topic to find |
 |---|---|---|---|
 | Data led digital PR and earned coverage | Inside | The journalist decides. Nothing is paid for the link | None applies |
 | Expert quotes through journalist request platforms | Inside | Platform fees are fine. Do not pay for the quote or the link | None applies |
@@ -54,7 +54,7 @@ Separate from link spam, the site reputation abuse policy covers third party pag
 | Requiring a followed link in a data licence or partner contract | Outside | Ask for credit. Do not require it | G |
 | Widget or badge with keyword link text | Outside | Use brand link text and it becomes conditional | L |
 | Keyword link text in distributed press releases | Outside | Use brand or plain address | J |
-| Automated link building, comment spam and forum signature links | Outside | Named directly | F, N |
+| Automated link building, comment spam and forum signature links | Outside | Made at scale with no editor involved | F, N |
 | Paying a strong site to host your page so that it ranks | Outside | Site reputation abuse | Site reputation abuse policy |
 | Links placed through hacked sites or without the owner's permission | Outside and unlawful | Not explained as a how to. Not carried out | Hacked content policy |
 
