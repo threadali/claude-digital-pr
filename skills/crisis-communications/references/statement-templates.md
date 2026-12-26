@@ -2,8 +2,29 @@
 
 Replace every bracket with a confirmed fact. If a fact is not confirmed, say it is not yet known. Have the person who owns the response approve the final words, and legal counsel where the skill says so.
 
+These are general starting points, not legal advice, and no lawyer has reviewed them. None of them is a legal notice.
+
+## Safety warning
+Use when people may be in danger. It goes out as soon as there is good reason to believe the danger is real. Call counsel and the safety authority at the same time. For a medicine, a medical device or a safety system, get the instruction from the authority or a clinician first and without delay.
+
+```
+[Date and time]
+
+[Product, place or service, with batch, dates or area] may [the danger, in plain words].
+
+Please [the one thing to do now].
+
+If [signs that somebody needs help], [call emergency services or get medical advice] at once.
+
+We will update this page by [time]. Help is available at [phone, staffed now].
+
+[Name, role]
+```
+
+Leave out the cause, fault, other companies and anything about people already hurt. A formal recall notice comes from counsel and the authority.
+
 ## Holding statement
-Use within the first hour, when little is confirmed.
+Use within the first hour, when little is confirmed. At level 3 counsel reads it before it goes.
 
 ```
 [Date and time]
@@ -31,7 +52,7 @@ If you are affected and need help, contact [route].
 
 Our team is working to restore it. [What is known about the cause, or: We do not yet know the cause.]
 
-[Your data is not affected. Or: We are checking whether any data is affected and will say as soon as we know.]
+[Only if it has been checked: Your data is not affected. Or: We are checking whether any data is affected and will say as soon as we know.]
 
 Next update by [time]. Live status: [address]
 
@@ -40,20 +61,24 @@ We are sorry for the disruption.
 [Name, role]
 ```
 
-When it is fixed, follow with what happened, how long it lasted, what was done and what will change.
+When it is fixed, follow with what happened, how long it lasted, what was done and what will change. If people were harmed, or you are in a regulated sector such as finance, health or telecoms, counsel clears the cause first.
 
 ## Data incident
-Counsel reviews this before it goes.
+Counsel reviews this before it goes. It is a public statement, not the legal notice to the people affected or to a regulator. The law may set what that notice says, who gets it, how and by when. Links are in `references/legal-duties.md`.
+
+Keep a line only if it is true today. Say that people are being contacted, or that the regulator has been told, only when that has happened or has begun.
 
 ```
 [Date]
 
-On [date] we found that [what happened, plainly]. We are contacting everyone affected directly.
+On [date] we found that [what happened, plainly]. [If it is happening: We are contacting everyone affected directly.]
 
 What was involved: [the kinds of information].
-What was not involved: [for example payment card numbers, passwords], as far as we know today.
+[If it has been checked: What was not involved: for example payment card numbers, as far as we know today.]
 
-What we have done: [contained the cause, reset access, brought in specialists, informed the regulator].
+What this could mean for you: [the likely effects, plainly].
+
+What we have done: [contained the cause, reset access, brought in specialists, informed the regulator, each only if done].
 
 What you should do: [specific steps, such as change a password or watch for suspicious messages].
 
@@ -61,12 +86,14 @@ We will never ask for your password by email or phone.
 
 Help is available at [route], [hours].
 
-We are sorry. Looking after your information is our responsibility and we fell short.
+We are sorry that this has happened to your information. [Any line that accepts fault, only if counsel has cleared it.]
 
 [Name, role]
 ```
 
 ## Apology
+This text accepts fault. Where a claim, an injury, a regulator or an insurer may be involved, counsel clears every line before it goes. The remedy needs the approval of counsel and the insurer too.
+
 ```
 [Date]
 
@@ -90,7 +117,9 @@ Leave out the word if, the phrase mistakes were made, and any sentence that begi
 Hi [name], I am sorry this happened. That is not the experience we want anyone to have. I would like to put it right. Could you send your details to [route] so I can look into it today? [First name], [role]
 ```
 
-Reply once in public. Do the rest in private. Never argue the facts in the replies.
+Reply once in public. Do the rest in private. Never argue the facts in the replies. Never mention anything from the person's record.
+
+In health, finance, law or care, even this reply can reveal that the person is a patient or client. Use a general line that confirms nothing, such as an invitation for anyone with a concern to contact a named route, and have counsel clear it.
 
 ## Reply to a journalist asking for comment
 ```
@@ -107,7 +136,7 @@ I am on [phone] until [time] if anything needs checking.
 [Name]
 ```
 
-Send it before their deadline. If more time is needed, say so and give a time.
+At level 3 counsel reads it first. Send it before their deadline. If more time is needed, say so and give a time.
 
 ## Correction request
 For errors of fact only.
@@ -130,7 +159,7 @@ Would you be able to correct it? I am happy to provide anything further.
 [Phone]
 ```
 
-Do not ask for changes to opinion, tone or emphasis.
+Do not ask for changes to opinion, tone or emphasis. Do not say that the writer lied, and do not mention legal action. If you think the piece is defamatory, that is a question for counsel.
 
 ## Internal note to staff
 ```
@@ -142,14 +171,20 @@ Team,
 
 If a customer asks, please say: "[one approved sentence]" and pass them to [route].
 
-If a journalist or anyone outside the company asks, please do not comment. Pass the enquiry to [name] at [contact].
+If a journalist asks for the company's view, please pass the enquiry to [name] at [contact]. Only [name] speaks for the company.
+
+Nothing in this note stops you from raising a concern with us, a regulator, the police or your union, or from talking with colleagues about your work.
 
 Next internal update at [time].
 
 [Name]
 ```
 
+At level 3 counsel reads this note before it goes, because staff notes leak and because laws protect what staff may say. For job losses, do not use it. Counsel and HR write that notice.
+
 ## Question and answer sheet
+At level 3 counsel clears the answers on cause, responsibility, earlier cases and remedies.
+
 Prepare honest answers to these before speaking to anyone.
 
 | Question | Answer |

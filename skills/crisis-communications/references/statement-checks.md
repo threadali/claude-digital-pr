@@ -2,6 +2,10 @@
 
 Tick each line, mark it not applicable, or list it as open. Quote the words that fail. Lines marked **stop** hold the text until they are fixed. In the first hour, do the stop lines only and come back for the rest.
 
+A safety warning needs only A1, B1, B4 and E1 before it goes. The danger may be suspected and not proved, as long as the text says may. The other stop lines never hold it back.
+
+This list is general information, not legal advice, and no lawyer has reviewed it.
+
 ## Facts
 - [ ] **A1. Every fact is on the known list with a source and a time. Stop.** Fault if it came from a chat message or a guess. Move it to suspected and take it out.
 - [ ] **A2. Numbers are described as so far.** Fault if a count is given as final on the first day. Add the time of the count.
@@ -14,11 +18,11 @@ Tick each line, mark it not applicable, or list it as open. Quote the words that
 
 ## People
 - [ ] **B1. The safety or protection step is first. Stop.** Fault if it comes after the background. Move it up and make it one action.
-- [ ] **B2. Those harmed heard before the public did, or at the same moment. Stop.** Fix the order, not the wording.
+- [ ] **B2. Those harmed heard before the public did, or at the same moment. Stop.** After a death or serious injury, ask the police or the hospital who tells the family. Fix the order, not the wording.
 - [ ] **B3. The harm is named as they would name it.** Fault if it says inconvenience or issue. Use their words.
 - [ ] **B4. Nobody can be recognised who has not agreed. Stop.** Age, town, job and date together can name someone. Remove details.
 - [ ] **B5. Help is real.** Call the number, write to the address. Fault if it rings out, or the team answering has not been told.
-- [ ] **B6. Help does not demand something.** Fault if a refund needs a form, a waiver or silence. Take the condition out, or ask counsel why it is there.
+- [ ] **B6. Help does not demand something.** Fault if a refund needs a form, a waiver or silence. Take the condition out, unless counsel has said in writing why it is there and that it is lawful.
 - [ ] **B7. People who cannot read or hear it are reached.** Other languages, large text, a phone line, a printed notice at the door.
 
 ## Words
@@ -26,7 +30,7 @@ Tick each line, mark it not applicable, or list it as open. Quote the words that
 - [ ] **C2. No if, but or any in an apology.** Fix sorry if anyone was affected to sorry to the people it affected.
 - [ ] **C3. No shrinking words.** Small, minor, brief, limited, isolated. Fix with the number.
 - [ ] **C4. The subject of each sentence is a person or the company.** Fault for an error occurred. Write who did or did not do what, once proved and cleared.
-- [ ] **C5. No blame.** On customers, staff, a supplier or the press. Take it out.
+- [ ] **C5. No blame.** On customers, staff, a supplier or the press. Take it out. Naming someone as at fault can also bring a defamation claim, so counsel clears any name.
 - [ ] **C6. No praise of yourself.** Industry standards, long history, awards. Take it out.
 - [ ] **C7. No jokes, emoji or brand voice** when people have been harmed.
 - [ ] **C8. No technical terms without a plain meaning.** Fault for unauthorised third party access. Write that somebody got into the system.
@@ -37,14 +41,17 @@ Tick each line, mark it not applicable, or list it as open. Quote the words that
 - [ ] **D2. Each promise has an owner who agreed.** Fault if the refund team or the engineers learn it from the statement.
 - [ ] **D3. No date for a fix unless the fixing team gave it.** Say when you will next speak in its place.
 - [ ] **D4. Never again is not promised.** Say what is changing.
-- [ ] **D5. Money, credit or replacement was approved. Stop.** By a named person.
+- [ ] **D5. Money, credit or replacement was approved. Stop.** By a named person, after counsel and the insurer were asked.
 
 ## Approval and law
 - [ ] **E1. One named approver has seen this exact version. Stop.**
 - [ ] **E2. At level 3, counsel has read it. Stop.** A bare safety warning may go in parallel, with counsel told at once.
-- [ ] **E3. Duties to report were asked about.** Regulator, insurer, police, customers under contract, investors. Write who is checking each and by when. This list does not say which laws apply.
+- [ ] **E3. Duties to report were asked about.** Regulator, safety authority, insurer, police, customers under contract, the stock market. Write who is checking each and by when. Start from `references/legal-duties.md` and let counsel decide. This list does not say which laws apply.
 - [ ] **E4. Records are being kept.** Fault if messages delete themselves or somebody is tidying files. Stop the deletion and tell counsel.
 - [ ] **E5. The private version would survive being published.** Staff notes, board notes and chat all leak. Fix any line that differs from the public one.
+- [ ] **E6. A legal notice was written or cleared by counsel. Stop.** A notice about personal data, a recall notice or a notice about jobs may have set content and delivery. Fault if the press statement is being used in its place.
+- [ ] **E7. Nobody outside the team was told early, if shares or bonds are traded. Stop.** Ask counsel whether the market must be told first or at the same time.
+- [ ] **E8. Staff are not told to stay silent with everyone.** Fault if the note could be read as a ban on speaking to a regulator, the police, a union or colleagues. Limit it to speaking for the company.
 
 ## The same facts everywhere
 - [ ] **F1. Website, status page, social, email, app and phone message agree.** Read them side by side. Fix the one that lags.
