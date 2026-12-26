@@ -42,7 +42,7 @@ Tick each line, mark it not applicable or list it as open. Quote the words when 
 - [ ] **L2. Other links go to the evidence.** Fault if they go to partners or clients with no note.
 - [ ] **L3. The author line shows the interest.** Read it as a critic would.
 - [ ] **L4. Anything paid is labelled, with links marked sponsored. Stop.**
-- [ ] **L5. The outlet's rule on AI help was looked for and followed.** If they ask, tell the truth.
+- [ ] **L5. The outlet's rule on AI help was looked for before drafting and followed. Stop.** Fault if the outlet refuses AI text and any sentence came from AI. Fix by having the author write it. If they ask, tell the truth.
 
 ## Places a careless check misses
 - [ ] **H1. Text already published.** Search two sentences in quote marks. Fault if they are on the company blog or in a past post. Rewrite, or tell the editor.

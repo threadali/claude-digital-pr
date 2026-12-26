@@ -77,7 +77,9 @@ If the author will not put their name to the sharper version, use the milder one
 ## Step 2. Choose the outlet and read its rules
 Find the outlet's page for contributors or opinion submissions. Record the word count, whether it wants a pitch or a full draft, the editor's name and route, exclusivity rules and any ban on promotional links. Read three recent contributed pieces to match length and tone. If you cannot find the rules, say so and recommend asking the editor in the pitch.
 
-Most outlets want a piece nobody else has published. Offer it to one outlet at a time.
+Many outlets ask for a piece nobody else has published, so read the outlet's submission page. Offer it to one outlet at a time.
+
+Look for its rule on AI on the same page, before any drafting. Some outlets refuse text written by AI, even a few sentences of it, and some want to be told first. The submission pages of the Deseret News, the Philadelphia Inquirer and Education Week all had such a rule on 26 December 2026. Where AI text is refused, give the author the questions, the outline and the fact checks, and let them write every sentence.
 
 | Choose | When |
 |---|---|
@@ -146,10 +148,10 @@ Have the author agree the outline before you draft. Changing a claim takes a min
 
 ## Step 5. Disclose and keep links clean
 - The author line says who the author is and what they do, so a reader can see any interest.
-- If the outlet charges to publish, the piece is advertising. It must be labelled as sponsored and its links marked `rel="sponsored"`.
+- If the outlet charges to publish, the piece is advertising. It must be labelled as advertising and its links marked `rel="sponsored"`.
 - At most one link to the author's own site, with the company name or a plain description as the link text. No keyword link text and no links to sales pages. Links placed in guest articles to lift rankings are a search policy risk, so check the current rule with `link-policy-check`.
 - Do not offer the same text to two outlets, and do not republish it on your own site unless the outlet allows it.
-- If AI helped with drafting and the outlet asks, tell the truth. Many outlets have a policy on it, so check.
+- If AI helped, follow the outlet's rule. Tell the editor before sending when the rule asks for it, and always tell the truth when asked.
 
 ## Step 6. Read, approve, file
 1. Work through `references/piece-checks.md`. Read the piece yourself as the person who disagrees with it.
@@ -231,3 +233,5 @@ Founder, Brightside Kitchens
 
 ## Limits
 Say that the outlet's rules were read on the day or were not found, that the draft is the author's to rewrite, and that acceptance is the editor's decision.
+
+The pass mark of five tests, the talk length and the word counts are starting values. Change them to fit your own results, and say so when you do.
