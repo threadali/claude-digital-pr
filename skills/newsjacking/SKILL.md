@@ -142,7 +142,7 @@ Then work through `references/comment-checks.md`. Read the comment and the sourc
 1. Search the story's own words in a news search limited to the past day. Open each piece and copy the byline.
 2. Skip agency copy. The outlet's own reporter who writes the second piece is the person to reach.
 3. Look at who wrote the follow up the last time this subject was news.
-4. Check the regional and trade titles. They often start on the local or sector version when the nationals are finishing.
+4. Check the regional and trade titles. They may start on the local or sector version when the nationals are finishing.
 5. Look at what those writers posted today. A request for sources beats any pitch.
 6. Order them by who still has a piece to write. Someone who published an hour ago may be updating it or may be done.
 
@@ -260,3 +260,5 @@ The same made up firm. A family is taken to hospital after a gas leak during a k
 
 ## Limits
 Say that the story's facts were taken from the reports supplied or found and may change, that the comment is a draft until the expert approves it, and that no journalist was confirmed as writing on it unless you checked.
+
+The score, the three hour window and the minutes inside it are starting values. Change them to fit your own results, and say so when you do.

@@ -260,3 +260,5 @@ Risk notes. One paid placement carries a followed link and needs the sponsored m
 
 ## Limits
 Say which outcome data was supplied and which was missing, that link counts differ between tools, that brand search and ranking changes have many causes, and that the script reads only what is in the ledger.
+
+The points, the score bands and the number of pieces to open are starting values. Change them to fit your own results, and say so when you do.

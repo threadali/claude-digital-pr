@@ -7,7 +7,7 @@ metadata:
 
 # Digital PR strategy
 
-Press coverage does three jobs. It puts the business in front of readers who trust the outlet, it earns links and mentions that search engines and AI assistants count, and it gives sales something to point at. This skill decides whether PR is worth the hours right now, picks the kinds of PR that fit, and lays out the first 90 days.
+Press coverage does three jobs. It puts the business in front of readers who trust the outlet, it earns links that search engines use as a signal and mentions that AI assistants may pick up, and it gives sales something to point at. This skill decides whether PR is worth the hours right now, picks the kinds of PR that fit, and lays out the first 90 days.
 
 **Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
@@ -194,7 +194,7 @@ Do not count advertising value equivalency. It prices coverage as if it were an 
 - Nothing is sent, posted or published without the person's yes.
 - No promise of coverage, links or rankings. Journalists decide what runs.
 - A paid wire release is a record of the news. It is not a way to earn coverage or links.
-- Budget for the slow part. Rankings that follow links often take a quarter or more to show.
+- Budget for the slow part. Allow a quarter or more before you judge rankings.
 - One person signs off quotes and one signs off figures. Name both, with a stand in for holidays.
 - Keep one shared sheet of approved facts. Every pitch, release and page is written from it.
 
@@ -284,3 +284,5 @@ A made up plumbing firm in Leeds with six vans, eight years of job records, no p
 
 ## Limits
 Say which facts were supplied and which were assumed, that outlet names were not verified unless you opened them, and that no plan can promise coverage.
+
+The signal counts, the hours table and the decision dates are starting values. Change them to fit your own results, and say so when you do.

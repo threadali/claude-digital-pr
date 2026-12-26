@@ -257,3 +257,5 @@ Founder, Brightside Kitchens. We keep records on 1,412 refits
 
 ## Limits
 Say which shows and episodes were opened and which were not, that audience sizes are rarely public and were not checked, and that the pitch is a draft for the person to send.
+
+The number of shows, recordings, months and episodes are starting values. Change them to fit your own results, and say so when you do.

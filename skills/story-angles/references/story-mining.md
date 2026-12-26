@@ -39,7 +39,7 @@ Use this when the person says there is no news. Ask only the questions that fit 
 7. Pass the count to `data-story-campaign`, which covers the sample, the method note and privacy.
 
 ## Use the calendar
-Look eight weeks ahead for quick outlets and up to six months ahead for magazines. For each date write what readers must decide or pay that week, then what the business knows about it. Useful kinds of date include the first cold spell, school terms, tax and pricing dates, holidays, big local events, new rules taking effect and the yearly release of official figures. Check every date at its official source.
+Look eight weeks ahead for quick outlets and up to six months ahead for magazines. Both are starting values, so ask each outlet for its own lead time. For each date write what readers must decide or pay that week, then what the business knows about it. Useful kinds of date include the first cold spell, school terms, tax and pricing dates, holidays, big local events, new rules taking effect and the yearly release of official figures. Check every date at its official source.
 
 ## Use the running news
 1. List three stories in the trade that ran this week.

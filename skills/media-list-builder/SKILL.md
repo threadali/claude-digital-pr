@@ -234,3 +234,5 @@ A made up kitchen firm in Sheffield with a study of its own job records. All nam
 
 ## Limits
 Say how each row was checked. Search results can be out of date, and a writer may have moved since their last piece. State that addresses were taken from public pages and were not tested.
+
+The six month limit, the share of rows to open and the number of outlets to look at are starting values. Change them to fit your own results, and say so when you do.

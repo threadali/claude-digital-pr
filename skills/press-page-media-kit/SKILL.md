@@ -72,7 +72,7 @@ When a pitch goes out today, publish these five and add the rest later.
 | Section | Content | Check |
 |---|---|---|
 | Opening line | One sentence on what the company does and for whom | A stranger understands it |
-| Press contact | A named person, an email address, a phone number and the hours they answer | Not a form alone. Journalists avoid forms |
+| Press contact | A named person, an email address, a phone number and the hours they answer | Not a form alone. A form does not say who will answer or when |
 | Boilerplate | The About paragraph in three lengths | Each can be copied whole |
 | Fact sheet | Founded, founders, location, team size, customers or markets, funding if public, key dates | Every line is true today and dated |
 | People | A bio in two lengths and a downloadable photo for each speaker | Third person, facts first |
@@ -129,7 +129,7 @@ Ask each speaker how they want to be named and described before the bio is writt
 
 State the terms in one line. Free for editorial use with a credit to the company, or to the photographer where one is named.
 
-**When there is no photographer.** Stand the person near a large window with the light on their face, a plain wall a few steps behind and the camera at eye level. Use the rear camera of a phone and send the original file, since messaging apps often shrink pictures. Take one in the workplace too. A joiner beside a bench is used before a joiner beside a plant.
+**When there is no photographer.** Stand the person near a large window with the light on their face, a plain wall a few steps behind and the camera at eye level. Use the rear camera of a phone and send the original file, since some messaging apps send a smaller copy unless you change the quality setting. Take one in the workplace too. A joiner beside a bench is used before a joiner beside a plant.
 
 ## Technical checks
 - The page lives at a plain address such as `/press/` or `/newsroom/` and is linked from the footer of every page.
@@ -201,3 +201,5 @@ A made up review of the Brightside Kitchens page before a study goes out.
 
 ## Limits
 Say which facts were supplied, which were read from the site and which are marked as gaps, and that image rights and permissions were not checked.
+
+The photo sizes and the five minute test are starting values. Change them to fit your own results, and say so when you do.

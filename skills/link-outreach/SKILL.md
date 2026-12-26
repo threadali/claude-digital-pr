@@ -184,7 +184,7 @@ One follow up, five to seven working days later, two or three lines, in the same
 When a link goes live, confirm it with the script in `unlinked-mention-reclamation` and add it to the ledger in `pr-coverage-report`.
 
 ## What a healthy funnel looks like
-Reply rates vary widely with the tactic and the quality of the list. Partner and lost link requests are answered most often because the person already knows you. Cold requests to resource pages and lists are answered far less. Judge the list by placements per hour of work, and cut a tactic that earns nothing after 30 well matched emails.
+Reply rates vary widely with the tactic and the quality of the list. Start with partner and lost link requests, because the person already knows you. Expect fewer answers from cold requests to resource pages and lists. Judge the list by placements per hour of work, and cut a tactic that earns nothing after 30 well matched emails.
 
 | The numbers show | Look at |
 |---|---|
@@ -272,3 +272,5 @@ One redirect did what fourteen emails would have tried to do.
 
 ## Limits
 Say which prospect pages you opened and which you did not, that contact details came from public pages and were not tested, and that no email guarantees a link.
+
+The group size, the 30 email cut off and the three month recheck are starting values. Change them to fit your own results, and say so when you do.

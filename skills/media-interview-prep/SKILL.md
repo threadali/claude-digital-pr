@@ -221,3 +221,5 @@ A made up case. A consumer reporter wants ten minutes by phone with Dana Example
 
 ## Limits
 Say that answers are drafts for the speaker to make their own, that figures came from the person and were not verified, and that legal or regulated subjects need the company's own counsel.
+
+The rehearsal minutes and the number of messages and figures are starting values. Change them to fit your own results, and say so when you do.

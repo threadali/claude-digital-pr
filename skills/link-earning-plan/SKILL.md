@@ -7,7 +7,7 @@ metadata:
 
 # Link earning plan
 
-Links from relevant, trusted sites still help a page rank, and mentions on those sites help a brand show up in AI answers. But links fix one problem only, which is a lack of authority. This skill checks that links are the real gap, measures the gap page by page, and builds a plan from the tactics that earn links instead of renting them.
+Links from relevant, trusted sites still help a page rank, and mentions on those sites may help a brand show up in AI answers. But links fix one problem only, which is a lack of authority. This skill checks that links are the real gap, measures the gap page by page, and builds a plan from the tactics that earn links instead of renting them.
 
 **Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
@@ -36,7 +36,7 @@ Use one tool for all counts in a table. Two tools count different things, so a g
 | Software company | Integration partners, lists and comparison pages, product data |
 | Publisher or blog | The articles are the asset. Update the ones already cited |
 | History of bought links or a manual action | Settle it with `link-policy-check` before any new outreach |
-| Rankings fell suddenly | Find the cause first. Links are rarely the reason a whole site drops in a week |
+| Rankings fell suddenly | Find the cause first. Do not assume links are the reason a whole site drops in a week |
 | No link data at all | Do Steps 1, 3, 4 and 5 from what can be seen, and mark the gap not checked |
 
 ## Before you start (restate in five lines)
@@ -143,7 +143,7 @@ Start at the top. The first four need no new content.
 | Fix lost and broken inbound links with redirects, then ask for updates | Low | Varies | `link-outreach` |
 | Partner, supplier, customer, association and membership pages | Low | High and relevant | `link-outreach` |
 | Journalist requests | Low, daily | High, many without links | `journalist-requests` |
-| Best of lists and comparison pages | Medium | High, and often quoted in AI answers | `link-outreach` |
+| Best of lists and comparison pages | Medium | High, and AI answers may quote them | `link-outreach` |
 | Resource pages | Medium | Medium | `link-outreach` |
 | Broken link replacement on other sites | Medium | Medium | `link-outreach` |
 | Data led digital PR | High | The highest ceiling | `data-story-campaign`, `journalist-pitch` |
@@ -187,7 +187,7 @@ A sponsorship or a paid listing is advertising. Its link is marked `rel="sponsor
 | The exact commercial keyword | 5 percent or less |
 
 - Treat an exact keyword share above 15 percent, or one phrase on more than 30 percent of linking sites, as a warning. These are working numbers from our own reviews, not Google rules. `pr-coverage-report` checks them from the ledger.
-- Spread links across the pages that need them. Every link pointing at one sales page with matching words is the pattern spam reviews look for.
+- Spread links across the pages that need them. Every link pointing at one sales page with matching words looks arranged.
 - Do not plan a monthly number of links for its own sake. Steady, relevant gains look and are natural. A sudden burst from weak sites is a symptom of buying.
 
 ## Step 7. Vet before outreach
@@ -278,3 +278,5 @@ A made up shop in Leeds that sells standing desks. The page for its desk categor
 
 ## Limits
 Say which link data you had, that counts from different tools do not match each other, that the anchor shares are working guides, and that rankings depend on much more than links.
+
+The page, domain, link and email counts and the hours table are starting values. Change them to fit your own results, and say so when you do.

@@ -180,3 +180,5 @@ The founder story scores 6 today, with 1 for human and 1 for provable, because n
 
 ## Limits
 Say which proof was supplied and which is assumed, and that scores are a judgement to argue with, not a measurement.
+
+The pass mark and the lead times are starting values. Change them to fit your own results, and say so when you do.

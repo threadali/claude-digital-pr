@@ -224,3 +224,5 @@ A full template and a filled example are in `references/release-template.md`. Th
 
 ## Limits
 Say which facts were supplied and which are placeholders, that quotes are drafts until the speaker approves them, and that companies with legal disclosure duties need their own counsel to review a release.
+
+The points and the score bands are starting values. Change them to fit your own results, and say so when you do.

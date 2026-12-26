@@ -56,7 +56,7 @@ I can set up [a free account, a sample, a call with the founder] so you can judg
 [Role, company]
 ```
 
-Ask for an honest look, not for a place. Do not offer payment for inclusion. A paid place on a list is advertising and must be marked as sponsored.
+Ask for an honest look, not for a place. Do not offer payment for inclusion. A paid place on a list is advertising. It needs a label for readers and a sponsored mark on the link.
 
 ## Partner, supplier or customer page
 ```
@@ -140,4 +140,4 @@ Thank you for coming back to me. We do not pay for editorial links, so I will le
 [Name]
 ```
 
-If the person decides to pay, the link is marked `rel="sponsored"` and the placement is labelled as sponsored. See `link-policy-check`.
+If the person decides to pay, the link is marked `rel="sponsored"` and the placement is labelled as advertising. See `link-policy-check`.

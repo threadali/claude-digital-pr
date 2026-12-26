@@ -119,7 +119,7 @@ The script takes web addresses or saved pages, one or many, or a text file of ad
 4. Someone at the business knows the writer.
 5. A link would send readers you want.
 
-A request about a piece from last week is answered far more often than one about a piece from three years ago. A page with none or one of the five is logged and left, unless it is easy to ask.
+Ask about recent pieces first. The writer still remembers the piece and may still be able to edit it. A page with none or one of the five is logged and left, unless it is easy to ask.
 
 ## Step 4. Choose the page to ask for
 Ask for the page that makes their sentence checkable for their readers.
@@ -226,3 +226,5 @@ Three requests from six pages. The other three still go in the ledger.
 
 ## Limits
 Say which pages were fetched and which could not be read, that search results miss some mentions, and that whether to add a link is the writer's choice.
+
+The five points and the cut off at one are starting values. Change them to fit your own results, and say so when you do.

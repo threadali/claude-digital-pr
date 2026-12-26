@@ -262,3 +262,5 @@ Score 10 of 12. Build it.
 
 ## Limits
 Say which data was supplied and which is planned, that no figure was verified at its source unless you checked it, and that privacy rules for company data differ by country and need a qualified person to confirm.
+
+The pass mark, the smallest group and the quarter change to each weight are starting values. Change them to fit your own results, and say so when you do.

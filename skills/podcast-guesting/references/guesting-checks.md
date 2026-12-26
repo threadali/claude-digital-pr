@@ -51,6 +51,6 @@ Tick each line, mark it not applicable or list it as open. Quote the words when 
 - [ ] **H1. A booking agency's fee,** or a show that charges guests under a name such as production cost.
 - [ ] **H2. The release form.** Read what rights it takes over your voice, name and picture, and whether they may be used in adverts.
 - [ ] **H3. A gap of months between recording and airing.** Fault if you mention a date, price or offer that will be over. Speak so that it still works later.
-- [ ] **H4. Automatic transcripts.** They often get names wrong. Send the host the right spelling before it goes out.
+- [ ] **H4. Automatic transcripts.** They can get names wrong. Send the host the right spelling before it goes out.
 - [ ] **H5. The chat before the recording starts.** Ask whether it is being recorded.
 - [ ] **H6. The same story on every show.** Fault if a listener could hear it three times in a month. Rotate the case.
