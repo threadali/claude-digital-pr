@@ -11,11 +11,44 @@ When a writer has already named the business, the hard part is done. They know i
 
 **Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
+## Ground rules
+- **Go ahead without asking.** Searching, opening pages, running the script, sorting the list, writing the requests and the ledger rows.
+- **Ask first.** Claiming ownership of a photo or chart, asking for a correction in the company's name, changing or redirecting a page on the company's site.
+- **Never.** Send an email. Offer payment, a gift or a link in return. That turns a fair request into a paid or swapped link. Ask for particular link wording. Ask a writer to change a nofollow or sponsored mark. Say a page has no link when nobody opened it.
+- **Accept a no,** and accept silence after one follow up.
+
+## Where the facts come from
+1. The page itself, opened today. It decides whether there is a mention and a link.
+2. The script result, which points at pages to open.
+3. Your own page, for the figure or the name they used.
+4. Alerts, a coverage list or a backlink export, as leads with their dates.
+
+When the script and the page in a browser differ, the browser wins. Write down the difference.
+
+## Pick the case
+| Case | Start with | What changes |
+|---|---|---|
+| After a campaign | The coverage list, then searches for the headline figure | Ask within days. The piece is fresh in the writer's mind |
+| First sweep for a business | Every spelling of the name, newest first | Expect old pages. Sort hard and ask only the best |
+| A figure or study that is quoted widely | The figure with its subject | Many will credit the wrong source |
+| A chart, photo or map | Reverse image search | Ownership comes first. A credit is the request |
+| An expert who is often quoted | The person's name | Ask for their page, not the home page |
+| After a change of name or domain | The old name and the old domain | Redirects first, then emails |
+| Partners, suppliers, events | A list from the people who run those relationships | A colleague asks, not a stranger |
+| One page, one question | The script on that page | Answer it and stop |
+
 ## Before you start (restate in four lines)
 1. The brand name and every way it is written, including product names and the founder's name.
 2. The site's domain.
 3. The pages most worth linking to. A study, a tool, a guide, the page for the product mentioned.
 4. Any list of coverage already on hand.
+
+## Confirm only when the answer changes the work
+| Question | Recommended | If there is no answer |
+|---|---|---|
+| Does the business own the image in question | Show where it was made | Leave image requests out |
+| Has anyone already written to these outlets | Mark them on the list | Search the log, then list it as open |
+| Was any of the coverage paid for or gifted | Mark it and leave it out | Ask before sending, since it changes what may be requested |
 
 ## Step 1. Find the mentions
 Search for the name while leaving out your own site and the big social sites.
@@ -24,9 +57,19 @@ Search for the name while leaving out your own site and the big social sites.
 "Brightside Kitchens" -site:example.com -site:facebook.com -site:linkedin.com -site:x.com
 "Brightside Kitchens" study OR survey OR data
 "38 percent" "kitchen" Sheffield -site:example.com
+"Dana Example" kitchen OR joiner -site:example.com
+"example.com" -site:example.com
 ```
 
+The last one finds pages that print the address as plain text with no link.
+
 Other sources. Alerts on the brand name, the coverage list from a recent campaign, a reverse image search for charts and photos you made, and a search for the exact headline figure from a study. Run the searches again two to four weeks after any campaign.
+
+**Make the searches work harder.**
+- Write the figure each way it could be printed. 38 percent, 38%, 38 per cent, more than a third.
+- Search the odd phrase in your study title or your expert's quote. Few other pages will hold it.
+- Search one country or one outlet at a time when a common name returns noise.
+- Keep a text file with one address on each line. The script reads it with `--list`.
 
 ## Step 2. Check every page with the script
 ```
@@ -42,7 +85,18 @@ assets/sample-linked.html           1      1  Linked and marked nofollow. Leave 
 Pages checked 2. Worth a request 1. Already linked 1. Other 0.
 ```
 
-The script takes web addresses or saved pages, one or many, or a text file of addresses with `--list`. Repeat `--brand` for other spellings. Add `--csv result.csv` to keep the full result with the sentence around each mention. Use `python3` if `python` is not found. It reads the page as delivered, so a page built in the browser by scripts can show no mention. Open those by hand.
+The script takes web addresses or saved pages, one or many, or a text file of addresses with `--list`. Repeat `--brand` for other spellings. Add `--csv result.csv` to keep the full result with the sentence around each mention. Use `python3` if `python` is not found.
+
+**What the script cannot see.** Open the page by hand in these cases.
+
+| It says | It may be | Do |
+|---|---|---|
+| No mention found | A page built in the browser by scripts, a name spelled another way, or a name only inside an image | Open it. Save the finished page from the browser and run the script on the file |
+| Could not read | The site blocks scripts or needs a login | Open it in a browser. Do not retry again and again |
+| Mention with no link | A link through a shortener or a tracking address that ends at your site | Click the links near the name |
+| Mention with no link | A link to your old or second domain | Run it again with that domain |
+| Mention with no link | A comment, a menu or a related stories box | Read the sentence it prints |
+| Linked | A link to the home page while the figure's page exists | Leave it, unless the link is broken or wrong |
 
 ## Step 3. Decide which to ask
 | What the page shows | Do |
@@ -55,14 +109,33 @@ The script takes web addresses or saved pages, one or many, or a text file of ad
 | A forum post, a comment or a social post | Skip |
 | A site you would not want a link from | Skip. Check with `link-prospect-vetting` if unsure |
 | Your chart or photo used with no credit | Ask for credit with a link to the source page |
+| An outlet that never links out | Skip, and log the mention |
+| Your figure credited to someone else | Point to the original, with its date |
 
-Put the strongest outlets and the most recent pieces first. A request about a piece from last week is answered far more often than one about a piece from three years ago.
+**Order the asks.** Give each page one point for every yes, and send the highest first.
+1. It was published in the last month or so.
+2. It uses your figure, chart or quote, not only your name.
+3. Its other pieces link out to sources.
+4. Someone at the business knows the writer.
+5. A link would send readers you want.
+
+A request about a piece from last week is answered far more often than one about a piece from three years ago. A page with none or one of the five is logged and left, unless it is easy to ask.
 
 ## Step 4. Choose the page to ask for
-Ask for the page that makes their sentence checkable for their readers. The study when they quote the figure. The product page when they describe the product. The author's page when they quote a person. The home page only when nothing more specific fits. Never ask for a link to a sales page that has nothing to do with the mention.
+Ask for the page that makes their sentence checkable for their readers.
+
+| They mention | Ask for |
+|---|---|
+| A figure | The study, with that figure in view |
+| A product | The page that describes it |
+| A person | The author or expert page |
+| A chart or photo | The page where it was first published |
+| The firm in passing | The about page, or the home page when nothing fits better |
+
+Never ask for a link to a sales page that has nothing to do with the mention. If the right page does not exist, build it before writing. One paragraph with the figure, the sample and the date is enough to start.
 
 ## Step 5. Write the request
-Under 90 words. Thank them, point to the exact sentence, give the address and say why it helps their readers. No pressure.
+Under 90 words. Thank them, point to the exact sentence, give the address and say why it helps their readers. No pressure. `references/request-templates.md` has a version for figures, experts, images, old addresses and second hand figures.
 
 ```
 Subject: Source for the kitchen cost figure in your piece
@@ -81,26 +154,72 @@ Alex Example
 Brightside Kitchens
 ```
 
-One follow up after a week, two lines long. Then stop.
+One follow up after a week, two lines long. Then stop. Work through `references/mention-checks.md` before anything is approved.
+
+| They answer | Do |
+|---|---|
+| Added | Thank them, open the page, log the link type |
+| Our policy is not to link | Thank them and mark the outlet, so nobody asks again |
+| Added to the home page instead | Accept it |
+| We can do that for a fee | Say no politely. See `link-policy-check` |
+| Send me the data | Send it at once. This is worth more than the link |
+| I have left the outlet | Ask who looks after the page now |
+
+### When the mention is wrong
+| The fault | Do |
+|---|---|
+| A wrong figure, name or date | Send a correction alone, with the evidence. Do not ask for a link in the same email |
+| Your own page was wrong when they wrote | Say so, give the right figure and add a dated note to your page |
+| An opinion you dislike | Leave it |
+| They mean another company | Tell them, kindly |
 
 ## Step 6. Record the result
 Add each page to the ledger in `pr-coverage-report` with its link type. A mention that stays unlinked is still logged as a mention. It still counts for how the brand is seen by readers, search engines and AI assistants.
 
-## Rules that matter
-- Never offer payment, a gift or a link in return. That turns a fair request into a paid or swapped link.
-- Never ask for particular link wording.
-- Never ask a writer to change a nofollow or sponsored mark.
-- Accept a no, and accept silence after one follow up.
-- Ask for corrections to facts separately and only when the fact is wrong.
-- The person approves and sends every email. Nothing is sent for them.
+## Fix it, smallest first
+1. **Minutes.** Redirect your own dead addresses. This can bring links back with no email at all. Needs approval from whoever runs the site.
+2. **Small.** Ask the writers of last month's pieces.
+3. **Medium.** Publish the missing source page, then ask those who quoted it.
+4. **Large.** Stop the leak. Put the address of the source page in every release, pitch and chart, so the next writer has it before they publish.
+
+## Done when
+- Every page on the ask list was opened in a browser and the sentence is quoted.
+- The page asked for holds the figure, person or image they mention.
+- No request goes to a critical piece, a paid piece, a copied piece or a link that is already there.
+- Every stop line in `references/mention-checks.md` is ticked.
+- Skipped pages are listed with the reason, and all mentions are in the ledger.
+- The person approves and sends every email. Nothing was sent.
 
 ## Output format
+The script result, ask list and ledger rows are tables. Requests are code blocks. The rest is short bullets.
 1. The searches used and how many pages each found.
 2. The script result as a table, or the same checks done by hand where the script could not run.
 3. The ask list in priority order with the page to request for each.
 4. One request per page in a code block.
 5. Pages skipped and why.
 6. The ledger rows to add.
+
+## Worked example
+A made up sweep for Brightside Kitchens, three weeks after its cost study.
+
+| Page | What it shows | Points | Decision |
+|---|---|---|---|
+| Example Evening News, "Why kitchen quotes keep rising" | Quotes 38 percent, names the firm, no link | 5 | Ask Sam for the study page |
+| Example Homes Letter | Uses the postcode chart with no credit | 3 | Ask for a credit and the source page |
+| Example Money Site | Gives 38 percent and credits the Evening News | 3 | Point to the original study |
+| Example Trade Weekly | Links to the study, marked nofollow | | Leave it. Thank them |
+| Example Opinion Blog | Says the sample is too small | | No request. The method page gets a clearer note on the sample |
+| A site that copies the Evening News | Same text, later date | | Skip |
+
+Three requests from six pages. The other three still go in the ledger.
+
+## Hand off
+| Next | Skill | Give it |
+|---|---|---|
+| Log every mention | `pr-coverage-report` | Address, date, link type, status |
+| Lost or broken links with no mention | `link-outreach` | The old address and the new one |
+| A critical piece that spreads | `crisis-communications` | The piece and what is true in it |
+| A writer who used your work | `media-list-builder` | Name, outlet and the piece |
 
 ## Related skills
 `pr-coverage-report`, `link-outreach`, `data-story-campaign`, `link-prospect-vetting`, `link-policy-check`.
