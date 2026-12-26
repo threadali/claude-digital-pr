@@ -11,19 +11,54 @@ A journalist does not cover a business. A journalist covers a story their reader
 
 **Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
+## Ground rules
+- **Go ahead without asking.** Listing angles, scoring them, writing test headlines, searching for earlier coverage, dropping weak ideas with a reason.
+- **Ask first.** Using customer records, naming a customer or a member of staff, using a personal story, taking a public position on a political or legal subject.
+- **Never.** Invent a number, a customer, a trend or a quote. Write a test headline with a made up figure in it. Use a bracket such as `[X] percent` until the count is done. Promise that an outlet will run it.
+
+## Where the facts come from
+1. The business's own records, with the period and the number of rows.
+2. People at the business or its customers who will say it by name.
+3. Official statistics and public records, opened today, with the publisher and date.
+4. Published coverage, only to learn what has been said and by whom. Follow a figure back to its first source before using it.
+
+When the owner's memory and the records disagree, use neither in a headline until somebody has counted. Say that the two differ.
+
+## Pick the case
+| Case | Start from | What changes |
+|---|---|---|
+| Is this newsworthy | The one idea they brought | Score it as it stands, repair it once, then give a plain yes, not yet or no |
+| No news at all | Records, prices, questions customers ask | Lean on fresh data, inside view and expert warning |
+| Launch, funding, hire or milestone | The news they have | Find the effect outside the company. The news becomes the second sentence |
+| Local business | The town | Local cut, customer story, founder story. Regional outlets first |
+| Sells to other businesses | The trade press | A cost, risk or shift that the trade argues about. Consumer hooks rarely fit |
+| Expert or professional service | What the expert sees every week that the public does not | Contrarian view and expert warning, with rules on client secrecy checked first |
+| Charity, school or public body | The people helped, with consent | Human angle first, and the figure that shows it is not one case |
+| Nobody covers us | The last few pitches they sent | Diagnose those first. The story, the person and the pitch fail in different ways |
+
 ## Before you start (restate in four lines)
 1. The business and what it is known for.
 2. The readers you want and the kind of outlet they read.
 3. The raw material on hand. News, numbers, customers, people, opinions.
 4. What happens in the next eight weeks. Launches, dates, seasons, events, rule changes.
 
+## Confirm only when the answer changes the work
+| Question | Recommended | If there is no answer |
+|---|---|---|
+| Can the company's records be counted and published as totals | Yes, after privacy sign off | Mark the angle needs a count, and do not pitch it yet |
+| Who will be the named voice | The person who knows it first hand | Mark the human score 0 and say what a name would add |
+| Is any subject off limits | They should list them | Keep out of politics, live legal cases and named competitors |
+
 ## The method
-1. **List the raw material.** Use the table below as a prompt list. Ask for what is missing only when it would change the answer.
+1. **List the raw material.** Use the table below as a prompt list. `references/story-mining.md` has longer prompts by department and by kind of business. Ask for what is missing only when it would change the answer.
 2. **Write at least ten angles.** Use more than one angle type. Quantity first, judgement second.
 3. **Write a test headline for each.** Write it the way the outlet would print it. No brand name in the headline unless the brand is famous. If you cannot write the headline, there is no angle.
-4. **Score each angle** with the story test.
-5. **List the proof** on hand and the proof still needed.
-6. **Match each keeper to an outlet tier** and hand it to `journalist-pitch` or `data-story-campaign`.
+4. **Search for each of the best five.** Look for the same claim in the last year or two. If it has run, note who ran it and what yours adds. If yours adds nothing, drop it.
+5. **Score each angle** with the story test, and write the reason beside every 0.
+6. **Try to kill the top three.** Work through `references/angle-checks.md`. Ask what a doubtful editor would say first, and answer it with evidence or lower the score.
+7. **Repair the 6s and 7s once** with the table below. If one repair does not lift it to 8, park it with the reason.
+8. **List the proof** on hand and the proof still needed, with who holds it and how long it takes to get.
+9. **Match each keeper to an outlet tier.** Name the section or slot it suits, such as a money page or a trade magazine's opinion page. Then hand it to `journalist-pitch` or `data-story-campaign`.
 
 ## Where the raw material hides
 | Look at | Ask |
@@ -37,7 +72,7 @@ A journalist does not cover a business. A journalist covers a story their reader
 | Firsts | What are we first, only, oldest or biggest at, and can we prove it |
 
 ## Angle types that work without big news
-| Type | Shape | Example headline |
+| Type | Shape | Example headline, made up |
 |---|---|---|
 | Fresh data | A number nobody else has | One in four first time buyers skip a survey to save money, study finds |
 | Trend with proof | Something is rising or falling and here is the count | Repair bookings for older laptops double as prices climb |
@@ -53,14 +88,26 @@ A journalist does not cover a business. A journalist covers a story their reader
 ## The story test
 Score each question 0, 1 or 2. Pitch an angle at 8 or more out of 12. Rework a 6 or 7. Drop anything lower.
 
-| Question | 0 | 2 |
+| Question | 0 | 1 | 2 |
+|---|---|---|---|
+| Timely | Could run any month | Fits a season or a slow running subject | Tied to something happening now or soon |
+| Surprising | Readers already believe it | The size of it is new | Readers would repeat it to someone |
+| Matters to their readers | Matters to the company | Interesting to a slice of them | Changes a decision, a cost or a risk for the reader |
+| Provable | A claim | Proof exists and has not been gathered | A number, a named person or a document in hand |
+| Human | No person in it | A named expert explains it | A named person with something at stake |
+| Yours to tell | Any business could say it | You are one of several who could | Sits squarely in what this business is known for |
+
+An angle that scores 0 on provable is not pitched, whatever its total. It goes on the list of proof to get. Give a 2 only when you could show the evidence to somebody else today.
+
+### Repair by the point it lost
+| Lost point | Smallest repair | Larger repair |
 |---|---|---|
-| Timely | Could run any month | Tied to something happening now or soon |
-| Surprising | Readers already believe it | Readers would repeat it to someone |
-| Matters to their readers | Matters to the company | Changes a decision, a cost or a risk for the reader |
-| Provable | A claim | A number, a named person or a document |
-| Human | No person in it | A named person with something at stake |
-| Yours to tell | Any business could say it | Sits squarely in what this business is known for |
+| Timely | Tie it to a date in the next eight weeks | Hold it until the event, and prepare now |
+| Surprising | Lead with the exception, the gap or the size | Count something nobody has counted |
+| Matters to their readers | Turn it into money, time, safety or fairness for them | Choose other readers for whom it does matter |
+| Provable | Ask the person who keeps the records for one count | Run a small study with `data-story-campaign` |
+| Human | Name the expert and what they have seen | Find a customer or worker who agrees to be named |
+| Yours to tell | Narrow it to the part you do every day | Drop it. Somebody else should tell it |
 
 ## Weak to strong
 | Weak | Why it fails | Strong |
@@ -78,7 +125,17 @@ Score each question 0, 1 or 2. Pitch an angle at 8 or more out of 12. Rework a 6
 - Superlatives such as first, only and biggest need proof a journalist can check.
 - An opinion angle needs a person willing to defend it by name.
 
+## Done when
+- Ten or more angles were written and at least three types were used.
+- Every score of 2 has its evidence named, and every 0 has its reason.
+- The best three were searched for earlier coverage, with what was found.
+- No headline holds a figure that has not been counted. Gaps are in brackets.
+- People, customers and records that need permission are listed.
+- There is one clear first pitch and one piece of proof to get this week.
+
 ## Output format
+The angle list is a data table. The rest is short bullets.
+
 A table with one row per angle, best score first.
 
 | Angle | Type | Test headline | Score out of 12 | Proof on hand | Proof still needed | Best outlet tier |
@@ -86,17 +143,37 @@ A table with one row per angle, best score first.
 
 Then three lines. The angle you would pitch first and why, the one piece of proof to get this week, and the angles you dropped with the reason.
 
+Add a short block for each of the top three.
+- The one sentence version, as it would open the pitch.
+- The score line by line, with evidence or reason.
+- What has run before and what this adds.
+- The hardest question an editor will ask and the honest answer.
+
+For a single idea, give the verdict first, then the score, the repair and the new score. End with what is still open and who can settle it.
+
 ## Worked example
 A made up business. Brightside Kitchens fits kitchens in Sheffield, has 11 years of job records and a founder who trained as a joiner.
 
 | Angle | Type | Test headline | Score | Proof on hand | Proof still needed | Best tier |
 |---|---|---|---|---|---|---|
-| What a kitchen really costs now | Fresh data | The price of a new kitchen in Sheffield has risen 38 percent in five years | 10 | 11 years of job records | Clean yearly averages and the method | Regional, trade |
-| The repair nobody budgets for | Expert warning | Fitters warn hidden pipework adds weeks to one in three refits | 9 | Job notes | A count from the records | Regional, consumer |
-| Joiner turned founder | Founder story | The joiner who hires only apprentices over 40 | 8 | The founder | Two apprentices willing to be named | Regional, trade |
+| What a kitchen really costs now | Fresh data | The price of a new kitchen in Sheffield has risen [X] percent in five years | 10 | 11 years of job records | Clean yearly averages and the method | Regional, trade |
+| The repair nobody budgets for | Expert warning | Fitters warn hidden pipework adds weeks to [X] in ten refits | 9 | Job notes | A count from the records | Regional, consumer |
+| Joiner turned founder | Founder story | The joiner who trains career changers in their forties | 6 | The founder | Two apprentices willing to be named | Regional, trade |
 | Ten years in business | Milestone | Sheffield kitchen firm marks a decade | 3 | The date | Nothing would fix it | Dropped |
 
 Pitch the price angle first. It is timely, provable from records the firm already holds and useful to any reader planning a refit.
+
+### The same firm, one repair shown
+The founder story scores 6 today, with 1 for human and 1 for provable, because nobody has agreed to be named. Two apprentices who agree to be named lift both to 2 and the total to 8. The repair is not better wording. It is two phone calls this week.
+
+## Hand off
+| Next | Skill | Give it |
+|---|---|---|
+| The angle needs a count or a survey | `data-story-campaign` | The test headline, the records on hand and the privacy question |
+| The proof is ready | `journalist-pitch` | The one sentence version, proof and named person |
+| Nobody to send it to yet | `media-list-builder` | The angle, the outlet tier and the section it suits |
+| It hangs on a story running today | `newsjacking` | The running story and what the expert can add |
+| It is an argument and not news | `op-ed-and-bylines` | The view, the person and the evidence |
 
 ## Related skills
 `data-story-campaign`, `journalist-pitch`, `media-list-builder`, `newsjacking`, `digital-pr-strategy`.
