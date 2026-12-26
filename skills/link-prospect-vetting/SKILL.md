@@ -11,6 +11,31 @@ A link is only as good as the site it sits on. A site that sells links to anyone
 
 **Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
+## Ground rules
+- **Go ahead without asking.** Opening public pages, searching, running the scan on a few articles for each site, writing the verdicts.
+- **Ask first.** Contacting the site, asking a seller for prices, spending credits in a paid tool, removing a site from a list the person built.
+- **Never.** Buy or agree a placement. Submit a form to see what happens. State a traffic figure, a score or an owner's name you did not see. Accuse a named site of fraud in writing. Say what was observed instead, such as three articles link to a casino.
+
+## Where the facts come from
+1. The site itself, opened today. Quote the page and its address.
+2. Search results for the site, opened today.
+3. A traffic or backlink tool the person has, with the tool's name and the date.
+4. The seller's or site owner's own words, treated as a claim to test.
+
+A screenshot from a seller is a claim, not a measurement. When two tools disagree, report both figures and the gap. Do not choose the one that suits the answer.
+
+## Pick the case
+| Case | What changes |
+|---|---|
+| Outreach target, nothing paid | Fit and editorial life matter most. Low traffic is acceptable when the readers are right |
+| Guest article | Read three guest pieces already on the site. They show the company your article will keep |
+| Paid placement or a seller's offer | Vet the page and section where it will sit, not only the home page. The link is marked sponsored |
+| A list from a seller | Triage first, then look for the pattern across the list. See below |
+| A link you already have | The question is whether to do anything. Usually the answer is nothing |
+| A trade, local, club, school or public body site | Judge on identity and local or trade fit. Check that the page is real and not a hijacked corner |
+| Newsletter, podcast or creator site | Judge the audience, archive and sponsors. Search traffic says little |
+| Your own market is another country or language | Have a reader of that language check two articles before a pass |
+
 ## Before you start (restate in four lines)
 1. The site or the list of sites to vet.
 2. Your own subject and the country you sell in.
@@ -18,6 +43,20 @@ A link is only as good as the site it sits on. A site that sells links to anyone
 4. The data you have. A backlink or traffic tool, or only what can be seen on the site and in search.
 
 Work with what is available. Mark a check "not checked" when the data is missing. Never fill in a traffic figure or an authority score from memory.
+
+## Confirm only when the answer changes the work
+| Question | Recommended | If there is no answer |
+|---|---|---|
+| Is money, product or a swap involved | They must say | Treat a seller's offer as paid and an outreach target as unpaid |
+| Which page will carry the link | A new or existing article on your subject | Vet the section it would most likely sit in |
+| Which country must the readers be in | Where you sell | Use the country of the person's site |
+
+## A long list, in three passes
+1. **Clean it.** One row per domain. Merge subdomains and duplicates. Take out your own sites, competitors and anyone who asked not to be contacted.
+2. **One minute each.** Home page, three newest headlines, and a search of the site for the unrelated words in Step 1. Fail what fails and write the reason.
+3. **Full checks** on what is left, starting with the best topic fit.
+
+For a seller's list, compare the rows with each other as well. The same theme, the same about page wording, the same authors, the same write for us page or the same tracking code across several sites suggests one owner. Say how many share the sign and list them. A shared host or a popular theme by itself proves nothing.
 
 ## Step 1. Look for automatic fails
 Any one of these ends the review with a fail.
@@ -68,7 +107,8 @@ Give it the addresses of three or four recent articles, not the home page. Use `
 | Country | Most readers are in your market | Some | Almost none |
 | Content | Written for readers, updated, original | Uneven | Thin, spun or mass produced |
 
-The longer checklist with what to open and what to search is in `references/checklist.md`.
+### Read it yourself
+The scan and the tools point. They do not decide. For every site that reaches this step, read one recent article in full and look at two more. Ask who it was written for, what it would lose if the links were taken out, and whether the author seems to know the subject. Quote the sentence around any suspicious link. `references/checklist.md` has every check as a line to tick, with the fault and what to do.
 
 ## Step 4. Sanity check the numbers
 Use scores as a filter, never as a reason.
@@ -89,6 +129,44 @@ Relax the floors with a stated reason. A narrow trade publication has little tra
 
 A site listed on a link marketplace is not an automatic fail, but treat any placement bought there as paid. The link is marked `rel="sponsored"`. See `link-policy-check`.
 
+### Order the passes
+When several sites pass, rank them. Give 2 for strong, 1 for acceptable and 0 for weak on each of the eight checks in Step 3, 16 at most, and leave out checks marked not checked, showing the score as points out of the points available. The score orders the list. It never overturns an automatic fail and never replaces the reason.
+
+## Step 6. Say what to do with each result
+Smallest action first.
+
+| Result | Action |
+|---|---|
+| Pass | Record the page type that fits, the named editor and one recent article to mention. Send the row to `link-outreach` or `journalist-pitch` |
+| Conditional, missing data | Name the one check that would settle it and who has the tool |
+| Conditional, good site that sells labelled space | Treat it as advertising. Judge it on readers and price, and have the link marked sponsored |
+| Conditional, one weak section | Agree in writing that the piece will not sit in that section, and check when it goes live |
+| Conditional, thin author pages | Ask who will edit the piece. A real name and a real reply settles most doubts |
+| Fail, not contacted yet | Drop the row and keep the reason, so nobody adds it back |
+| Fail, already in talks | A short polite no. Do not lecture the owner |
+| Fail, already linking to you, not paid | Leave it alone |
+| Fail, already linking to you, paid for | Ask for the sponsored mark or removal, and record it. See `link-policy-check` |
+
+Questions for a seller, how to read the answers and two short messages are in `references/seller-questions.md`.
+
+**Needs approval.** Any payment, any request to remove a link, and any verdict about a named site that will be shared outside the team.
+
+### Check again when the link goes live
+1. The page is the one agreed, in the section agreed.
+2. The link goes to the right address and is marked as agreed.
+3. The link text is the brand or plain words.
+4. A paid piece is labelled where a reader sees it.
+5. The page can be found from the site's own navigation, and it is not blocked from search.
+6. Look again after about a month. Some links are changed or removed once the invoice is paid.
+
+## Done when
+- Every site has a verdict, a reason in one line and the date.
+- Every fail names the page and the words that caused it.
+- Every figure names its tool and date, or says not checked.
+- Three articles were opened for each pass, and one was read to the end.
+- Paid placements are marked as paid in the table whatever the verdict.
+- One pass and one fail, chosen at random, were opened again and still hold.
+
 ## Rules that matter
 - Vet before outreach, not after they reply.
 - Judge each site on its own. A marketplace or a vendor's list is not vetted because the vendor says so.
@@ -96,12 +174,37 @@ A site listed on a link marketplace is not an automatic fail, but treat any plac
 - Never state a metric you did not see. Write "not checked".
 
 ## Output format
-A table with one row per site.
+The site table is a data table. The notes are short bullets.
+1. Counts first. Pass, conditional and fail, and how many checks had no data.
+2. The table, best first, one row per site.
 
 | Site | Topic | Traffic | Links out | Authors | Selling | Automatic fail | Verdict | Reason in one line |
 |---|---|---|---|---|---|---|---|---|
 
-Then the scan output for each site where it ran, the checks marked not checked with what would fill them, and for a vendor's list a count of pass, conditional and fail.
+3. The scan output for each site where it ran.
+4. Evidence for every fail and conditional. The page address and the exact words seen.
+5. For a seller's list, the pattern across the sites.
+6. Actions, smallest first, with who does each.
+7. Still open. The checks marked not checked, with what would fill them.
+
+## Worked example
+Made up sites, checked for an accounting firm in Bristol. Tool figures are as supplied in the brief.
+
+| Site | Topic | Traffic | Links out | Authors | Selling | Automatic fail | Verdict | Reason in one line |
+|---|---|---|---|---|---|---|---|---|
+| freelancedesk.example | Money and contracts for freelancers | 9,000 a month, steady | Official guidance and software makers | Two named, both publish elsewhere | Labelled partner posts | None | Pass, 15 of 16 | Its readers are the firm's clients |
+| bristolmakers.example | A local makers' club | Not checked | Members and suppliers | The club secretary | Nothing for sale | None | Conditional | Right town and real people. Agree which page fits first |
+| trendhub.example | Everything | 300 a month | A casino, a payday lender | Admin | Public price list | Links to a casino and a payday lender | Fail | "the best online casino" sits in an article about garden sheds |
+
+Action. Pitch the first, write to the second with a talk for its members, drop the third and keep the reason.
+
+## Hand off
+| Next | Skill | Give it |
+|---|---|---|
+| Write to the ones that pass | `link-outreach` | The passes with the page, the editor and the reason |
+| Place an article | `op-ed-and-bylines` | The site, its recent guest pieces and any rules it publishes |
+| Paid, swapped or gifted | `link-policy-check` | What changes hands and how the link is marked |
+| Log what goes live | `pr-coverage-report` | Address, link type, link text and cost |
 
 ## Related skills
 `link-policy-check`, `link-outreach`, `link-earning-plan`, `journalist-requests`, `op-ed-and-bylines`, `pr-coverage-report`.
