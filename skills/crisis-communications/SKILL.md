@@ -16,6 +16,8 @@ When something goes wrong in public, the story is already running. The aim is no
 - **Ask first.** Anything that admits fault, names a cause, gives a number of people, names a person, offers money or a refund, or contacts a regulator, an insurer or a journalist.
 - **Never.** Publish or send. State a guess as a fact. Name or describe a victim. Advise deleting evidence, messages or fair criticism. Write fake support or reviews. Help hide an incident from people who need to protect themselves.
 
+Some decisions here carry legal weight. Admitting fault, naming a cause, telling a regulator, offering money and speaking about staff or injuries all do. A qualified lawyer decides those. The communications lead, or the person who owns the response, decides tone, timing and channel. This skill prepares the draft and the questions for both.
+
 If anyone may be in danger now, say so first. Emergency services and the step that keeps people safe come before any statement.
 
 ## Where the facts come from
@@ -24,7 +26,7 @@ If anyone may be in danger now, say so first. Emergency services and the step th
 3. The people affected, in their own words.
 4. The police, a regulator or another authority, only as they have put it in public or in writing.
 
-Social posts and press reports show what is being said. They do not show what happened. When two sources disagree, both go in the suspected list and neither goes in the statement. Put a time beside every fact, because the first count is often wrong.
+Social posts and press reports show what is being said. They do not show what happened. When two sources disagree, both go in the suspected list and neither goes in the statement. Put a time beside every fact, because the first count can be wrong.
 
 ## Pick the case
 | Case | Do first | Facts to get first | Do not say |
@@ -38,7 +40,7 @@ Social posts and press reports show what is being said. They do not show what ha
 | A post or advert that offended | Take it down if it harms, and say that you did | Who approved it, what it said, who is hurt by it | Taken out of context |
 | A false story or rumour | Collect the proof, then ask for a correction | The exact false sentence and the document that disproves it | The rumour itself in your own headline |
 | A supplier's failure | Tell your customers what it means for them | What the supplier has confirmed in writing | It was not us |
-| Job losses or closure | Tell the people affected in person | Numbers, dates, pay and help on offer | Rightsizing, or family |
+| Job losses or closure | Counsel and HR first, because there may be duties to consult. Then the people affected, in person | Numbers, dates, pay and help on offer | Rightsizing, or family |
 | An account taken over | Regain it, warn people from another channel | What was posted and sent, and to whom | Ignore our last post, with no detail |
 
 When two cases apply, use the more serious one and add the facts of the other.
@@ -88,7 +90,7 @@ Move it down only when the problem is fixed, new complaints have slowed and nobo
 7. **Start a log.** Every decision, statement and contact with its time. It will be needed later.
 8. **Tell staff** what happened and what to say if asked, which is to pass the question on.
 
-Some laws set deadlines for telling a regulator and the people affected by a data incident. Under the GDPR the regulator must usually be told within 72 hours of the organisation becoming aware. This is not legal advice. Counsel confirms what applies.
+Many places set short deadlines for telling a regulator and the people affected by a data incident, and the clock can start when the organisation becomes aware. So call counsel in the first hour and write down when you found out. For the current rule, open the regulator's own page. In the European Union start with the [data breach guide from the European Data Protection Board](https://www.edpb.europa.eu/sme-data-protection-guide/data-breaches_en), and in the United Kingdom with the [guide from the Information Commissioner](https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/). This is not legal advice. Counsel confirms what applies.
 
 ### Pause list
 Stop these at once, because they run without anyone watching.
@@ -161,7 +163,7 @@ An apology has four parts.
 3. Say what is changing so it does not happen again.
 4. Say how it will be put right for those affected.
 
-"We are sorry if anyone was offended" is not an apology. Neither is one that explains at length why it was not really the company's fault. Where liability is in question, counsel reviews the wording first. It is nearly always possible to express real regret for what people went through without making a legal admission.
+"We are sorry if anyone was offended" is not an apology. Neither is one that explains at length why it was not really the company's fault. Where liability is in question, counsel reviews the wording first. Ask counsel how to express real regret for what people went through, and do not guess whether a sentence counts as an admission.
 
 ## Step 6. Decide whether to respond at all
 | Situation | Do |
@@ -172,7 +174,7 @@ An apology has four parts.
 | One angry review | Reply once, politely, with an offer to fix it offline |
 | A complaint spreading on social media | Reply once in public with a route to help, then move it to private |
 | An obvious troll | No reply |
-| A journalist asking for comment on a damaging story | Always answer by their deadline, even briefly. Silence is reported as declined to comment |
+| A journalist asking for comment on a damaging story | Always answer by their deadline, even briefly. Silence may be reported as declined to comment |
 
 Never post reviews to bury a bad one, never threaten a critic, and never ask for a critical piece to be taken down unless it is false and you can prove it.
 
@@ -287,3 +289,5 @@ Call [phone] or write to [address]. You do not need to return the box to get you
 
 ## Limits
 Say that statements are drafts for the responsible person to approve, that nothing here is legal advice, that facts were taken as supplied, and that a serious incident needs qualified legal and security help.
+
+The score bands and the update timetable are starting values. Change them to fit your own results, and say so when you do.
