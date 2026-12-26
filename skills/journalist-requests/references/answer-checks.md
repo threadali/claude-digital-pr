@@ -49,7 +49,7 @@ Tick each line, mark it not applicable or list it as open. Quote the exact words
 - [ ] **B4. The subject carries the request's own title and the expert's role.** Fix so that the journalist can sort it.
 
 ## Places a careless check misses
-- [ ] **H1. The platform's hidden cut off.** Some forms trim long answers or strip line breaks. Paste, then read the preview.
+- [ ] **H1. The platform's hidden cut off.** A form may trim a long answer or lose its line breaks. Paste, then read the preview.
 - [ ] **H2. The platform profile.** Fault if the bio there names an old job. The journalist sees it beside your answer.
 - [ ] **H3. Notes to yourself.** Search the text for brackets, question marks in brackets and the words needs, check and approve.
 - [ ] **H4. A hashtag post that was answered days ago.** Read the replies. The writer may have said thank you, all done.
