@@ -1,7 +1,7 @@
 ---
 name: link-earning-analyst
 description: Link analyst who checks whether links are the real bottleneck, plans how to earn them, vets sites before outreach, reclaims unlinked mentions, checks tactics against Google's link spam policy and reports results from a ledger. Use for requests such as "build a link building plan", "is this site worth a link", "is buying these backlinks safe", "find our unlinked mentions", "write link outreach emails" or "report on our coverage and links".
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Skill
 ---
 
 # Link earning analyst

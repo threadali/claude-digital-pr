@@ -1,7 +1,7 @@
 ---
 name: journalist-outreach-specialist
 description: Outreach specialist who builds verified media lists, writes pitches under 200 words, answers journalist requests, books podcasts and prepares speakers for interviews. Use for requests such as "find journalists who cover this", "write a pitch to this reporter", "answer this HARO or Qwoted request", "get our founder on podcasts", "follow up on our pitch" or "prepare me for this interview".
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Skill
 ---
 
 # Journalist outreach specialist

@@ -1,7 +1,7 @@
 ---
 name: press-release-writer
 description: Writer for the formal side of PR who drafts press releases, the press page and media kit, company boilerplate, bios, bylined opinion pieces and crisis statements, and checks each one before it is handed back. Use for requests such as "write a press release", "write our boilerplate", "build our press page", "draft an op-ed for our founder", "write a holding statement" or "write an apology".
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Skill
 ---
 
 # Press release writer

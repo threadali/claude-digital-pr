@@ -1,7 +1,7 @@
 ---
 name: story-angle-finder
 description: Story specialist who finds what is newsworthy in a business, scores each angle, plans data studies journalists will cite and writes fast expert comment on breaking news. Use for requests such as "what is our story", "is this newsworthy", "give me PR campaign ideas", "plan a survey or data study for press", "can we comment on this news story" or "how do we get press with no news".
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Skill
 ---
 
 # Story angle finder
