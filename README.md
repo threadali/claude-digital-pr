@@ -268,7 +268,7 @@ All sets install the same way and work together. The hub that lists them all is 
 | [Inbox Ready](https://github.com/threadali/claude-email-marketing) | Email marketing and deliverability |
 | [Feed Worthy](https://github.com/threadali/claude-social-media) | Social media content |
 | [Scroll Stopper](https://github.com/threadali/claude-video-skills) | Short video scripts and YouTube SEO |
-| [Measured](https://github.com/threadali/claude-ga4-analytics) | Analytics and conversion tracking |
+| [Measured](https://github.com/threadali/claude-tracking-analytics) | Analytics and conversion tracking |
 | [Pipeline Full](https://github.com/threadali/claude-sales-skills) | Prospecting, outreach and proposals |
 | [SEO Agency Autopilot](https://github.com/threadali/claude-seo-agency) | Running an SEO agency with Claude |
 | [Ship It](https://github.com/threadali/claude-web-dev) | Web development |
