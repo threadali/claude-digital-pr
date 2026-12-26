@@ -15,7 +15,7 @@ Tick each line, mark it not applicable or list it as open. Lines marked **hold**
 - [ ] **E2. The date is the publication date.** Fault if it was taken from an updated line, because old pieces are refreshed. Look for both dates.
 - [ ] **E3. It is about the subject.** Fault if your word appears once in passing. Find another piece or drop the row.
 - [ ] **E4. It is their own work.** Fault if the piece is agency copy, a press release or a partner article under a house byline.
-- [ ] **E5. It is recent.** Fault if nothing relevant falls inside six months. Drop it or mark it weak.
+- [ ] **E5. It is recent. Hold.** Fault if nothing relevant falls inside six months, which is a starting value. Find a newer piece or drop the row.
 - [ ] **E6. It suits the format on offer.** Fault if a data story goes to someone who only writes interviews.
 - [ ] **E7. The address still works.** Fix a dead one from the author page.
 

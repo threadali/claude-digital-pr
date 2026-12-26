@@ -96,7 +96,7 @@ Open the pieces and note the byline. The right contact is the writer who covered
 | An editor who commissions but does not write | Right for a byline or a long feature. See `op-ed-and-bylines` |
 
 ## Step 4. Prove the fit
-Read the person's last five pieces. Record up to three that touch the subject, with dates. No relevant piece in six months means the row is dropped or marked weak.
+Read the person's last five pieces. Record up to three that touch the subject, with dates. When the newest relevant piece is more than six months old, put the row on hold, look once for a newer piece and drop the row if there is none. The check script in step 8 holds the same rows. Six months is a starting value. For a slow trade title you can pass a longer one with `--months` and say so in the report.
 
 A row needs a yes on the first question and at least one more.
 
@@ -111,7 +111,7 @@ A row needs a yes on the first question and at least one more.
 | Yes to all three | Strong | Write the row in full |
 | Yes to the first and one more | Good | Write the row and name the weak point |
 | Yes to the first only | Weak | Keep only if the tier is short of names |
-| No to the first | None | Drop, or find the colleague who covers it now |
+| No to the first | None | On hold while you look for a newer piece. Then drop it, or find the colleague who covers it now |
 
 Read the pieces for what they argued, not only the subject. A writer who has just mocked surveys is a poor home for your survey.
 
@@ -164,7 +164,7 @@ python scripts/list_check.py assets/sample-media-list.csv --today 2026-12-26
 ```
 HOLD  Row 4  News Desk, Example Trade Weekly. 'News Desk' is a desk or a role, not a person. no evidence. not verified
 NOTE  Row 4  News Desk, Example Trade Weekly. general inbox. the route has no source, so it may be a guess. why this story is empty or too thin to write a pitch from
-HOLD  Row 5  Pat Example, Example Homes Letter. newest evidence is 318 days old
+HOLD  Row 5  Pat Example, Example Homes Letter. newest evidence is 318 days old, find a newer piece or drop the row
 NOTE  Row 5  Pat Example, Example Homes Letter. last verified 118 days ago, open the pages again
 NOTE  Same outlet on rows 2, 3
 
@@ -215,7 +215,7 @@ A made up kitchen firm in Sheffield with a study of its own job records. All nam
 |---|---|---|---|---|
 | Example Evening News | Sam Example, consumer reporter | Two pieces since October on refit costs and builder shortages | Asked in November why quotes vary. The records show it is labour | Strong |
 | Example Evening News | Jo Example, property reporter | One December piece on house prices | Covers what buyers face, and uses local figures | Good, held back because Sam is first |
-| Example Homes Letter | Pat Example, writer | Newest relevant issue is from February | Asked readers what refits cost | Weak until a newer issue is found |
+| Example Homes Letter | Pat Example, writer | Newest relevant issue is from February | Asked readers what refits cost | On hold until a newer issue is found, dropped if there is none |
 
 - **Dropped.** Example Trade Weekly's news desk. No named person covers kitchens there now.
 - **First to pitch.** Sam, who gets the postcode breakdown.

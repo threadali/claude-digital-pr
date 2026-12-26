@@ -62,7 +62,7 @@ def check_row(row, today, max_days):
     elif not dates:
         stops.append("no dated evidence")
     elif (today - max(dates)).days > max_days:
-        stops.append(f"newest evidence is {(today - max(dates)).days} days old")
+        stops.append(f"newest evidence is {(today - max(dates)).days} days old, find a newer piece or drop the row")
     checked = day(get("verified"))
     if not checked:
         stops.append("not verified")
@@ -89,7 +89,7 @@ def main():
     ap = argparse.ArgumentParser(description="Check a media list CSV.")
     ap.add_argument("csv_file")
     ap.add_argument("--today", help="date to measure from, as 2026-12-31")
-    ap.add_argument("--months", type=int, default=6, help="oldest useful evidence, default 6")
+    ap.add_argument("--months", type=int, default=6, help="hold a row when its newest evidence is older than this many months. A starting value, default 6")
     args = ap.parse_args()
     today = day(args.today) if args.today else date.today()
     if not today:
