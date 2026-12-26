@@ -16,7 +16,7 @@ Claude digital PR skills for Claude Code that earn press coverage, brand mention
 - Media pitches under 200 words, press releases in the standard format and answers to journalist requests
 - Link building that earns links, with outreach emails for broken links, resource pages and unlinked mentions
 - A straight verdict on any link tactic against Google's link spam policy before you pay for it
-- Seven scripts that check a pitch, a release, a survey sample, a page's links and a coverage ledger
+- Eight scripts that check a pitch, a release, a media list, a survey sample, a page's links and a coverage ledger
 - Nothing sent, posted or bought for you, and no invented journalists, quotes or figures
 
 ## Install in 60 seconds
@@ -98,12 +98,13 @@ flowchart LR
 
 ## Scripts that check a pitch, a press release and your links
 
-Seven small scripts ship inside the skills. They use the Python standard library only, so there is nothing to install. Claude runs them for you, or you can run them yourself.
+Eight small scripts ship inside the skills. They use the Python standard library only, so there is nothing to install. Claude runs them for you, or you can run them yourself.
 
 | Script | Inside | What it does |
 |---|---|---|
 | `pitch_check.py` | `journalist-pitch` | Flags length, hype, mass email openers, link requests and a missing figure or ask |
 | `release_check.py` | `press-release` | Checks headline, dateline, first paragraph, quote, boilerplate, contact and link text |
+| `list_check.py` | `media-list-builder` | Finds stale, unproved and repeated rows in a media list |
 | `margin_of_error.py` | `data-story-campaign` | Says whether a survey figure or a regional cut is solid enough to headline |
 | `mention_check.py` | `unlinked-mention-reclamation` | Reads pages for a brand mention, a link to your site and how the link is marked |
 | `outbound_scan.py` | `link-prospect-vetting` | Lists who a page links out to and flags signs that the site sells links |
