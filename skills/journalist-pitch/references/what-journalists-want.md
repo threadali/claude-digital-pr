@@ -1,23 +1,26 @@
 # What journalists say they want from a pitch
 
-These figures come from the Muck Rack State of Journalism 2025 survey as reported by PR News. Muck Rack surveyed more than a thousand journalists. A newer edition comes out each year, so check the current one before you quote a number to a client or in public.
+These figures come from the Muck Rack report The State of Journalism 2026, read on 26 December 2026. The survey ran from 30 January to 2 March 2026. It drew 1,044 responses and 897 were analysed. Most came from the United States. A newer edition comes out each year, so check the current one before you quote a number to a client or in public.
 
-| Finding | Share of journalists |
+| Preference | Share of journalists |
 |---|---|
-| Prefer to be pitched by email | 62 percent |
+| Prefer to be pitched by a one to one email | 62 percent |
 | Prefer pitches under 200 words | 69 percent |
 | Want pitches before noon | 78 percent |
-| Say one follow up is fine, best three to seven days later | 50 percent |
+| Say one follow up is ideal | 50 percent |
+| Say the follow up should come three to seven days later | 51 percent |
 
-| Why a pitch gets deleted | Share of journalists |
+The report says these five draw on eight years of its surveys, so do not present them as new in 2026.
+
+| Why a pitch gets deleted at once | Share of journalists |
 |---|---|
-| It is not relevant to what they cover | 86 percent |
-| It reads like an advert | 71 percent |
-| It feels like a mass email | 50 percent |
-| It is too long | 43 percent |
-| The sources are missing or cannot be checked | 33 percent |
+| It does not match what they cover | 88 percent |
+| It is too promotional | 71 percent |
+| It looks like a mass email | 50 percent |
+| It is sent again and again with no reply | 46 percent |
+| It is too long or unclear | 40 percent |
 
-Source. [The State of Journalism in 2025, PR News](https://www.prnewsonline.com/the-state-of-journalism-in-2025-insights-to-optimize-your-media-relations/) and [Muck Rack, The State of Journalism](https://muckrack.com/stateofjournalism/).
+Source. [Muck Rack, The State of Journalism 2026](https://media.muckrack.com/documents/State_of_Journalism_2026_1.pdf). The [report page](https://muckrack.com/stateofjournalism/) always shows the latest edition.
 
 ## What to do with them
 | Finding | Rule in this skill |
@@ -28,7 +31,9 @@ Source. [The State of Journalism in 2025, PR News](https://www.prnewsonline.com/
 | One follow up | One follow up after three to seven days that adds something new, then stop |
 | Reads like an advert | Lead with the finding. The brand appears as the source, not as the subject |
 | Mass email | Write the first line for the person. Never send one text to a list |
-| Sources that cannot be checked | Link to the method and the data in every pitch |
+| Repeated emails | Stop after the one follow up |
+
+One more rule comes from this skill and not from the survey. Link to the method and the data in every pitch, so the figure can be checked.
 
 ## A caution
 Survey answers describe what journalists say they prefer. A strong, relevant story sent at three in the afternoon still beats a weak one sent at nine in the morning.

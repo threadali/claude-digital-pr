@@ -76,7 +76,7 @@ If there is no recent piece by this journalist to point at, say so and send the 
 The whole email stays under 200 words. Shorter is better.
 
 ## What journalists say they want
-In the Muck Rack State of Journalism 2025 survey most journalists wanted pitches by email, under 200 words, before noon, and half said one follow up is fine when it comes three to seven days later. The top reasons for deleting a pitch were that it was not relevant to them, that it read like an advert and that it looked like a mass email. The figures and their source are in `references/what-journalists-want.md`. Check the current edition before quoting them.
+The Muck Rack State of Journalism 2026 report says most journalists want pitches by email, under 200 words, before noon. Half say one follow up is ideal, and about half want it three to seven days later. The top reasons for deleting a pitch were that it was not relevant to them, that it read like an advert and that it looked like a mass email. The figures and their source are in `references/what-journalists-want.md`. Check the current edition before quoting them.
 
 ## The method
 1. **Read three recent pieces by this journalist.** Look for beat, format, who they quote and the kind of figure they use. Stop when the last three pieces are on another subject or older than about six months, because the beat may have changed. Send the row back to `media-list-builder`.
@@ -266,3 +266,5 @@ Total 5 of 100. Rewrite from the one sentence version, which gives the pitch abo
 
 ## Limits
 Say that the pitch is a draft for the person to send, which facts and which recent piece were not verified, and that no pitch guarantees a reply.
+
+The score bands, the six month limit and the length of a newsletter pitch are starting values. Change them to fit your own results, and say so when you do.

@@ -89,7 +89,7 @@ def main():
             if subject.isupper() or "!" in subject:
                 fixes.append("Subject is in capitals or has an exclamation mark.")
             if a.kind == "pitch" and not re.search(r"\d", subject):
-                notes.append("Subject has no number. A finding with a figure is opened more often.")
+                notes.append("Subject has no number. A figure lets the journalist judge the story at a glance.")
 
     hype = find(raw, HYPE)
     if hype:

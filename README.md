@@ -117,7 +117,7 @@ A pitch that should not be sent. The bad pitch is our own test text and is not i
 $ python skills/journalist-pitch/scripts/pitch_check.py bad-pitch.txt
 PASS  Length is 61 words. The limit for this kind is 200.
 PASS  Subject is 3 words and 18 characters.
-NOTE  Subject has no number. A finding with a figure is opened more often.
+NOTE  Subject has no number. A figure lets the journalist judge the story at a glance.
 NOTE  No link to the proof. Add the page with the method or the data.
 FIX   Subject starts with Re or Fwd on a first email. That reads as a trick.
 FIX   Subject is in capitals or has an exclamation mark.
@@ -216,11 +216,11 @@ Yes, and it writes a better one with a method. The `press-release` skill gives C
 
 ### How long should a media pitch be?
 
-Under 200 words. In the Muck Rack State of Journalism 2025 survey most journalists said they prefer pitches that short, by email, in the morning. The `journalist-pitch` skill writes to that limit and counts the words.
+Under 200 words. The Muck Rack State of Journalism 2026 report says most journalists prefer pitches that short, by email, before noon. The `journalist-pitch` skill writes to that limit and counts the words.
 
 ### Is HARO still running?
 
-It was when this was last checked in December 2026. Cision closed the service in 2024, sold the HARO name to Featured in April 2025 and the emails started again. This market changes often, so the `journalist-requests` skill tells Claude to confirm a platform is live before you rely on it, and lists Qwoted, Source of Sources and other alternatives.
+It was when this was last checked in December 2026. Cision closed the service in 2024, and Featured announced in April 2025 that it had bought the name. The emails started again that month and are free for sources. This market changes often, so the `journalist-requests` skill tells Claude to confirm a platform is live before you rely on it, and lists Qwoted, Source of Sources and other alternatives.
 
 ### Is buying backlinks against Google's rules?
 
