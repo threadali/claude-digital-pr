@@ -16,7 +16,7 @@ Claude digital PR skills for Claude Code that earn press coverage, brand mention
 - Media pitches under 200 words, press releases in the standard format and answers to journalist requests
 - Link building that earns links, with outreach emails for broken links, resource pages and unlinked mentions
 - A straight verdict on any link tactic against Google's link spam policy before you pay for it
-- Six scripts that check a pitch, a release, a survey sample, a page's links and a coverage ledger
+- Seven scripts that check a pitch, a release, a survey sample, a page's links and a coverage ledger
 - Nothing sent, posted or bought for you, and no invented journalists, quotes or figures
 
 ## Install in 60 seconds
@@ -98,7 +98,7 @@ flowchart LR
 
 ## Scripts that check a pitch, a press release and your links
 
-Six small scripts ship inside the skills. They use the Python standard library only, so there is nothing to install. Claude runs them for you, or you can run them yourself.
+Seven small scripts ship inside the skills. They use the Python standard library only, so there is nothing to install. Claude runs them for you, or you can run them yourself.
 
 | Script | Inside | What it does |
 |---|---|---|
@@ -107,6 +107,7 @@ Six small scripts ship inside the skills. They use the Python standard library o
 | `margin_of_error.py` | `data-story-campaign` | Says whether a survey figure or a regional cut is solid enough to headline |
 | `mention_check.py` | `unlinked-mention-reclamation` | Reads pages for a brand mention, a link to your site and how the link is marked |
 | `outbound_scan.py` | `link-prospect-vetting` | Lists who a page links out to and flags signs that the site sells links |
+| `ledger_check.py` | `pr-coverage-report` | Finds duplicates, gaps and contradictions in a ledger before you count it |
 | `coverage_report.py` | `pr-coverage-report` | Summarises a ledger by tier, link type, target page and link text |
 
 A pitch that should not be sent. The bad pitch is our own test text and is not in the repo. To try the script yourself, use `skills/journalist-pitch/assets/sample-pitch.txt`, which passes.

@@ -1,0 +1,7 @@
+date,outlet,url,tier,type,campaign,tactic,journalist,target_url,link_type,anchor,status,cost,notes
+2026-10-06,Sheffield Post,https://www.sheffieldpost.example/news/kitchen-prices,regional,news story,kitchen costs study,digital PR,Sam Example,https://www.example.com/research/kitchen-costs/,followed,Brightside Kitchens,live,0,
+2026-10-08,Sheffield Post,http://sheffieldpost.example/news/kitchen-prices/?utm_source=alert,regional,news story,kitchen costs study,digital PR,Sam Example,https://www.example.com/research/kitchen-costs/,followed,Brightside Kitchens,live,0,Same piece logged from an alert
+6 Oct 2026,Northern Homes Weekly,,regional,news story,kitchen costs study,digital PR,,,none,,live,0,
+2026-10-12,Renovation Deals Blog,https://www.renovationdeals.example/top-fitters,independent,list,always on,paid placement,,https://www.example.com/kitchens/,followed,kitchen fitters sheffield,live,250,
+2026-10-14,Kitchen Trade Journal,https://www.kitchentrade.example/labour-costs,trade,feature,kitchen costs study,digital PR,Pat Example,https://www.example.com/research/kitchen-costs/,none,the study,live,0,
+2026-10-20,Homes Podcast,,independent,podcast,always on,podcast,,,,,contacted,,
