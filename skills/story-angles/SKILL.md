@@ -51,7 +51,7 @@ When the owner's memory and the records disagree, use neither in a headline unti
 
 ## The method
 1. **List the raw material.** Use the table below as a prompt list. `references/story-mining.md` has longer prompts by department and by kind of business. Ask for what is missing only when it would change the answer.
-2. **Write at least ten angles.** Use more than one angle type. Quantity first, judgement second.
+2. **Write every angle the material supports,** often around ten. Try several angle types and judge afterwards. Thin material may give three, or none. Say so and do not pad.
 3. **Write a test headline for each.** Write it the way the outlet would print it. No brand name in the headline unless the brand is famous. If you cannot write the headline, there is no angle.
 4. **Search for each of the best five.** Look for the same claim in the last year or two. If it has run, note who ran it and what yours adds. If yours adds nothing, drop it.
 5. **Score each angle** with the story test, and write the reason beside every 0.
@@ -126,7 +126,7 @@ An angle that scores 0 on provable is not pitched, whatever its total. It goes o
 - An opinion angle needs a person willing to defend it by name.
 
 ## Done when
-- Ten or more angles were written and at least three types were used.
+- Every angle has something real behind it, and several angle types were tried.
 - Every score of 2 has its evidence named, and every 0 has its reason.
 - The best three were searched for earlier coverage, with what was found.
 - No headline holds a figure that has not been counted. Gaps are in brackets.

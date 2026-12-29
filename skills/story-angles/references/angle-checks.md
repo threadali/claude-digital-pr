@@ -29,7 +29,7 @@ Run these on the best three angles before anyone writes a pitch. Tick each line,
 - [ ] **D4. The outlet's section exists.** Name it. Fault if no section or slot would take it. Choose another outlet.
 
 ## Provable
-- [ ] **E1. The proof can be shown to a stranger today. Stop.** A document, a count, a person. Fault if it is we know this from experience. Fix by counting or by naming the person as an opinion.
+- [ ] **E1. The proof can be shown to a stranger today. Stop.** A document, a count, a person. Fault if it is we know this from experience, or one customer's story told as a trend. Fix by counting, or by presenting it as one case or one person's opinion.
 - [ ] **E2. The first source of every outside figure was opened.** Fault if three articles quote each other. Follow them back or leave it out.
 - [ ] **E3. The records can carry the claim.** Check the period, gaps, duplicates and changes in what was recorded. Fault if the business grew and the rise only shows more customers. Fix with a rate, such as the average for each job.
 - [ ] **E4. Your customers are not called the public.** Fault if they are. Fix the wording to who they are.

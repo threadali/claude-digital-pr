@@ -41,8 +41,8 @@ When the brief and the records disagree, such as three branches in the brief and
 | One event or launch | Skip the 90 days. Use the countdown in Step 4 |
 
 ## Before you start (restate in five lines)
-1. The business, what it sells and where.
-2. The readers who matter and what they read, watch or listen to.
+1. The business, what it sells, which offer leads and where.
+2. The readers who matter, who is not a buyer, and what the right ones read, watch or listen to.
 3. What is new or provable. News, numbers, customers with results, people with real expertise.
 4. Who can be quoted by name and how many hours a week they and the team can give.
 5. What success means. Coverage in named outlets, links to named pages, more searches for the brand, or sales conversations that mention the coverage.
@@ -50,6 +50,8 @@ When the brief and the records disagree, such as three branches in the brief and
 If a line is missing, take a sensible default, say which default you took and carry on.
 
 ## Confirm only when the answer changes the work
+
+Write the verdict from what you have first, then ask these once and together, with your proposed answers.
 | Question | Recommended | If there is no answer |
 |---|---|---|
 | What is the one result that matters most | Coverage in named outlets that customers read | Take that, and track the rest |
@@ -137,7 +139,7 @@ To choose real outlets rather than types, do this for each tier.
 | When | Work |
 |---|---|
 | Weeks 1 and 2 | Foundation. Press page and media kit, spokesperson bio and photo, a list of provable facts, the baseline numbers from Step 5 |
-| Weeks 2 to 4 | Story work. Ten angles scored, the best one chosen, proof gathered, media list of 20 to 40 matched people |
+| Weeks 2 to 4 | Story work. Angles scored, the best one chosen, proof gathered, media list of 20 to 40 matched people |
 | Weeks 5 and 6 | First campaign goes out. Main send on a Tuesday, Wednesday or Thursday morning, one follow up after 3 to 7 days |
 | Weeks 7 and 8 | Second wave with regional or trade cuts. Ask for credit where coverage named the brand with no link |
 | Every working day | 15 minutes on journalist requests and a look at the news for a reactive opening |

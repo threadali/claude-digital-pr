@@ -7,7 +7,7 @@ The page a data story lives on has one job. A journalist on a deadline must be a
 |---|---|---|
 | Title | The main finding in plain words with the number | Reads like a headline, not like a report title |
 | Date line | Published date and last updated date | Both visible near the top |
-| Key findings | Three to six sentences, each a finding with its figure | Each sentence makes sense when quoted alone |
+| Key findings | The findings that hold up, usually up to six sentences, each with its figure | Each sentence makes sense when quoted alone |
 | Main chart | One chart of the main finding | Readable on a phone, with a text description for screen readers |
 | The findings in detail | One short section per finding with its chart | Each chart names its sample size |
 | Regional or segment table | Every cut with its figure and its sample size | Cuts under 100 answers are marked as indications |

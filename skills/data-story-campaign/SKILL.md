@@ -145,7 +145,7 @@ The margin formula assumes a random sample. Online panels and customer lists are
 
 ## Step 5. Analyse for a newsroom
 1. One headline finding, stated in a sentence a reader could repeat.
-2. Five to ten supporting findings.
+2. The supporting findings that hold up, however few. Do not add a weak one to fill the page.
 3. Cuts by region or segment, each with its own sample size.
 4. One simple chart per finding.
 5. A list of what the data does not show.
