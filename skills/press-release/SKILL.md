@@ -40,7 +40,7 @@ Each kind of news has facts that journalists ask for every time, and a trap.
 | Closure, job losses or recall | Who is affected, when, what help there is, who to call | Counsel, the people affected told first | Soft words that hide the news. Use `crisis-communications` with this skill |
 | Listed or regulated company | Whatever counsel says must be disclosed | Counsel owns the text and the timing | Releasing before the formal disclosure |
 
-If the case is a review of a release somebody else wrote, go to the score sheet, quote the faults and rewrite only what fails.
+If the case is a review of a release somebody else wrote, go to the review sheet, quote the faults and rewrite only what fails.
 
 ## Before you start (restate in five lines)
 1. The news in one sentence. Who did what, when and where.
@@ -137,21 +137,23 @@ The script reads a text or Markdown file and flags a long or shouting headline, 
 ## Step 6. Read it yourself
 The script sees the format. It cannot see a wrong date, a partner who never agreed or a claim nobody can prove. Work through `references/release-checks.md` line by line. Read the release once as a journalist looking for the hole, once as the person quoted and once as a customer who is affected. Quote the exact words of each fault and give the paragraph it sits in.
 
-### Score sheet
-| Part | Points | Full marks | Half marks | None |
-|---|---|---|---|---|
-| The news | 20 | New, dated and matters outside the company | Real but minor | No news |
-| Headline and first paragraph | 20 | Who, what, when, where and why it matters in 50 words | One of them missing or late | The reader must hunt for it |
-| Facts and figures | 20 | Each has a source and a comparison | Sourced but hard to judge | Unsourced or in conflict |
-| Quote | 10 | A reason, view or advice from a named person | True but flat | A feeling, or nobody named |
-| Order and length | 10 | Can be cut from the bottom, 300 to 500 words | One paragraph out of place or slightly long | Background first |
-| Plain wording and honest links | 10 | No hype, brand or plain address links | One or two slips | Advert or keyword links |
-| Contact, boilerplate and assets | 10 | A person who answers, current facts, usable pictures | One is missing | No way to follow up |
+### Review sheet
+Give one verdict with the part that decided it. The news, the opening and the facts weigh most.
 
-- **85 or more.** Send for approval.
-- **70 to 84.** Fix the listed faults first.
-- **Under 70.** Rewrite from the fact list, or go back to Step 1 and ask whether it is a release.
-- **Hold whatever the score** when a fact is unproven, a quote or a named party is unapproved, counsel has not cleared a case that needs it, or the page behind the link is not ready.
+| Part | Strong | Weak | Missing |
+|---|---|---|---|
+| The news | New, dated and matters outside the company | Real but minor | No news |
+| Headline and first paragraph | Who, what, when, where and why it matters in 50 words | One of them missing or late | The reader must hunt for it |
+| Facts and figures | Each has a source and a comparison | Sourced but hard to judge | Unsourced or in conflict |
+| Quote | A reason, view or advice from a named person | True but flat | A feeling, or nobody named |
+| Order and length | Can be cut from the bottom, 300 to 500 words | One paragraph out of place or slightly long | Background first |
+| Plain wording and honest links | No hype, brand or plain address links | One or two slips | Advert or keyword links |
+| Contact, boilerplate and assets | A person who answers, current facts, usable pictures | One is missing | No way to follow up |
+
+- **Ready.** The news, the opening and the facts are strong and nothing is missing. Send for approval.
+- **Fix first.** The news is real and named parts are weak or missing. Fix the listed faults first.
+- **Rewrite.** The reader must hunt for the news, the facts do not carry it, or most parts are weak. Start from the fact list. With no news at all, go back to Step 1 and ask whether it is a release.
+- **Hold, however good the rest is,** when a fact is unproven, a quote or a named party is unapproved, counsel has not cleared a case that needs it, or the page behind the link is not ready.
 
 ### Fix it, smallest first
 1. **Minutes.** Date, spelling of names, titles, end mark, placeholders, hype words, link text.
@@ -199,7 +201,7 @@ Read it in full once more after the last change.
 - An embargo is stated at the top with the date, time and time zone.
 
 ## Output format
-The release is a code block. The score sheet is a table. Everything else is short bullets with each point made once.
+The release is a code block. The review sheet is a table. Everything else is short bullets with each point made once.
 1. The verdict on whether a release is the right tool.
 2. Three headline options with the pick marked.
 3. The release in a code block, ready to paste.
@@ -207,7 +209,7 @@ The release is a code block. The score sheet is a table. Everything else is shor
 5. The approvals needed. Each quote, each figure, each named partner or customer.
 6. The placeholders still to fill, each with who can fill it.
 7. The distribution recommendation with the reason and the release day list.
-8. For a review, the score sheet with the exact words behind each lost point.
+8. For a review, the verdict with its reason and the review sheet with the exact words behind each fault.
 
 A full template and a filled example are in `references/release-template.md`. The filled example is also at `assets/sample-release.txt` so you can run the check on it.
 
@@ -224,5 +226,3 @@ A full template and a filled example are in `references/release-template.md`. Th
 
 ## Limits
 Say which facts were supplied and which are placeholders, that quotes are drafts until the speaker approves them, and that companies with legal disclosure duties need their own counsel to review a release.
-
-The points and the score bands are starting values. Change them to fit your own results, and say so when you do.

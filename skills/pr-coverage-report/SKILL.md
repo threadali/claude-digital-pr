@@ -186,19 +186,21 @@ To know what a normal month looks like, write down the last six to twelve values
 ## Step 6. Check the report
 `references/report-checks.md` lists every check with its fault and its fix, for the ledger, the coverage, the links, the outcomes and the writing. Use the same list to review a report somebody sent you, and quote the page and the words for each fault.
 
-| Part | Points | Full marks | Half marks | None |
-|---|---|---|---|---|
-| Evidence | 25 | Every piece and figure can be opened or traced | Most can | Totals with no list |
-| Coverage quality | 15 | Judged by level, reader and accuracy | Split by tier only | A raw count |
-| Links | 15 | By target page and mark, paid ones named | Total and mark only | A total |
-| Outcomes | 20 | Each against a baseline with its window | Figures with no baseline | None, or AVE |
-| Honesty about cause | 15 | Wording fits the evidence | One claim too strong | PR is given credit for everything |
-| Use to the reader | 10 | A decision, owners and dates | General next steps | None |
+Give one verdict with the part that decided it. Evidence and outcomes weigh most.
 
-- **85 or more.** Ready for the person to send.
-- **70 to 84.** Fix the listed faults first.
-- **Under 70.** Go back to the ledger. The writing is not the problem.
-- **Hold whatever the score** when a figure cannot be traced, a paid piece is shown as earned, or AVE is the headline.
+| Part | Strong | Weak | Missing |
+|---|---|---|---|
+| Evidence | Every piece and figure can be opened or traced | Most can | Totals with no list |
+| Coverage quality | Judged by level, reader and accuracy | Split by tier only | A raw count |
+| Links | By target page and mark, paid ones named | Total and mark only | A total |
+| Outcomes | Each against a baseline with its window | Figures with no baseline | None, or AVE |
+| Honesty about cause | Wording fits the evidence | One claim too strong | PR is given credit for everything |
+| Use to the reader | A decision, owners and dates | General next steps | None |
+
+- **Ready.** Every figure can be traced, outcomes stand against a baseline or say not tracked, and the reader knows what to decide. Ready for the person to send.
+- **Fix first.** The evidence holds and named parts are weak or missing. Fix the listed faults first.
+- **Back to the ledger.** Totals have no list behind them, or most parts are weak. The writing is not the problem.
+- **Hold, however good the rest is,** when a figure cannot be traced, a paid piece is shown as earned, or AVE is the headline.
 
 ### Fix it, smallest first
 1. **Minutes.** Dates, duplicate rows, a source and a window beside each figure, caused changed to rose alongside.
@@ -261,4 +263,4 @@ Risk notes. One paid placement carries a followed link and needs the sponsored m
 ## Limits
 Say which outcome data was supplied and which was missing, that link counts differ between tools, that brand search and ranking changes have many causes, and that the script reads only what is in the ledger.
 
-The points, the score bands and the number of pieces to open are starting values. Change them to fit your own results, and say so when you do.
+The number of pieces to open is a starting value. Change it to fit your own results, and say so when you do.

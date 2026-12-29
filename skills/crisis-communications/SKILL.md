@@ -204,22 +204,22 @@ Never post reviews to bury a bad one, never threaten a critic, and never ask for
 
 Take the same care with what you say about others. Naming a person or a company as the cause, or calling a critic a liar, can lead to a defamation claim. Counsel clears any text that names someone else.
 
-## Score a statement
-Use this to review a draft, or a statement already published.
+## Judge a statement
+Use this to review a draft, or a statement already published. Quote the words behind each weak or missing part, then give one verdict with its reason.
 
-| Part | Points | Full marks | Half marks | None |
-|---|---|---|---|---|
-| True and confirmed | 25 | Each fact has a source and a time | One fact is loose | A guess stated as fact |
-| People first | 20 | Harm named, help and next step near the top | Help is there and low down | About the company's feelings |
-| Clear about the unknown | 15 | Says what is not known and when it will be | Vague | Hidden or denied |
-| Responsibility | 15 | Fits what is proved, with no if and no blame | Soft but honest | Shifts blame or shrinks it |
-| Action | 15 | Named actions, dates and a next update | Actions with no dates | We are looking into it, alone |
-| Plain and short | 10 | A tired, worried reader gets it once | One or two stock phrases | Legal or marketing language |
+| Part | Strong | Weak | Missing |
+|---|---|---|---|
+| True and confirmed | Each fact has a source and a time | One fact is loose | A guess stated as fact |
+| People first | Harm named, help and next step near the top | Help is there and low down | About the company's feelings |
+| Clear about the unknown | Says what is not known and when it will be | Vague | Hidden or denied |
+| Responsibility | Fits what is proved, with no if and no blame | Soft but honest | Shifts blame or shrinks it |
+| Action | Named actions, dates and a next update | Actions with no dates | We are looking into it, alone |
+| Plain and short | A tired, worried reader gets it once | One or two stock phrases | Legal or marketing language |
 
-- **85 or more.** To the approver, and to counsel where Step 2 says so.
-- **70 to 84.** Fix the listed lines first.
-- **Under 70.** Rewrite from the known list.
-- **Hold whatever the score** when a fact is unconfirmed, a person can be identified who should not be, counsel has not cleared a level 3 text, or those affected have not been told. This hold does not apply to a safety warning.
+- **Ready.** Nothing is missing and no weak line would mislead or hurt those affected. To the approver, and to counsel where Step 2 says so.
+- **Fix first.** The substance is sound and named lines are weak or missing. Fix the listed lines first.
+- **Rewrite.** It is about the company and not the people harmed, hides what is unknown, shifts blame, or is weak in most parts. Start again from the known list.
+- **Hold, however good the rest is,** when a fact is unconfirmed, a person can be identified who should not be, counsel has not cleared a level 3 text, or those affected have not been told. This hold does not apply to a safety warning.
 
 ### Fix it, smallest first
 1. **Minutes.** Add the time, the contact and the next update. Remove if, but, isolated and inconvenience. Pause what still runs.
@@ -320,4 +320,4 @@ Call [phone] or write to [address]. You do not need to return the box to get you
 ## Limits
 Say that statements are drafts for the responsible person to approve, that nothing here is legal advice and no lawyer reviewed it, that laws differ by country, state and sector and change, that facts were taken as supplied, and that a serious incident needs qualified legal and security help.
 
-The score bands and the update timetable are starting values. Change them to fit your own results, and say so when you do.
+The update timetable is a starting value. Change it to fit your own results, and say so when you do.

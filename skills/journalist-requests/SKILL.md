@@ -38,7 +38,7 @@ If the expert's memory and the records differ, use the record and tell the exper
 | They want a product to test | This is a loan or a sample. Agree the return and accept any verdict |
 | A public post with a hashtag | Reply in public that you can help, and send the answer privately by the route they give |
 | News that broke today and no request yet | Use `newsjacking` |
-| Review of a draft answer | Check the request first, then score the words with the check list |
+| Review of a draft answer | Check the request first, then go through the words with the check list |
 
 ## Before you start (restate in four lines)
 1. The expert. Name, role, what they have done first hand, and their real credentials.

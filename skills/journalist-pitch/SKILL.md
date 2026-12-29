@@ -39,7 +39,7 @@ The case decides the length, the opening and the ask. Name the case at the top o
 | Broadcast | Offer a voice, a place to film and a time. Say where the person is | Broadcast offer |
 | Newsletter or independent writer | Shorter still. Name the section of the newsletter it suits | A data story, cut to about 100 words |
 | Follow up | One new thing and nothing repeated | The follow up |
-| Review of a draft they wrote | Score it, quote the faults, name the lines and facts that already work, then rewrite it once and keep those | Whatever case the draft is |
+| Review of a draft they wrote | Judge it, quote the faults, name the lines and facts that already work, then rewrite it once and keep those | Whatever case the draft is |
 
 All layouts are in `references/pitch-templates.md`.
 
@@ -113,22 +113,22 @@ The script reads a plain text file whose first line is the subject. It flags len
 ## Read it yourself
 The script counts words and spots phrases. It cannot see a wrong name, a stale article or a figure that does not match the page. Work through `references/pitch-checks.md`, which lists every check with its fault and its fix. Read the pitch aloud once as the journalist and once as their editor. When you report a fault, quote the exact words and say where they are, such as subject, line 1 or sign off.
 
-## Score a draft
-Use this when reviewing a pitch. Score from the checks, not from an impression.
+## Judge a draft
+Use this when reviewing a pitch. Judge from the checks, not from an impression, and give one verdict with the part that decided it. Fit and the finding weigh most.
 
-| Part | Points | Full marks | Half marks | None |
-|---|---|---|---|---|
-| Fit with this journalist | 25 | A recent piece makes the match obvious | Right beat, generic reason | No evidence they cover it |
-| The finding | 20 | New, specific, in the first two sentences | Present but buried or vague | The company is the story |
-| Proof | 15 | Sample, dates and an open link | One of the three is missing | A bare claim |
-| Subject line | 15 | Could be their headline | Clear but flat | Trick, hype or a label |
-| Person and ask | 15 | Named person, real times, one question | A person but no times, or two asks | Neither |
-| Length and voice | 10 | Fits the limit and has no hype | Slightly over, or one or two hype words | Reads like an advert |
+| Part | Strong | Weak | Missing |
+|---|---|---|---|
+| Fit with this journalist | A recent piece makes the match obvious | Right beat, generic reason | No evidence they cover it |
+| The finding | New, specific, in the first two sentences | Present but buried or vague | The company is the story |
+| Proof | Sample, dates and an open link | One of the three is missing | A bare claim |
+| Subject line | Could be their headline | Clear but flat | Trick, hype or a label |
+| Person and ask | Named person, real times, one question | A person but no times, or two asks | Neither |
+| Length and voice | Fits the limit and has no hype | Slightly over, or one or two hype words | Reads like an advert |
 
-- **85 or more.** Ready for the person to approve once the facts are confirmed.
-- **70 to 84.** Fix the listed faults, then score again.
-- **Under 70.** Rewrite from the one sentence version.
-- **Hold whatever the score** when a fact is wrong or unproven, a quote is unapproved, the journalist's piece could not be opened, or the pitch asks for a link or offers payment.
+- **Ready.** The match, the finding and the proof are strong and nothing is missing. For the person to approve once the facts are confirmed.
+- **Fix first.** The story and the match hold and named parts are weak or missing. Fix the listed faults, then judge again.
+- **Rewrite.** The company is the story, the finding or its proof is missing, or most parts are weak. Start from the one sentence version. When only the match is missing, find the right journalist before touching the words.
+- **Hold, however good the rest is,** when a fact is wrong or unproven, a quote is unapproved, the journalist's piece could not be opened, or the pitch asks for a link or offers payment.
 
 ## Fix it, smallest first
 1. **Minutes.** Correct the name and outlet. Delete filler openers and hype. Fill or remove placeholders. Move an attachment to a link. Trim the sign off to three lines.
@@ -183,8 +183,8 @@ One follow up, three to seven days after the first email, under 100 words. It mu
 Read the final version once more after the last edit. Late edits are where a wrong name or a broken link gets in.
 
 ## Output format
-The email texts are code blocks so they can be pasted. The score sheet is a table. Everything else is short bullets with each point made once.
-1. The case and, for a review, the score sheet with the exact words behind each lost point.
+The email texts are code blocks so they can be pasted. The review is a table. Everything else is short bullets with each point made once.
+1. The case and, for a review, the verdict with its reason and the table with the exact words behind each fault.
 2. Three subject line options with the pick marked.
 3. The pitch in a code block, ready to paste.
 4. The word count and the result of the check, or "check not run" with the reason.
@@ -242,16 +242,16 @@ Hi there,
 We are a leading provider of innovative kitchens and are thrilled to share our new report. Prices have gone up a lot. Please see the attached PDF and include a link to our website.
 ```
 
-| Part | Score | The words that lost the points |
+| Part | Judgement | The words behind it |
 |---|---|---|
-| Fit | 0 of 25 | "Hi there" with no sign of who it is for |
-| Finding | 0 of 20 | "Prices have gone up a lot" has no figure, place or period |
-| Proof | 0 of 15 | "attached PDF" with no sample, dates or open page |
-| Subject | 0 of 15 | "Exciting news" says nothing and names the company |
-| Person and ask | 0 of 15 | The only request is for a link |
-| Length and voice | 5 of 10 | Short, with "leading provider", "innovative" and "thrilled" |
+| Fit | Missing | "Hi there" with no sign of who it is for |
+| Finding | Missing | "Prices have gone up a lot" has no figure, place or period |
+| Proof | Missing | "attached PDF" with no sample, dates or open page |
+| Subject | Missing | "Exciting news" says nothing and names the company |
+| Person and ask | Missing | The only request is for a link |
+| Length and voice | Weak | Short, with "leading provider", "innovative" and "thrilled" |
 
-Total 5 of 100. Rewrite from the one sentence version, which gives the pitch above.
+Hold, because it asks for a link and its figure is unproven. Then rewrite, because there is no finding a journalist could use. The one sentence version gives the pitch above.
 
 ## Hand off
 | Next | Skill | Give it |
@@ -267,4 +267,4 @@ Total 5 of 100. Rewrite from the one sentence version, which gives the pitch abo
 ## Limits
 Say that the pitch is a draft for the person to send, which facts and which recent piece were not verified, and that no pitch guarantees a reply.
 
-The score bands, the six month limit and the length of a newsletter pitch are starting values. Change them to fit your own results, and say so when you do.
+The six month limit and the length of a newsletter pitch are starting values. Change them to fit your own results, and say so when you do.
