@@ -4,7 +4,7 @@ Tick each line, mark it not applicable or list it as open. Quote the words when 
 
 ## The show
 - [ ] **S1. It was opened today, on its own site or in a podcast app. Stop.** Fault if it came from a list or from memory. Open it or mark the row not verified.
-- [ ] **S2. The newest episode is under 30 days old.** Fault for a show on a break. Look for a note on when it returns.
+- [ ] **S2. The newest episode fits the show's usual pace,** under 30 days old for most. Fault for a show on a break. Look for a note on when it returns.
 - [ ] **S3. The guests are guests.** Fault if recent episodes are the host alone, or old interviews played again.
 - [ ] **S4. The guests are like yours.** Fault if every guest is famous, or every guest comes from the host's own clients.
 - [ ] **S5. The listeners would be buyers or people who influence them.** Fault if the show is for others in your own trade and you want customers. That may still suit hiring or reputation, so say which.

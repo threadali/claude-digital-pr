@@ -18,7 +18,7 @@ Tick each line, mark it not applicable or list it as open. Give the address and 
 
 ## Is it true
 - [ ] **T1. Every fact has an owner and a date. Stop.** Ask who confirmed it. Fault for a figure copied from an old deck. Mark it `NEEDS REAL FACT`.
-- [ ] **T2. The same fact reads the same everywhere. Stop.** Compare the founding year, name, town, team size and customer count across the press page, about page, footer, release boilerplate and social profiles. Ask which is right. Do not pick.
+- [ ] **T2. The same fact reads the same everywhere. Stop.** Compare the founding year, name, town, team size and customer count across the press page, about page, footer, release boilerplate and social profiles. The public register settles the legal details. For the rest, ask which is right. Do not pick.
 - [ ] **T3. Counts say what is counted.** Fault for "10,000 customers" when it means sign ups. Fix with the true noun and the date.
 - [ ] **T4. No claim of first, only, largest or leading without proof a reader can check.** Cut it.
 - [ ] **T5. The legal name and trading name are both right.** Compare with the public register.
@@ -28,7 +28,7 @@ Tick each line, mark it not applicable or list it as open. Give the address and 
 ## Can they copy it
 - [ ] **B1. The opening line works for a stranger.** Read it to someone outside the trade. Fault if they ask what the company does.
 - [ ] **B2. Each boilerplate can be lifted whole.** Third person, no "we", no line breaks inside a sentence, no link text such as click here.
-- [ ] **B3. Each length is inside its limit.** Count 25, 50 and 100. Cut adjectives first.
+- [ ] **B3. Each length is close to its size,** about 25, 50 and 100 words. Cut adjectives first, and never a fact a journalist needs.
 - [ ] **B4. Text is text.** Fault if the facts sit in an image or only in a PDF. Put them on the page.
 - [ ] **B5. The spelling of the company name is shown,** with capitals and spaces, and how to say it if people get it wrong.
 
@@ -36,7 +36,7 @@ Tick each line, mark it not applicable or list it as open. Give the address and 
 - [ ] **P1. Every speaker still works there and has agreed to be listed. Stop.**
 - [ ] **P2. Bios open with the role and the standing fact.** Fault if they open with a passion. Move the fact up.
 - [ ] **P3. Qualifications are exact.** Name, body and year. Fault for "qualified expert". Fix from the certificate.
-- [ ] **P4. Each long bio ends with subjects they can speak on.** Fault for broad words such as business. Name five narrow ones.
+- [ ] **P4. Each long bio ends with subjects they can speak on.** Fault for broad words such as business. Name the narrow ones they know first hand.
 - [ ] **P5. No private detail.** Fault for a home town street, children's names or a personal phone number.
 
 ## The files

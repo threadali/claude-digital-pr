@@ -98,7 +98,7 @@ A message is something true that matters to the reader. A slogan is not a messag
 | We are growing fast | We are hiring 12 fitters, and half will be apprentices |
 
 ## Step 3. Write the hard questions
-List the ten questions the speaker least wants to hear. Include the price, the failure, the competitor, the complaint, the number that looks bad and the personal one. `references/hard-questions.md` shows where to look for them, the usual traps and how to answer each shape. For each, write an honest answer in three parts.
+List the questions the speaker least wants to hear, usually around ten and fewer for a friendly or short interview. Include the price, the failure, the competitor, the complaint, the number that looks bad and the personal one. `references/hard-questions.md` shows where to look for them, the usual traps and how to answer each shape. For each, write an honest answer in three parts.
 
 1. **Answer it.** Directly and truthfully, in a sentence.
 2. **Give the context** that makes the answer fair.
@@ -144,7 +144,7 @@ Assume everything is on the record from hello to goodbye, including the chat bef
 **On the phone** stand up, keep the card in front of you and stop when the answer is done. Most bad quotes come from filling a silence.
 
 ## Step 7. Rehearse
-Say the three short versions aloud. Have someone ask the ten hard questions in random order. Record it, listen once, fix the worst two answers. Twenty minutes of practice changes the result more than any amount of reading.
+Say the three short versions aloud. Have someone ask the hard questions in random order. Record it, listen once, fix the worst two answers. Twenty minutes of practice changes the result more than any amount of reading.
 
 | Minutes | Do |
 |---|---|
@@ -166,7 +166,7 @@ Listen for these. An answer that starts with background. A figure said two ways.
 ## Ready or not
 | Signal in rehearsal | Verdict |
 |---|---|
-| All ten answers start with the answer, and the figures agree | Ready |
+| All answers start with the answer, and the figures agree | Ready |
 | Two or three answers wander | One more round on those only |
 | The speaker gets angry or jokes at the worst question | Not ready. Rehearse that one until it is dull |
 | The true answer to a likely question cannot be given | Stop. Decide with counsel and leadership what will be said |
@@ -184,7 +184,7 @@ A one page brief in short bullets, with the hard questions as a table. The check
 1. The interview in five lines.
 2. What the journalist has written before and the likely angle, or "not checked".
 3. The three messages with proof, story and short version.
-4. The ten hard questions with answers.
+4. The hard questions with answers.
 5. What not to discuss and the wording to use.
 6. The ground rules to confirm.
 7. Format notes.

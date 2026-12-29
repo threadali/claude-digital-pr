@@ -68,8 +68,8 @@ A show goes on the shortlist only when all four are true.
 
 | Check | Pass when |
 |---|---|
-| Alive | It published an episode in the last 30 days |
-| Established | It has at least 20 episodes |
+| Alive | It still publishes at its usual pace. For most shows that means an episode in the last 30 days |
+| Established | It has kept going, usually 20 episodes or more. A newer show passes when its host already has the right listeners |
 | Takes guests | Recent episodes are interviews |
 | Right listeners | The episode titles show an audience that matches the buyer |
 
@@ -149,10 +149,10 @@ One page the host can skim. The layout is in `references/one-sheet-template.md`.
 | Section | Content |
 |---|---|
 | Who | Name, role, a photo, a 50 word bio in the third person |
-| Why listen | Three results or experiences with numbers |
-| Topics | Three to five episode ideas with a line each |
-| Questions | Eight questions the host could ask |
-| Proof | Links to two past appearances |
+| Why listen | The real results or experiences that fit these listeners, with a number where there is one |
+| Topics | The episode ideas that have a story behind them, with a line each |
+| Questions | Up to eight questions the host could ask |
+| Proof | Links to past appearances, or a two minute sample |
 | Practical | Time zone, equipment, contact, how to say the name |
 
 ## Step 5. Prepare for the recording

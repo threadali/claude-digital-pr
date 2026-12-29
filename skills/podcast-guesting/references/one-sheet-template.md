@@ -14,9 +14,8 @@ BIO (50 words, third person, ready to read aloud)
 [Name, role, the standing fact, where they are based, one human detail.]
 
 WHY YOUR LISTENERS WOULD CARE
-[A result or experience with a number and a date]
-[A second]
-[A third]
+[A result or experience, with its number and date where there is one]
+[Another, only if it is real and fits these listeners]
 
 EPISODES I CAN DO
 [Title as what the listener gets]. [One line on the story inside it.]
@@ -43,7 +42,7 @@ Based in [town, time zone]. Free [days and hours].
 Contact [name, email, phone]. Photo [address].
 ```
 
-Fault if it runs past a page, if the topics are nouns such as leadership, or if a result has no number. The bio is read aloud by the host, so time it. About 20 seconds is comfortable.
+Fault if it runs past a page, if the topics are nouns such as leadership, or if a result is too vague to ask about. The bio is read aloud by the host, so time it. About 20 seconds is comfortable.
 
 ## The prep brief
 ```

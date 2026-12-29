@@ -23,7 +23,7 @@ A journalist on a deadline checks the company's site before replying to a pitch.
 3. The company's own site, noted as "read on the site" with the page.
 4. Coverage, only as proof that coverage exists. Never as the source of a company fact.
 
-Sites often disagree with themselves. When the about page says 2014 and the register says 2015, list both and ask. There may be a good reason, such as trading before registering, and that reason belongs in the text.
+Sites often disagree with themselves. The register settles the legal name, the number and the registration date. For anything else, such as an about page that says 2014 when the register says 2015, list both and ask. There may be a good reason, such as trading before registering, and that reason belongs in the text.
 
 ## Pick the case
 | Case | Build |

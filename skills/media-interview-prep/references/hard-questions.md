@@ -1,9 +1,9 @@
 # Hard questions and how they are asked
 
-Use this to write the ten questions in step 3 and to rehearse them. The wording comes from the shape of the question, so swap in the real subject.
+Use this to write the questions in step 3 and to rehearse them. The wording comes from the shape of the question, so swap in the real subject.
 
-## Find the ten that matter
-Go through each source and write the question it would raise. Then rank them by how much the speaker hopes not to hear them, and keep the top ten.
+## Find the ones that matter
+Go through each source and write the question it would raise. Then rank them by how much the speaker hopes not to hear them, and keep the ones worth rehearsing, about ten at most.
 
 | Look in | It will raise |
 |---|---|
