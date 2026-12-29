@@ -130,7 +130,7 @@ Relax the floors with a stated reason. A narrow trade publication has little tra
 A site listed on a link marketplace is not an automatic fail, but treat any placement bought there as paid. The link is marked `rel="sponsored"`. See `link-policy-check`.
 
 ### Order the passes
-When several sites pass, rank them. Give 2 for strong, 1 for acceptable and 0 for weak on each of the eight checks in Step 3, 16 at most, and leave out checks marked not checked, showing the score as points out of the points available. The score orders the list. It never overturns an automatic fail and never replaces the reason.
+When several sites pass, put first the one whose readers are closest to your buyers and whose traffic is real. Between two that are close, prefer the one with better editing and cleaner outgoing links. Give the reason for each place in a few words and name the checks marked not checked. The order never overturns an automatic fail.
 
 ## Step 6. Say what to do with each result
 Smallest action first.
@@ -192,7 +192,7 @@ Made up sites, checked for an accounting firm in Bristol. Tool figures are as su
 
 | Site | Topic | Traffic | Links out | Authors | Selling | Automatic fail | Verdict | Reason in one line |
 |---|---|---|---|---|---|---|---|---|
-| freelancedesk.example | Money and contracts for freelancers | 9,000 a month, steady | Official guidance and software makers | Two named, both publish elsewhere | Labelled partner posts | None | Pass, 15 of 16 | Its readers are the firm's clients |
+| freelancedesk.example | Money and contracts for freelancers | 9,000 a month, steady | Official guidance and software makers | Two named, both publish elsewhere | Labelled partner posts | None | Pass | Its readers are the firm's clients |
 | bristolmakers.example | A local makers' club | Not checked | Members and suppliers | The club secretary | Nothing for sale | None | Conditional | Right town and real people. Agree which page fits first |
 | trendhub.example | Everything | 300 a month | A casino, a payday lender | Admin | Public price list | Links to a casino and a payday lender | Fail | "the best online casino" sits in an article about garden sheds |
 
@@ -212,4 +212,4 @@ Action. Pitch the first, write to the second with a talk for its members, drop t
 ## Limits
 Say which checks used real data and which were not checked, that traffic and authority figures are third party estimates, and that a verdict is a judgement about risk, not a prediction of what a search engine will do.
 
-The working numbers, the ranking points and the one month recheck are starting values. Change them to fit your own results, and say so when you do.
+The working numbers and the one month recheck are starting values. Change them to fit your own results, and say so when you do.

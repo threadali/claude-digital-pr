@@ -112,14 +112,14 @@ The script takes web addresses or saved pages, one or many, or a text file of ad
 | An outlet that never links out | Skip, and log the mention |
 | Your figure credited to someone else | Point to the original, with its date |
 
-**Order the asks.** Give each page one point for every yes, and send the highest first.
+**Order the asks.** Weigh these together and send first where the reason to link is strongest.
 1. It was published in the last month or so.
 2. It uses your figure, chart or quote, not only your name.
 3. Its other pieces link out to sources.
 4. Someone at the business knows the writer.
 5. A link would send readers you want.
 
-Ask about recent pieces first. The writer still remembers the piece and may still be able to edit it. A page with none or one of the five is logged and left, unless it is easy to ask.
+A recent piece that uses your figure, chart or quote goes first. The link helps its readers, and the writer still remembers the piece and may still be able to edit it. An old page that only names you is logged and left, unless it is easy to ask or its readers matter to you. Write the deciding reason beside each page.
 
 ## Step 4. Choose the page to ask for
 Ask for the page that makes their sentence checkable for their readers.
@@ -202,11 +202,11 @@ The script result, ask list and ledger rows are tables. Requests are code blocks
 ## Worked example
 A made up sweep for Brightside Kitchens, three weeks after its cost study.
 
-| Page | What it shows | Points | Decision |
+| Page | What it shows | Why this place | Decision |
 |---|---|---|---|
-| Example Evening News, "Why kitchen quotes keep rising" | Quotes 38 percent, names the firm, no link | 5 | Ask Sam for the study page |
-| Example Homes Letter | Uses the postcode chart with no credit | 3 | Ask for a credit and the source page |
-| Example Money Site | Gives 38 percent and credits the Evening News | 3 | Point to the original study |
+| Example Evening News, "Why kitchen quotes keep rising" | Quotes 38 percent, names the firm, no link | First. Recent, uses the figure, and Sam is known to the firm | Ask Sam for the study page |
+| Example Homes Letter | Uses the postcode chart with no credit | Second. It uses the firm's own chart | Ask for a credit and the source page |
+| Example Money Site | Gives 38 percent and credits the Evening News | Third. It uses the figure and credits someone else | Point to the original study |
 | Example Trade Weekly | Links to the study, marked nofollow | | Leave it. Thank them |
 | Example Opinion Blog | Says the sample is too small | | No request. The method page gets a clearer note on the sample |
 | A site that copies the Evening News | Same text, later date | | Skip |
@@ -226,5 +226,3 @@ Three requests from six pages. The other three still go in the ledger.
 
 ## Limits
 Say which pages were fetched and which could not be read, that search results miss some mentions, and that whether to add a link is the writer's choice.
-
-The five points and the cut off at one are starting values. Change them to fit your own results, and say so when you do.
