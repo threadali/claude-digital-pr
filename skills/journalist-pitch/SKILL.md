@@ -39,7 +39,7 @@ The case decides the length, the opening and the ask. Name the case at the top o
 | Broadcast | Offer a voice, a place to film and a time. Say where the person is | Broadcast offer |
 | Newsletter or independent writer | Shorter still. Name the section of the newsletter it suits | A data story, cut to about 100 words |
 | Follow up | One new thing and nothing repeated | The follow up |
-| Review of a draft they wrote | Score it, quote the faults, then rewrite it once | Whatever case the draft is |
+| Review of a draft they wrote | Score it, quote the faults, name the lines and facts that already work, then rewrite it once and keep those | Whatever case the draft is |
 
 All layouts are in `references/pitch-templates.md`.
 

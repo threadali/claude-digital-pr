@@ -33,7 +33,7 @@ Leave these out. In today's fast moving world. A dictionary definition. A questi
 | Why now | 50 | The date, rule or event | It repeats the news for three paragraphs |
 | Support one | 130 | The strongest evidence | A figure with no source |
 | Support two | 130 | A case the author saw | A nameless "client of ours" with no detail |
-| Support three | 110 | A wider fact from an outside source | It says the same as support one |
+| Support three | 110 | A wider fact from an outside source | It says the same as support one. Then drop it and give the words to the others |
 | The objection | 100 | The best case against, then the answer | A silly version that nobody holds |
 | What should happen | 70 | A named group does a named thing | We all need to do better |
 | Close | 30 | Back to the opening, changed | A summary, or the company name |

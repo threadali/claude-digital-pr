@@ -126,7 +126,7 @@ Read the five fullest reports. List what each says about cause, size, who is aff
 | Middle | One fact, figure or cause from the expert's own experience |
 | Last sentence | What it means for the reader, or what to do |
 
-Sixty to 120 words. First person. No product mention. No hedging words that make it unusable in print. Give the expert's name, role and company below it.
+Usually 60 to 120 words, so it can be printed whole. First person. No product mention. No hedging words that make it unusable in print. Give the expert's name, role and company below it.
 
 | Weak | Fault | Better, with made up details |
 |---|---|---|
@@ -147,7 +147,7 @@ Then work through `references/comment-checks.md`. Read the comment and the sourc
 6. Order them by who still has a piece to write. Someone who published an hour ago may be updating it or may be done.
 
 ## The pitch
-Under 100 words, apart from the comment. The subject line names the story and what the expert is.
+Usually under 100 words, apart from the comment. The subject line names the story and what the expert is.
 
 ```
 Subject: Comment on [the story], from a [what the expert is]
@@ -219,7 +219,7 @@ A no go is a finished job too. It needs the reason, the hard stop or lost points
 The score and the send list are tables. The comment and pitch are code blocks. The rest is short bullets.
 1. The score table and the go or no go, with any hard stop named.
 2. The stage of the story and how long the window is likely to stay open.
-3. The comment in a code block with its word count.
+3. The comment in a code block.
 4. The pitch in a code block.
 5. Who to send it to, by type, and named journalists only where you verified they are writing on it.
 6. What must be approved before it goes.

@@ -15,7 +15,7 @@ Tick each line, mark it not applicable, or list it as open. Quote the words that
 
 ## Headline and subhead
 - [ ] **H1. It states the news with an active verb.** Fault if it says announces a new era or unveils a solution. Fix by writing who did what.
-- [ ] **H2. 16 words and 110 characters at most.** Fix by cutting the company description first.
+- [ ] **H2. No longer than the news needs,** usually up to 16 words. Fix by cutting the company description first.
 - [ ] **H3. It makes sense to someone who has never heard of the company.** Fault if a product name carries the meaning. Fix by saying what the thing is.
 - [ ] **H4. The figure in it matches the body exactly. Stop.** Fix from the fact list, including the period it covers.
 - [ ] **H5. No capitals for effect, exclamation marks, trademarks or stock symbols** unless counsel requires one.
@@ -24,7 +24,7 @@ Tick each line, mark it not applicable, or list it as open. Quote the words that
 ## First paragraph
 - [ ] **P1. The dateline has a real place and date.** Fault if the city is where the agency sits and not where the news is. Fix the place.
 - [ ] **P2. The date is the release date, in the reader's order.** Fault if a purely numeric date can be read two ways. Fix by writing the month as a word.
-- [ ] **P3. Who, what, when and where are all there in 50 words.** Fix by moving background and titles down.
+- [ ] **P3. Who, what, when and where are all there in about 50 words.** Fix by moving background and titles down.
 - [ ] **P4. The reason it matters is there.** Fault if it is left to the quote. Fix by adding the consequence.
 - [ ] **P5. It stands alone.** Paste only this paragraph into a blank page. Fault if a reader would need the rest to know the news.
 
@@ -44,7 +44,7 @@ Tick each line, mark it not applicable, or list it as open. Quote the words that
 - [ ] **F4. Units, currency and period are given.** Fault if a price has no currency or a total has no year. Fix.
 - [ ] **F5. Study claims name the sample, dates and who paid.** Fix from the method note.
 - [ ] **F6. First, only, largest and fastest have proof. Stop.** Fault if the proof is that nobody has heard of another. Fix by narrowing the claim or removing it.
-- [ ] **F7. Comparisons with a competitor are fair, dated and checked by counsel.** Fix by removing the name.
+- [ ] **F7. Comparisons with a competitor are fair, dated and checked by counsel.** Fault if they do not rest on the competitor's own page or on your own dated test with its method shown. Fix by removing the name.
 - [ ] **F8. Health, safety, money and environmental claims are cleared by a qualified person. Stop.** Words such as safe, proven, guaranteed, green and carbon neutral all count.
 - [ ] **F9. Forward looking statements read as plans.** Fault if will sits where expects to belongs. Fix the verb and give the condition.
 
@@ -70,7 +70,7 @@ Tick each line, mark it not applicable, or list it as open. Quote the words that
 
 ## Boilerplate and contact
 - [ ] **D1. The About paragraph is true today.** Check staff numbers, offices, founding year, customer count and product names. Fault if it was pasted from an old release. Fix from the fact list.
-- [ ] **D2. 60 words at most and no claims of leadership.** Fix by replacing the claim with what the company does.
+- [ ] **D2. About 60 words and no claims of leadership.** Fix by replacing the claim with what the company does.
 - [ ] **D3. Partner boilerplate is the partner's own approved text.**
 - [ ] **D4. The contact is a named person** with an email address and a phone they will answer that day, including the hours if they are in another time zone.
 - [ ] **D5. The contact address receives mail.** Send a test. Fault if it bounces or goes to a shared inbox nobody reads.

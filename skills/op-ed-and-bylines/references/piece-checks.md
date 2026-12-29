@@ -20,7 +20,7 @@ Tick each line, mark it not applicable or list it as open. Quote the words when 
 ## The pitch
 - [ ] **P1. The argument is in the first two sentences.** Fault if it begins with the author's career.
 - [ ] **P2. The reason to run it now is a date or an event.** Fault for "increasingly relevant".
-- [ ] **P3. Three points, each a claim.** Fault for three headings such as background, issues, solutions.
+- [ ] **P3. Each point is a claim.** Usually three. Fault for headings such as background, issues, solutions.
 - [ ] **P4. Length and date offered match their rules, and the author can keep them.**
 - [ ] **P5. Under 150 words, no attachment unless they want a full draft.**
 - [ ] **P6. The interest is stated if the author gains from the outcome. Stop.**

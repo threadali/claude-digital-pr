@@ -68,18 +68,18 @@ If the case is a review of a release somebody else wrote, go to the score sheet,
 If it fails the test, say so and offer a pitch with `journalist-pitch` or a post for the company's own channels.
 
 ## Step 2. Write it in the standard shape
-| Part | What goes in it | Limit |
+| Part | What goes in it | Usual length |
 |---|---|---|
 | Release line | For immediate release, or the embargo date, time and time zone | One line |
-| Headline | The news as a plain statement with an active verb. A number if there is one | 16 words, 110 characters |
+| Headline | The news as a plain statement with an active verb. A number if there is one | Up to about 16 words, 110 characters |
 | Subhead | One supporting fact. Leave it out if it only repeats | One line |
-| Dateline and first paragraph | Place, date, then who did what, when, where and why it matters | 50 words |
+| Dateline and first paragraph | Place, date, then who did what, when, where and why it matters | About 50 words |
 | Second paragraph | The most important detail and figures | Short |
 | Body | The remaining facts in falling order of importance. A journalist may cut from the bottom | Two to four short paragraphs |
 | Quote | A named person adds a view, a reason or a plain piece of advice. Not a repeat of the facts | Two or three sentences |
 | Second quote | A customer, partner or outside expert, only if it adds something | Optional |
 | Practical details | Price, date, place, how to get it | One paragraph |
-| Boilerplate | A paragraph headed About with what the company does, where, since when and its size | 60 words |
+| Boilerplate | A paragraph headed About with what the company does, where, since when and its size | About 60 words |
 | Media contact | A named person with an email address and a phone number | One line |
 | End mark | Three hash signs or the word ENDS | One line |
 
@@ -88,7 +88,7 @@ The release itself runs to 300 to 500 words, in the third person, in the past or
 ### Draft it in this order
 Write the parts in the order that exposes weak news early, not the order they are printed.
 1. **The fact list.** Every claim, its source and whether it may be published.
-2. **The first paragraph.** If it cannot be said in 50 words, the news is not clear yet.
+2. **The first paragraph.** If it runs far past 50 words, the news is probably not clear yet.
 3. **The headline,** cut from the first paragraph. Subject, active verb, object. Write three.
 4. **The second paragraph.** The answer to the reader's first question, which is usually how much, how many or why now.
 5. **The rest of the body,** most important first. Test it by cutting from the bottom. The release must still make sense after each cut.
@@ -132,7 +132,7 @@ PASS  Media contact with a way to reach them.
 Verdict  The format holds. Get the facts and the quote approved in writing.
 ```
 
-The script reads a text or Markdown file and flags a long or shouting headline, a missing dateline, a slow first paragraph, a missing or empty quote, hype words, first person wording outside quotes, leftover placeholders, keyword link text, missing boilerplate and a missing contact. Use `python3` if `python` is not found. It checks the format. It cannot check the facts.
+The script reads a text or Markdown file and flags a long or shouting headline, a missing dateline, a slow first paragraph, a missing or empty quote, hype words, first person wording outside quotes, leftover placeholders, keyword link text, missing boilerplate and a missing contact. Use `python3` if `python` is not found. It checks the format. It cannot check the facts. Treat a length flag as a reason to look again, not as a fault by itself.
 
 ## Step 6. Read it yourself
 The script sees the format. It cannot see a wrong date, a partner who never agreed or a claim nobody can prove. Work through `references/release-checks.md` line by line. Read the release once as a journalist looking for the hole, once as the person quoted and once as a customer who is affected. Quote the exact words of each fault and give the paragraph it sits in.
@@ -155,7 +155,7 @@ The script sees the format. It cannot see a wrong date, a partner who never agre
 
 ### Fix it, smallest first
 1. **Minutes.** Date, spelling of names, titles, end mark, placeholders, hype words, link text.
-2. **Small.** Shorten the headline, cut the first paragraph to 50 words, change we to the company name, update the boilerplate.
+2. **Small.** Shorten the headline, cut the first paragraph to the news, change we to the company name, update the boilerplate.
 3. **Medium.** Reorder the body, repair the quote with the speaker, add the comparison that makes a figure mean something, get a picture with a caption and a credit.
 4. **Large.** Rebuild the news. A customer result, a figure or a date is missing. Go to `story-angles`.
 5. **Needs approval.** Every quote, new figure, named party, price, embargo and paid distribution.

@@ -21,7 +21,7 @@ Tick each line, mark it not applicable or list it as open. Quote the exact words
 - [ ] **C1. The first sentence works alone.** Cover the rest and read it. Fault if it needs the second sentence. Fix by putting the point first and the background after it.
 - [ ] **C2. It adds something the coverage lacks.** Write the addition in five words. Fault if you cannot. Fix with a figure, a cause, a consequence or advice, or do not send.
 - [ ] **C3. Someone could disagree with it, or act on it.** Fault for "this is a worrying development". Cut it.
-- [ ] **C4. Between 60 and 120 words.** Count them. Fix by cutting the sentence that repeats the news.
+- [ ] **C4. No longer than the point needs,** usually 60 to 120 words. Fault if a sentence repeats the news. Cut it.
 - [ ] **C5. Every figure traces to a record. Stop.** Fault if the number came from memory. Fix by asking whoever keeps the record for the count, the period and what was included.
 - [ ] **C6. The figure's base is stated.** Fault for "most of our customers" with no count. Fix with "31 of the 48 we saw in May".
 - [ ] **C7. Own records are not passed off as the nation.** Fault for "people are" when it means "our customers are". Fix the subject of the sentence.
@@ -41,7 +41,7 @@ Tick each line, mark it not applicable or list it as open. Quote the exact words
 - [ ] **P1. The person is writing on this story, or usually writes the next version.** Fault if the only link is the outlet. Fix from today's bylines.
 - [ ] **P2. The subject names the story in the words the coverage uses.** Fault if it uses your own name for it. Fix so that an inbox search finds it.
 - [ ] **P3. The full comment is in the email. Stop.** Fault for "happy to provide comment". Paste it.
-- [ ] **P4. Under 100 words apart from the comment.** Cut the company background.
+- [ ] **P4. Short apart from the comment,** usually under 100 words. Cut the company background.
 - [ ] **P5. A direct phone number and the hours.** Fault for a switchboard.
 - [ ] **P6. A writer whose piece missed something is told politely.** Fault if the email says they got it wrong. Fix with "one thing that may help a follow up".
 - [ ] **P7. One person per outlet unless both are told.** Fix by choosing the byline closest to the angle.

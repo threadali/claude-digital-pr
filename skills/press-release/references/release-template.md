@@ -6,11 +6,11 @@ Replace every bracket. The check script flags any bracket left behind.
 ```
 FOR IMMEDIATE RELEASE
 
-[Headline. The news as a plain statement, 16 words or fewer]
+[Headline. The news as a plain statement, usually 16 words or fewer]
 
 [Subhead. One supporting fact. Delete this line if it only repeats the headline]
 
-[CITY, Country or State, Day Month Year]. [Who did what, when and where, and why it matters to someone outside the company. 50 words or fewer.]
+[CITY, Country or State, Day Month Year]. [Who did what, when and where, and why it matters to someone outside the company. About 50 words.]
 
 [The most important detail, with figures and their source.]
 
@@ -23,7 +23,7 @@ FOR IMMEDIATE RELEASE
 [Where the full details or data can be found, as a plain address.]
 
 About [Company]
-[What the company does, for whom and where. When it was founded and by whom. One or two facts about its size. 60 words or fewer.]
+[What the company does, for whom and where. When it was founded and by whom. One or two facts about its size. About 60 words.]
 
 Media contact
 [Full name], [phone], [email address]

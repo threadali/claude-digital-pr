@@ -137,7 +137,7 @@ One follow up after five working days. If there is no answer, say you are withdr
 |---|---|---|
 | Opening | A scene, a fact or a moment that puts the reader inside the problem | One short paragraph |
 | The argument | Stated plainly by the second or third paragraph | One paragraph |
-| Three supports | Each with evidence. A figure, a case, something the author saw | Most of the piece |
+| The supports, usually three | Each with evidence. Two strong ones beat a padded third. A figure, a case, something the author saw | Most of the piece |
 | The strongest objection | Stated fairly and answered | One or two paragraphs |
 | What should happen | A specific ask of a named group | One paragraph |
 | Close | Returns to the opening | A few lines |
