@@ -7,7 +7,7 @@ Tick each line, mark it not applicable or list it as open. Quote the exact words
 - [ ] **S2. The date is today's story.** Fault if an old piece is being shared again, or the page shows an updated date over an old one. Fix by finding when the event happened. Drop it if it is old.
 - [ ] **S3. The key fact appears in two places that did their own reporting.** Fault if five sites repeat one agency report. That is one source. Fix by waiting or by saying "reports say".
 - [ ] **S4. The stage was named.** Breaking, follow up, feature or after. Fault if a first reaction is offered two days later. Fix by offering analysis or advice in its place.
-- [ ] **S5. The story has not turned.** Look again just before sending. Fault if there is a new fact, a correction, a death or an arrest. Fix by scoring again from the top.
+- [ ] **S5. The story has not turned.** Look again just before sending. Fault if there is a new fact, a correction, a death or an arrest. Fix by judging it again from the top, hard stops first.
 - [ ] **S6. What is unknown was written down.** Fault if the comment treats a claim as settled. Fix with "if this is confirmed" or by cutting the line.
 
 ## The right to speak

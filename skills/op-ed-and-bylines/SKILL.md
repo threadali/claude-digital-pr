@@ -61,7 +61,9 @@ Keep a source sheet as you write. When a figure in the author's memory differs f
 | It serves the reader | The reader leaves with a decision, a warning or a new way to see something |
 | It is not an advert | The piece would stand if the company name were removed |
 
-An argument that fails two or more is a blog post for the company's own site. Say so.
+Three lines decide. A piece nobody could disagree with, one the author has no standing to make, or an advert is not pitched. Reframe it once. If that does not cure it, it is a blog post for the company's own site. Say so.
+
+The other three can usually be repaired with a sharper sentence, a hook or a clearer gain for the reader. If they stay so weak that an editor has no reason to run it, the answer is the same blog post.
 
 **Turn a topic into an argument.** Ask what the author would ban, start, stop or pay for. Ask what the trade does that harms its own customers. Ask what advice they give friends that they do not give in public.
 
@@ -170,7 +172,7 @@ After it runs, thank the editor in a line, log it, answer fair criticism once an
 5. **Needs approval.** Naming anyone, new figures, a changed position and the final text.
 
 ## Done when
-- The argument passes at least five of the six tests, and a real opponent's reason is written down.
+- None of the three deciding lines fails, any other weak line is named with why the piece still holds, and a real opponent's reason is written down.
 - The outlet's rules were read today or are marked not found, and the piece is with one outlet only.
 - No `NEEDS SOURCE` or `AUTHOR TO ADD` remains in the version to file.
 - The author has read, changed and approved the final words.
@@ -179,7 +181,7 @@ After it runs, thank the editor in a line, log it, answer fair criticism once an
 
 ## Output format
 The argument test is a table. The pitch is a code block and the draft is plain text. The rest is short bullets.
-1. The argument test with a pass or fail on each line.
+1. The verdict and the line that decided it, then the argument test with a pass or fail on each line.
 2. The outlet's rules as found, or "not found".
 3. The pitch in a code block.
 4. The outline.
@@ -190,7 +192,7 @@ The argument test is a table. The pitch is a code block and the draft is plain t
 ## Worked example
 A made up author. Dana Example first asked for a piece on why Brightside Kitchens is a firm people can trust.
 
-- **Test.** Fails three. Nobody would argue with it, there is no reason to run it now, and it is an advert.
+- **Test.** Not pitched as it stands. It is an advert and nobody would argue with it. There is also no reason to run it now.
 - **Reframed.** Fitters should publish how often they finish late, because customers plan their lives around dates the trade knows are soft.
 - **Who would disagree.** Small firms, who would say that late jobs are caused by old houses and that a bare number would punish honest traders.
 - **Outlet.** A trade weekly first, since its readers are the ones who would have to act.
@@ -234,4 +236,4 @@ Founder, Brightside Kitchens
 ## Limits
 Say that the outlet's rules were read on the day or were not found, that the draft is the author's to rewrite, and that acceptance is the editor's decision.
 
-The pass mark of five tests, the talk length and the word counts are starting values. Change them to fit your own results, and say so when you do.
+The talk length and the word counts are starting values. Change them to fit your own results, and say so when you do.
