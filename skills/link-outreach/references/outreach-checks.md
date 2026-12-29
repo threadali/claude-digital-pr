@@ -35,7 +35,7 @@ Tick each line, mark it not applicable or list it as open. Quote the words when 
 - [ ] **E1. The first two lines are about their page.** Fault if they are about you.
 - [ ] **E2. Under 120 words.** Run the script.
 - [ ] **E3. One ask, once.** Fault if it also asks for a share, a call or a second link.
-- [ ] **E4. True throughout. Stop.** Fault if it claims you use the page and you do not. Cut the line.
+- [ ] **E4. True throughout. Stop.** Fault if it claims you use the page and you do not, or claims a difference from a rival that you did not read on the rival's own page. Cut the line.
 - [ ] **E5. Nothing is offered for the link. Stop.** Look for free, discount, voucher, gift, feature you, return the favour.
 - [ ] **E6. No link wording requested, and no word such as dofollow.** Delete.
 - [ ] **E7. It is useful if they say no.** They learn of the error, the gap or the newer figure.

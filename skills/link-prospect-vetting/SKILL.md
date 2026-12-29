@@ -66,7 +66,7 @@ Any one of these ends the review with a fail.
 | It links out to gambling, loans, pills or adult sites from articles on unrelated subjects | Run the scan below on three recent posts |
 | Pages or sections that have nothing to do with the site, often in another language | Search `site:example.com casino` and similar words |
 | It is not in the search index | Search `site:example.com`. Few or no results for a site that claims thousands of pages |
-| A high authority score with almost no search traffic | The score has been inflated with links |
+| A high authority score with almost no search traffic, and nothing that explains it | The score may rest on bought links. A narrow trade or a market the tool covers badly is an explanation, so look for one first |
 | Every article is by Admin, Team or a name with no history, at dozens a day | Open the author pages |
 | It shows search engines one thing and visitors another | The cached or fetched text differs from the page you see |
 | It does not appear at the top for its own name | Search the brand name |

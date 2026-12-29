@@ -69,7 +69,7 @@ Rule out the other causes in this order, because each is cheaper than links.
 1. **Can it rank at all.** Search `site:` with the full address, then use the URL inspection tool in Search Console. Look for a block, a noindex mark or a canonical that names another page.
 2. **Is it the right kind of page.** Open the first five results. If they are guides and yours is a sales page, links will not change what searchers want.
 3. **Are two of your own pages competing.** Search Console shows several addresses for one search. Join them or make their jobs different before building links to either.
-4. **Is it as good.** Read the three pages above you. List what they answer that yours does not. More than two real gaps means the page comes first.
+4. **Is it as good.** Read the three pages above you. List what they answer that yours does not. If a gap would send a searcher back to the results, the page comes first.
 5. **Is your site part of the subject.** One page alone on a subject struggles. Look for supporting pages.
 6. **Then links.**
 
