@@ -12,7 +12,7 @@ Claude digital PR skills for Claude Code that earn press coverage, brand mention
 **What you get.**
 
 - A PR plan that says whether PR is worth your hours right now and what to do in the first 90 days
-- Story angles scored for newsworthiness, so you stop pitching things no journalist would run
+- Story angles judged for newsworthiness, so you stop pitching things no journalist would run
 - Media pitches under 200 words, press releases in the standard format and answers to journalist requests
 - Link building that earns links, with outreach emails for broken links, resource pages and unlinked mentions
 - A straight verdict on any link tactic against Google's link spam policy before you pay for it
@@ -62,7 +62,7 @@ flowchart LR
 | Skill | Ask it to |
 |---|---|
 | `digital-pr-strategy` | Decide whether PR is worth it now and plan the first 90 days |
-| `story-angles` | Find the story a journalist would run and score each angle out of 12 |
+| `story-angles` | Find the story a journalist would run and get a verdict with the reason on each angle |
 | `data-story-campaign` | Plan a survey or data study that journalists cite, with a sample size check |
 | `newsjacking` | Decide go or no go on a breaking story and write the expert comment |
 
@@ -188,15 +188,15 @@ I asked Claude Code this with only this plugin installed. I did not name a skill
 We are a 12 person accounting firm in Bristol for freelancers. Our only news is that we turn 10 next month and we hired a new operations manager. We have records of about 4,000 tax returns we filed for clients. What can we pitch to the press?
 ```
 
-The `story-angles` skill loaded by itself. The reply opened with "Pitch the tax returns. The birthday and the new hire aren't stories on their own." Three of the five angles it scored, unedited.
+The `story-angles` skill loaded by itself. The reply opened with "Pitch the tax returns. The birthday and the new hire aren't stories on their own." Three of the five angles it gave, in its own words. The run used an earlier version that also scored each angle out of 12. The skill now gives a verdict in words, so that column is left out here.
 
-| Angle | Test headline | Score /12 | Proof still needed | Where to pitch |
-|---|---|---|---|---|
-| **Caught by turnover** | "[X] in 10 freelancers face new tax rules despite earning under £30,000" | 10 | Count of clients with turnover above £30,000 but profit below it | National money pages, freelancer and accountancy press |
-| **Commonly missed expenses** | "The expenses freelancers most often forget to claim" | 9 | Records of what clients missed before you corrected it | Money pages, freelancer sites |
-| **Ten years of freelance income** | "Bristol freelancers' profits [rise/fall] [X]% in a decade after inflation" | 9 | Yearly median profit, adjusted for inflation | Bristol press, BBC local, business press |
+| Angle | Test headline | Proof still needed | Where to pitch |
+|---|---|---|---|
+| **Caught by turnover** | "[X] in 10 freelancers face new tax rules despite earning under £30,000" | Count of clients with turnover above £30,000 but profit below it | National money pages, freelancer and accountancy press |
+| **Commonly missed expenses** | "The expenses freelancers most often forget to claim" | Records of what clients missed before you corrected it | Money pages, freelancer sites |
+| **Ten years of freelance income** | "Bristol freelancers' profits [rise/fall] [X]% in a decade after inflation" | Yearly median profit, adjusted for inflation | Bristol press, BBC local, business press |
 
-It scored the birthday 3 out of 12 and the new hire 2 and said where each could still be used. It left every number as a gap for the firm's own records to fill. It warned that 4,000 returns is not 4,000 people, that the firm's clients are not all freelancers and that client data needs sign off and grouping before anything is published. Then it gave a dated plan and three questions. The firm is made up. The full reply is in [docs/examples/story-angles-accounting-firm.md](docs/examples/story-angles-accounting-firm.md).
+It dropped the birthday and the new hire and said where each could still be used. It left every number as a gap for the firm's own records to fill. It warned that 4,000 returns is not 4,000 people, that the firm's clients are not all freelancers and that client data needs sign off and grouping before anything is published. Then it gave a dated plan and three questions. The firm is made up. The full reply is in [docs/examples/story-angles-accounting-firm.md](docs/examples/story-angles-accounting-firm.md).
 
 A second run, on a vendor offering ten guest posts for 1,500 dollars, is in [docs/examples/link-policy-check-guest-post-offer.md](docs/examples/link-policy-check-guest-post-offer.md). Claude loaded the policy check and the site vetting skill and answered "No, I'd pass on this one" with the reason, the likely outcome and three better uses of the money.
 

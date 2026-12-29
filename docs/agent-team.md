@@ -18,7 +18,7 @@ flowchart TD
 | Agent | What it does | Skills it uses |
 |---|---|---|
 | `pr-lead` | Plans the work, briefs the specialists, checks results and reports | `digital-pr-strategy` and whichever skill a quick single step needs |
-| `story-angle-finder` | Finds and scores angles, plans data studies, writes comment on news | `story-angles`, `data-story-campaign`, `newsjacking` |
+| `story-angle-finder` | Finds and judges angles, plans data studies, writes comment on news | `story-angles`, `data-story-campaign`, `newsjacking` |
 | `press-release-writer` | Writes releases, the press page, bios, bylined pieces and statements | `press-release`, `press-page-media-kit`, `op-ed-and-bylines`, `crisis-communications` |
 | `journalist-outreach-specialist` | Builds media lists, writes pitches, answers requests, books podcasts, prepares speakers | `media-list-builder`, `journalist-pitch`, `journalist-requests`, `podcast-guesting`, `media-interview-prep` |
 | `link-earning-analyst` | Plans link earning, vets sites, reclaims mentions, checks policy, reports | `link-earning-plan`, `link-outreach`, `unlinked-mention-reclamation`, `link-prospect-vetting`, `link-policy-check`, `pr-coverage-report` |
@@ -46,7 +46,7 @@ Use the link-earning-analyst agent. A vendor is offering ten guest posts for 1,5
 | Stage | Agent | Output |
 |---|---|---|
 | Brief and plan | `pr-lead` | The brief in five lines and the task plan |
-| Story | `story-angle-finder` | Scored angles, the chosen one, the data plan |
+| Story | `story-angle-finder` | Judged angles, the chosen one, the data plan |
 | Page and release | `press-release-writer` | The study page outline, the release, the press page |
 | List and pitch | `journalist-outreach-specialist` | A verified media list, pitches, the follow up |
 | After launch | `link-earning-analyst` | Credit requests for unlinked mentions, the ledger, the report |

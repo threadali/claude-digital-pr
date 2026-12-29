@@ -10,7 +10,7 @@ Work through this before the plan is handed over. Each line gives the fault and 
 - [ ] **B5. The site can take a visit.** It loads, the contact works and a person answers. Fix before launch.
 
 ## The stories
-- [ ] **S1. There is one story ready and one spare.** Fault if the plan rests on a single idea. Score three more.
+- [ ] **S1. There is one story ready and one spare.** Fault if the plan rests on a single idea. Judge a few more.
 - [ ] **S2. Each story has been said aloud to somebody outside the business.** Fault if they ask so what. Fix the angle.
 - [ ] **S3. Data may be used. Stop.** Someone with authority has confirmed that the records can be published in total form and that no person can be picked out of a small group.
 - [ ] **S4. Customers who appear have agreed in writing. Stop.**

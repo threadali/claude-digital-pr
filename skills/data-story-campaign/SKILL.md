@@ -12,7 +12,7 @@ Journalists link to the thing that makes their own story believable. That is nea
 **Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Ground rules
-- **Go ahead without asking.** Scoring ideas, writing headlines, finding public datasets, drafting questions and the method note, analysing files the person supplied, running the margin script.
+- **Go ahead without asking.** Judging ideas, writing headlines, finding public datasets, drafting questions and the method note, analysing files the person supplied, running the margin script.
 - **Ask first.** Paying for a panel, surveying customers, using customer or staff records, publishing anything about named places or companies that look bad in the results, changing a figure already sent to press.
 - **Never.** Invent, adjust or cherry pick data. Fill a gap with an estimate that is not labelled. Publish a group so small that a person could be recognised. Decide the finding first and look for a cut that supports it.
 - **Keep the raw file untouched.** Work on a copy and write down every change, so that anyone can repeat the result.
@@ -52,9 +52,9 @@ When your figure and an official one disagree, do not hide it and do not assume 
 | What if the result makes us or a customer look bad | Agree now that it is published or the project stops | Say that this is open before any spending |
 
 ## Step 1. Run the asset test
-Score the idea 0, 1 or 2 on each line. Build it at 8 or more out of 12.
+Answer each line yes, partly or no with the reason, then give one verdict.
 
-| Test | Scores 2 when |
+| Test | Yes when |
 |---|---|
 | Newsworthy | It is new, surprising or tied to a date readers care about |
 | One citable line | A journalist can quote the main finding in a single sentence |
@@ -62,6 +62,10 @@ Score the idea 0, 1 or 2 on each line. Build it at 8 or more out of 12.
 | On subject | The topic sits inside what the business is known for |
 | Can be cut | It splits by city, region, age or industry for local and trade press |
 | Checkable | Method, sample size, dates and source data are published |
+
+- **Build.** It is newsworthy, one line can be quoted, nobody else has it and it can be checked. Name any weak line and carry on.
+- **Repair first.** One of those four is weak and a new cut, period or question would cure it.
+- **Do not build.** One of the four is a no that cannot be cured, or the topic has nothing to do with the business.
 
 ## Step 2. Write the headlines first
 Write three headlines you would want to see in print, each with a number in it. If you cannot write a believable headline, stop. The idea has no story and data will not rescue it.
@@ -210,7 +214,7 @@ Two to four weeks after launch, find coverage that used the figures with no link
 
 ## Output format
 The asset test, data plan and findings are tables. The rest is short bullets.
-1. The asset test table with the score.
+1. The asset test table with the verdict and the line that decided it.
 2. Three headlines and the opposite result headline.
 3. The asset type and why.
 4. The data plan. Source, sample, dates, questions or fields, privacy step.
@@ -230,16 +234,16 @@ The asset test, data plan and findings are tables. The rest is short bullets.
 ## Worked example
 A made up kitchen firm in Sheffield with 1,412 completed jobs from 2021 to 2026. All figures are illustrative.
 
-| Test | Score | Reason |
+| Test | Answer | Reason |
 |---|---|---|
-| Newsworthy | 1 | Costs are a running story. No date to tie it to |
-| One citable line | 2 | A new kitchen now costs 38 percent more than in 2021 |
-| Original | 2 | Nobody else holds these invoices |
-| On subject | 2 | It is what the firm does |
-| Can be cut | 1 | By postcode area, though four areas have under 60 jobs |
-| Checkable | 2 | Method and yearly table can be published |
+| Newsworthy | Partly | Costs are a running story. No date to tie it to |
+| One citable line | Yes | A new kitchen now costs 38 percent more than in 2021 |
+| Original | Yes | Nobody else holds these invoices |
+| On subject | Yes | It is what the firm does |
+| Can be cut | Partly | By postcode area, though four areas have under 60 jobs |
+| Checkable | Yes | Method and yearly table can be published |
 
-Score 10 of 12. Build it.
+Build it. Nobody else holds these invoices and the finding fits one line, which outweighs the missing date.
 
 - **Opposite result.** Kitchens cost no more than in 2021 while everything else rose. Also a story, so the idea is sound.
 - **What the breaking test found.** The average rose 46 percent because the firm took on larger houses. The median for kitchens of the same size rose 38 percent. The page uses 38 and explains why.
@@ -263,4 +267,4 @@ Score 10 of 12. Build it.
 ## Limits
 Say which data was supplied and which is planned, that no figure was verified at its source unless you checked it, and that privacy rules for company data differ by country and need a qualified person to confirm.
 
-The pass mark, the smallest group and the quarter change to each weight are starting values. Change them to fit your own results, and say so when you do.
+The smallest group and the quarter change to each weight are starting values. Change them to fit your own results, and say so when you do.

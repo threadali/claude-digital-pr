@@ -50,7 +50,7 @@ Look eight weeks ahead for quick outlets and up to six months ahead for magazine
 ## Diagnose pitches that failed
 | What happened | Likely cause | Do |
 |---|---|---|
-| No replies from anyone | The story or the subject line | Score the story. If it holds, review the pitch with `journalist-pitch` |
+| No replies from anyone | The story or the subject line | Run the story test. If it holds, review the pitch with `journalist-pitch` |
 | Interest that faded after a question | Proof or a slow answer | Fix the evidence and name who answers |
 | Polite no, not for us | The wrong person or outlet | Rebuild the list with `media-list-builder` |
 | Ran, with another company quoted | You were late or your quote was flat | Use `newsjacking` and prepare quotes early |

@@ -1,6 +1,6 @@
 # Angle checks
 
-Run these on the best three angles before anyone writes a pitch. Tick each line, mark it not applicable, or lower the score and say why. A line marked **stop** means the angle is not pitched until it is settled.
+Run these on the best three angles before anyone writes a pitch. Tick each line, mark it not applicable, or lower the verdict and say why. A line marked **stop** means the angle is not pitched until it is settled.
 
 ## The headline
 - [ ] **A1. It is a sentence with a verb.** Fault if it is a topic such as kitchen costs. Fix by saying what happened to kitchen costs.
@@ -61,4 +61,4 @@ Run these on the best three angles before anyone writes a pitch. Tick each line,
 - [ ] **J2. The exception in the records.** The town, year or product that does not follow the average is often the story.
 - [ ] **J3. What they stopped doing and why.** A dropped product or a refused kind of customer often carries a strong view.
 - [ ] **J4. The question every customer asks.** If they all ask it, readers will too.
-- [ ] **J5. The angle for a smaller outlet.** An idea that fails nationally may be the lead in the trade or town paper. Score it again for that reader before dropping it.
+- [ ] **J5. The angle for a smaller outlet.** An idea that fails nationally may be the lead in the trade or town paper. Judge it again for that reader before dropping it.

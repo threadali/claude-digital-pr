@@ -12,7 +12,7 @@ Press coverage does three jobs. It puts the business in front of readers who tru
 **Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Ground rules
-- **Go ahead without asking.** Reading the site and past coverage, searching the news, scoring stories, building the calendar, writing the baseline sheet.
+- **Go ahead without asking.** Reading the site and past coverage, searching the news, judging stories, building the calendar, writing the baseline sheet.
 - **Ask first.** Any spend, naming customers, using customer or staff data, putting a named person forward as spokesperson, contacting an outlet or an agency.
 - **Never.** Promise coverage, links or rankings. Invent a past result, an outlet's audience or a journalist. Fill the plan with news the business does not have.
 - **A wait verdict is a good answer.** Say it plainly, say what would change it and by when.
@@ -72,7 +72,7 @@ Two or more in the right column means start with the foundation work in Step 4 a
 
 Test each signal with evidence, not with hope.
 
-- **Story.** Ask for the last three things a customer was surprised by, the numbers the business records and has never published, and any belief in the trade it can show to be wrong. Score what comes back with `story-angles`. One story above its pass line is enough to go.
+- **Story.** Ask for the last three things a customer was surprised by, the numbers the business records and has never published, and any belief in the trade it can show to be wrong. Judge what comes back with `story-angles`. One story with a pitch verdict is enough to go.
 - **Person.** Ask them one hard question about the trade. A clear answer in under a minute is a yes. If they want to check everything with someone else, reactive comment is not for them yet.
 - **Place to land.** Open the page a journalist would be sent to, on a phone. It needs the fact, the proof, a name and a contact.
 - **Stamina.** Ask whose calendar holds the hours. If nobody can name the day, plan a smaller mode.
@@ -139,7 +139,7 @@ To choose real outlets rather than types, do this for each tier.
 | When | Work |
 |---|---|
 | Weeks 1 and 2 | Foundation. Press page and media kit, spokesperson bio and photo, a list of provable facts, the baseline numbers from Step 5 |
-| Weeks 2 to 4 | Story work. Angles scored, the best one chosen, proof gathered, media list of 20 to 40 matched people |
+| Weeks 2 to 4 | Story work. Angles judged, the best one chosen, proof gathered, media list of 20 to 40 matched people |
 | Weeks 5 and 6 | First campaign goes out. Main send on a Tuesday, Wednesday or Thursday morning, one follow up after 3 to 7 days |
 | Weeks 7 and 8 | Second wave with regional or trade cuts. Ask for credit where coverage named the brand with no link |
 | Every working day | 15 minutes on journalist requests and a look at the news for a reactive opening |
@@ -274,7 +274,7 @@ A made up plumbing firm in Leeds with six vans, eight years of job records, no p
 ## Hand off
 | Next | Skill | Give it |
 |---|---|---|
-| Find and score the stories | `story-angles` | The provable facts and the off limits list |
+| Find and judge the stories | `story-angles` | The provable facts and the off limits list |
 | Build the foundation | `press-page-media-kit` | The spokesperson, facts and pictures |
 | Plan the links | `link-earning-plan` | The target pages and the baseline |
 | Build the list | `media-list-builder` | The tiers and the outlets opened |

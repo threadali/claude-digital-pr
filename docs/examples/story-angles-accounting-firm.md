@@ -1,6 +1,6 @@
 # Worked example. Story angles for an accounting firm
 
-One request to Claude Code with this plugin installed. No skill was named. Claude loaded `story-angles` by itself. The firm is made up. The reply below is unedited.
+One request to Claude Code with this plugin installed. No skill was named. Claude loaded `story-angles` by itself. The firm is made up. The reply below is unedited. It comes from an earlier version that gave each angle a score out of 12. The skill now gives a verdict in words with the reason.
 
 Web search was switched off for this run, which is why the reply says it could not check the tax rules. Treat the tax details as the reply itself says to, and check them at the source.
 

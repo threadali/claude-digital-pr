@@ -1,18 +1,18 @@
 ---
 name: story-angles
-description: Find the story a journalist would run, with a six point newsworthiness score for each idea, angle types that work without big news, test headlines written the way the outlet would print them and the proof each angle still needs. Use when asked whether something is newsworthy, for story angles, PR story ideas or press hooks, how to get press with no news, what to pitch this month, how to make a launch, milestone or funding round interesting, or why nobody covers the company.
+description: Find the story a journalist would run, with a six question newsworthiness verdict for each idea, angle types that work without big news, test headlines written the way the outlet would print them and the proof each angle still needs. Use when asked whether something is newsworthy, for story angles, PR story ideas or press hooks, how to get press with no news, what to pitch this month, how to make a launch, milestone or funding round interesting, or why nobody covers the company.
 metadata:
   version: 1.0.0
 ---
 
 # Story angles
 
-A journalist does not cover a business. A journalist covers a story their readers want, and the business is the evidence. This skill digs out the raw material, turns it into angles, scores each one honestly and tells you what proof is missing.
+A journalist does not cover a business. A journalist covers a story their readers want, and the business is the evidence. This skill digs out the raw material, turns it into angles, judges each one honestly and tells you what proof is missing.
 
 **Source.** The digital PR method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Ground rules
-- **Go ahead without asking.** Listing angles, scoring them, writing test headlines, searching for earlier coverage, dropping weak ideas with a reason.
+- **Go ahead without asking.** Listing angles, judging them, writing test headlines, searching for earlier coverage, dropping weak ideas with a reason.
 - **Ask first.** Using customer records, naming a customer or a member of staff, using a personal story, taking a public position on a political or legal subject.
 - **Never.** Invent a number, a customer, a trend or a quote. Write a test headline with a made up figure in it. Use a bracket such as `[X] percent` until the count is done. Promise that an outlet will run it.
 
@@ -27,7 +27,7 @@ When the owner's memory and the records disagree, use neither in a headline unti
 ## Pick the case
 | Case | Start from | What changes |
 |---|---|---|
-| Is this newsworthy | The one idea they brought | Score it as it stands, repair it once, then give a plain yes, not yet or no |
+| Is this newsworthy | The one idea they brought | Judge it as it stands, repair it once, then give a plain yes, not yet or no |
 | No news at all | Records, prices, questions customers ask | Lean on fresh data, inside view and expert warning |
 | Launch, funding, hire or milestone | The news they have | Find the effect outside the company. The news becomes the second sentence |
 | Local business | The town | Local cut, customer story, founder story. Regional outlets first |
@@ -46,7 +46,7 @@ When the owner's memory and the records disagree, use neither in a headline unti
 | Question | Recommended | If there is no answer |
 |---|---|---|
 | Can the company's records be counted and published as totals | Yes, after privacy sign off | Mark the angle needs a count, and do not pitch it yet |
-| Who will be the named voice | The person who knows it first hand | Mark the human score 0 and say what a name would add |
+| Who will be the named voice | The person who knows it first hand | Mark the human line no and say what a name would add |
 | Is any subject off limits | They should list them | Keep out of politics, live legal cases and named competitors |
 
 ## The method
@@ -54,9 +54,9 @@ When the owner's memory and the records disagree, use neither in a headline unti
 2. **Write every angle the material supports,** often around ten. Try several angle types and judge afterwards. Thin material may give three, or none. Say so and do not pad.
 3. **Write a test headline for each.** Write it the way the outlet would print it. No brand name in the headline unless the brand is famous. If you cannot write the headline, there is no angle.
 4. **Search for each of the best five.** Look for the same claim in the last year or two. If it has run, note who ran it and what yours adds. If yours adds nothing, drop it.
-5. **Score each angle** with the story test, and write the reason beside every 0.
-6. **Try to kill the top three.** Work through `references/angle-checks.md`. Ask what a doubtful editor would say first, and answer it with evidence or lower the score.
-7. **Repair the 6s and 7s once** with the table below. If one repair does not lift it to 8, park it with the reason.
+5. **Judge each angle** with the story test. Give the verdict and the line that decided it.
+6. **Try to kill the top three.** Work through `references/angle-checks.md`. Ask what a doubtful editor would say first, and answer it with evidence or lower the verdict.
+7. **Repair each rework once** with the table below. If one repair does not cure the line that held it back, park it with the reason.
 8. **List the proof** on hand and the proof still needed, with who holds it and how long it takes to get.
 9. **Match each keeper to an outlet tier.** Name the section or slot it suits, such as a money page or a trade magazine's opinion page. Then hand it to `journalist-pitch` or `data-story-campaign`.
 
@@ -86,9 +86,9 @@ When the owner's memory and the records disagree, use neither in a headline unti
 | Expert warning | A risk people do not know about, with the fix | Accountants warn of a new invoice scam aimed at small firms |
 
 ## The story test
-Score each question 0, 1 or 2. Pitch an angle at 8 or more out of 12. Rework a 6 or 7. Drop anything lower.
+Answer each question no, partly or yes, then give one verdict and the line that decided it. Do not count the answers. One no can sink an angle and two partlys may not matter.
 
-| Question | 0 | 1 | 2 |
+| Question | No | Partly | Yes |
 |---|---|---|---|
 | Timely | Could run any month | Fits a season or a slow running subject | Tied to something happening now or soon |
 | Surprising | Readers already believe it | The size of it is new | Readers would repeat it to someone |
@@ -97,10 +97,14 @@ Score each question 0, 1 or 2. Pitch an angle at 8 or more out of 12. Rework a 6
 | Human | No person in it | A named expert explains it | A named person with something at stake |
 | Yours to tell | Any business could say it | You are one of several who could | Sits squarely in what this business is known for |
 
-An angle that scores 0 on provable is not pitched, whatever its total. It goes on the list of proof to get. Give a 2 only when you could show the evidence to somebody else today.
+- **Pitch.** It changes something for the outlet's readers, there is a reason to run it now or a surprise in it, and it can be proved. A weak line elsewhere is named and does not hold it.
+- **Rework.** The story is there and one weak line would make an editor say no. Name the line and the repair.
+- **Drop.** It matters only to the company, readers already know it, or no repair would change the answer.
 
-### Repair by the point it lost
-| Lost point | Smallest repair | Larger repair |
+An angle with a no on provable is not pitched, however good the rest is. It goes on the list of proof to get. Give a yes only when you could show the evidence to somebody else today.
+
+### Repair the weak line
+| Weak line | Smallest repair | Larger repair |
 |---|---|---|
 | Timely | Tie it to a date in the next eight weeks | Hold it until the event, and prepare now |
 | Surprising | Lead with the exception, the gap or the size | Count something nobody has counted |
@@ -127,7 +131,7 @@ An angle that scores 0 on provable is not pitched, whatever its total. It goes o
 
 ## Done when
 - Every angle has something real behind it, and several angle types were tried.
-- Every score of 2 has its evidence named, and every 0 has its reason.
+- Every verdict names the line that decided it. Every yes has its evidence and every no its reason.
 - The best three were searched for earlier coverage, with what was found.
 - No headline holds a figure that has not been counted. Gaps are in brackets.
 - People, customers and records that need permission are listed.
@@ -136,35 +140,35 @@ An angle that scores 0 on provable is not pitched, whatever its total. It goes o
 ## Output format
 The angle list is a data table. The rest is short bullets.
 
-A table with one row per angle, best score first.
+A table with one row per angle, best first.
 
-| Angle | Type | Test headline | Score out of 12 | Proof on hand | Proof still needed | Best outlet tier |
+| Angle | Type | Test headline | Verdict and deciding reason | Proof on hand | Proof still needed | Best outlet tier |
 |---|---|---|---|---|---|---|
 
 Then three lines. The angle you would pitch first and why, the one piece of proof to get this week, and the angles you dropped with the reason.
 
 Add a short block for each of the top three.
 - The one sentence version, as it would open the pitch.
-- The score line by line, with evidence or reason.
+- The six answers, with evidence or reason.
 - What has run before and what this adds.
 - The hardest question an editor will ask and the honest answer.
 
-For a single idea, give the verdict first, then the score, the repair and the new score. End with what is still open and who can settle it.
+For a single idea, give the verdict first, then the line that decided it, the repair and the verdict after it. End with what is still open and who can settle it.
 
 ## Worked example
 A made up business. Brightside Kitchens fits kitchens in Sheffield, has 11 years of job records and a founder who trained as a joiner.
 
-| Angle | Type | Test headline | Score | Proof on hand | Proof still needed | Best tier |
+| Angle | Type | Test headline | Verdict and deciding reason | Proof on hand | Proof still needed | Best tier |
 |---|---|---|---|---|---|---|
-| What a kitchen really costs now | Fresh data | The price of a new kitchen in Sheffield has risen [X] percent in five years | 10 | 11 years of job records | Clean yearly averages and the method | Regional, trade |
-| The repair nobody budgets for | Expert warning | Fitters warn hidden pipework adds weeks to [X] in ten refits | 9 | Job notes | A count from the records | Regional, consumer |
-| Joiner turned founder | Founder story | The joiner who trains career changers in their forties | 6 | The founder | Two apprentices willing to be named | Regional, trade |
-| Ten years in business | Milestone | Sheffield kitchen firm marks a decade | 3 | The date | Nothing would fix it | Dropped |
+| What a kitchen really costs now | Fresh data | The price of a new kitchen in Sheffield has risen [X] percent in five years | Pitch once counted. A cost every refit reader faces, and nobody else holds the records | 11 years of job records | Clean yearly averages and the method | Regional, trade |
+| The repair nobody budgets for | Expert warning | Fitters warn hidden pipework adds weeks to [X] in ten refits | Pitch second, once counted. It saves readers money, with no date to tie it to | Job notes | A count from the records | Regional, consumer |
+| Joiner turned founder | Founder story | The joiner who trains career changers in their forties | Rework. Nobody has agreed to be named | The founder | Two apprentices willing to be named | Regional, trade |
+| Ten years in business | Milestone | Sheffield kitchen firm marks a decade | Drop. It matters to the firm only | The date | Nothing would fix it | Dropped |
 
 Pitch the price angle first. It is timely, provable from records the firm already holds and useful to any reader planning a refit.
 
 ### The same firm, one repair shown
-The founder story scores 6 today, with 1 for human and 1 for provable, because nobody has agreed to be named. Two apprentices who agree to be named lift both to 2 and the total to 8. The repair is not better wording. It is two phone calls this week.
+The founder story is a rework today. Human and provable are both partly, because nobody has agreed to be named. Two apprentices who agree to be named turn both to yes and the angle to a pitch. The repair is not better wording. It is two phone calls this week.
 
 ## Hand off
 | Next | Skill | Give it |
@@ -179,6 +183,6 @@ The founder story scores 6 today, with 1 for human and 1 for provable, because n
 `data-story-campaign`, `journalist-pitch`, `media-list-builder`, `newsjacking`, `digital-pr-strategy`.
 
 ## Limits
-Say which proof was supplied and which is assumed, and that scores are a judgement to argue with, not a measurement.
+Say which proof was supplied and which is assumed, and that each verdict is a judgement to argue with, not a measurement.
 
-The pass mark and the lead times are starting values. Change them to fit your own results, and say so when you do.
+The lead times are starting values. Change them to fit your own results, and say so when you do.
